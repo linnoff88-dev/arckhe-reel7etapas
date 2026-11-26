@@ -1,4 +1,4 @@
-"""Diagramas dos 2 reels de gestão (18/10, D10, lives3). Rodar da raiz do repo: python3 edicoes/diagramas-1018b.py <pasta-dos-prints>"""
+"""Diagramas dos 2 reels de gestêo (18/10, D10, lives3). Rodar da raiz do repo: python3 edicoes/diagramas-1018b.py <pasta-dos-prints>"""
 import sys
 from pathlib import Path
 
@@ -6,13 +6,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import diagramas as dg  # noqa: E402
 
 E = Path(__file__).resolve().parent
-P = Path(sys.argv[1])          # prints: emp27.png (Empresas de 2027 v6.2), const.png (Constituição dos Agentes v6.2)
+P = Path(sys.argv[1])          # prints: emp27.png (Empresas de 2027 v6.2), const.png (Constituiçêo dos Agentes v6.2)
 A, V, VD = dg.AMAR, dg.VERM, dg.VERDE
 
-# ---- demissão em massa de gerentes
+# ---- demissêo em massa de gerentes
 ed = E / "2026-10-18-demissao-gestores/img"
 dg.cartoes([("PESSOAS", "a equipe de gente"), ("PROCESSOS", "como o trabalho anda"),
-            ("AGENTES", "a equipe que não é gente")], ed, "d2")
+            ("AGENTES", "a equipe que nêo é gente")], ed, "d2")
 dg.site(P / "emp27.png", ed, "d4", selo="9 AULAS", corte=(0, 0, 1080, 1180))
 dg.frase([("9 AULAS", VD), ("15 MIN CADA", dg.BRANCO), ("SEM INSTALAR NADA", A)], ed, "d5")
 

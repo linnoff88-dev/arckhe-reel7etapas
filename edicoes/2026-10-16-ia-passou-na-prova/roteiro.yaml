@@ -1,4 +1,4 @@
-# reel7etapas — edição 2026-10-16-ia-passou-na-prova (vídeo EmaXeEdlJkI: SRE-Bench, GPT-6 Astra 88% / 99,2%; com gráfico e diagrama)
+# reel7etapas — ediçêo 2026-10-16-ia-passou-na-prova (vídeo EmaXeEdlJkI: SRE-Bench, GPT-6 Astra 88% / 99,2%; com gráfico e diagrama)
 tema: "A IA passou na prova mais difícil de engenharia reversa: 88% de acerto de primeira"
 data: "16/10/2026"
 palavra: REA
@@ -8,7 +8,7 @@ etapas:
   - id: gancho
     nome: GANCHO
     gatilho: "a IA passou na prova mais difícil"
-    por_que: "afirmação forte com número logo na capa"
+    por_que: "afirmaçêo forte com número logo na capa"
     capa: {ganho: "ENTENDA POR QUE TUDO MUDOU", linha1: "88% DE", linha2: "PRIMEIRA", sub: "A IA QUE REFAZ SOFTWARE"}
     camera: push
     foco: [0.5, 0.5]
@@ -75,14 +75,14 @@ etapas:
   - id: comentario
     nome: COMENTÁRIO
     gatilho: "tudo no inema.club, peça o link"
-    por_que: "dá o caminho e uma ação pequena"
+    por_que: "dá o caminho e uma açêo pequena"
     ancora: inema
     linha1: "TUDO NO"
     linha2: "INEMA.CLUB"
     destaque: {titulo: "GRÁTIS", texto: "o guia do REA\naberto pra você"}
     camera: push
     foco: [0.5, 0.5]
-    cena: "Mão da estudante segurando um smartphone na vertical na mesma sala de aula clara de dia. Na tela do celular, no alto, um vídeo vertical com uma folha de prova; embaixo, a área de comentários com avatares redondos, corações e balões, sem letras legíveis. Tela bem iluminada."
+    cena: "Mêo da estudante segurando um smartphone na vertical na mesma sala de aula clara de dia. Na tela do celular, no alto, um vídeo vertical com uma folha de prova; embaixo, a área de comentários com avatares redondos, corações e balões, sem letras legíveis. Tela bem iluminada."
 cta: {ancora: link, linha1: "quer o link?", palavra: "ME PEDE", linha2: "aqui nos comentários"}
 legenda_envio: "A IA passou na prova mais difícil de engenharia reversa: 88% de primeira, 99,2% em quatro (SRE-Bench). Reel r7e com gráfico, do vídeo do Wes Roth."
 canal: lives4

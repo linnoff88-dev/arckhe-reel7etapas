@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""cena.js de um reel r7e no motor do eventosextremospub a partir de uma ficha (ficha.json na pasta da edição).
-Mesma lógica do gerar_cena.py da edição 2026-10-18-do-chat-ao-agente (modelo aprovado), generalizada (18/10/2026).
+"""cena.js de um reel r7e no motor do eventosextremospub a partir de uma ficha (ficha.json na pasta da ediçêo).
+Mesma lógica do gerar_cena.py da ediçêo 2026-10-18-do-chat-ao-agente (modelo aprovado), generalizada (18/10/2026).
 
 uso: python3 ev_cena.py <pasta-da-edicao>     (precisa de falas.json, avatar/tempos.json e ficha.json)
 
 ficha.json:
  {"marca": "INEMA · ...", "selo": "ALERTA INEMA",
-  "telas": [{"src": "capa/x.png", "de": "f2" | ["f2", "palavra", k?], "selo": "ilustração"|"inema.club"|null, "zoom": .07}],
+  "telas": [{"src": "capa/x.png", "de": "f2" | ["f2", "palavra", k?], "selo": "ilustraçêo"|"inema.club"|null, "zoom": .07}],
             (a 1ª tela é a abertura, de -1.0; cada tela vai até o início da seguinte)
   "paineis": [{"de": "f1" | ["f1","palavra"], "ate": "f2"?, "k": "TÍTULO", "borda": "red|am|vd",
                "itens": [["f1", "palavra", "texto", k?]], "contador": {"ate": 1700, "de": 0, "dec": 0, "em": ["f1","1.700"],
@@ -54,7 +54,7 @@ def em(fid, palavra, k=1):
             achou += 1
             if achou == k:
                 return p["t"]
-    raise KeyError(f"{fid}: '{palavra}' não encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
+    raise KeyError(f"{fid}: '{palavra}' nêo encontrada em: " + " ".join(p["w"] for p in FALA[fid]["palavras"]))
 
 
 def quando(ref):
@@ -79,7 +79,7 @@ for i, tl in enumerate(TS):
     a = -1.0 if i == 0 else quando(tl["de"]) - .1
     b = (quando(TS[i + 1]["de"]) - .1) if i + 1 < len(TS) else DUR + 1
     d = {"src": tl["src"], "ini": a, "fim": b, "fade": .3, "zoom": tl.get("zoom", .03 if i == 0 else .07)}
-    selo = tl.get("selo", None if i == 0 else "ilustração")
+    selo = tl.get("selo", None if i == 0 else "ilustraçêo")
     if selo:
         d["selo"] = selo
     telas.append(d)
@@ -123,4 +123,4 @@ for a, b in zip(legenda, legenda[1:]):
 C = {"layout": "canto", "padding_baixo": 640, "duracao": DUR, "padding_topo": 0, "marca": F["marca"], "selo": F["selo"],
      "camera": camera, "telas": telas, "hero": [], "paineis": paineis, "cta": cta, "club": club, "fontes": fontes, "legenda": legenda}
 (E / "cena.js").write_text("window.CENA=" + json.dumps(C, ensure_ascii=False) + ";")
-print(f"cena.js ok, duração {DUR} · {len(telas)} telas · {len(paineis)} painéis · {len(legenda)} blocos")
+print(f"cena.js ok, duraçêo {DUR} · {len(telas)} telas · {len(paineis)} painéis · {len(legenda)} blocos")

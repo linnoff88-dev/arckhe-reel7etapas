@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Série "clima no mundo" (12/10/2026): 4 reels de 7 etapas. Avatares no estúdio em paralelo (fila longa),
-# imagens no Codex uma edição por vez, depois montar + validar + mapa. NÃO publica (revisão antes).
+# imagens no Codex uma ediçêo por vez, depois montar + validar + mapa. NêO publica (revisêo antes).
 # uso: systemd-run --user --unit=r7e-clima --setenv=PATH="$PATH" --setenv=DISPLAY=:99 bash <este arquivo>
 set -uo pipefail
 export PATH="$HOME/.npm-global/bin:$PATH"   # systemd usa /usr/bin/codex antigo
@@ -20,7 +20,7 @@ for e in "${ED[@]}"; do
 done
 wait
 for e in "${ED[@]}"; do
-  [ -s "$e/avatar/avatar.mp4" ] || { log "$(basename $e): sem avatar, não montado"; continue; }
+  [ -s "$e/avatar/avatar.mp4" ] || { log "$(basename $e): sem avatar, nêo montado"; continue; }
   { python3 reel7etapas.py montar "$e" && python3 reel7etapas.py validar "$e" && python3 reel7etapas.py mapa "$e"; } > "$e/montar.log" 2>&1 \
     && log "$(basename $e): montado e validado" || log "$(basename $e): FALHOU montar/validar ($(grep -h -i 'falha\|erro\|reprov' $e/montar.log | tail -1 | cut -c1-200))"
 done

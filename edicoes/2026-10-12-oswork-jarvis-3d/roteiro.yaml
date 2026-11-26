@@ -1,8 +1,8 @@
-tema: Antes do seu Jarvis, aprenda o OSWork (versão animação 3D)
+tema: Antes do seu Jarvis, aprenda o OSWork (versêo animaçêo 3D)
 data: 12/10/2026
 palavra: OSWORK
-fala: 'Quer ter o seu próprio Jarvis? Então faz isso antes. Imagina um assistente que trabalha por você, dentro do seu computador. Só que muita gente tenta montar direto, trava logo no começo, perde horas
-  e desiste. E o melhor: não precisa ser programador! Primeiro, aprende o OSWork: você abre o terminal, cria a pasta do projeto, coloca o Claude Code ou o Codex para trabalhar nela, guarda tudo no GitHub
+fala: 'Quer ter o seu próprio Jarvis? Entêo faz isso antes. Imagina um assistente que trabalha por você, dentro do seu computador. Só que muita gente tenta montar direto, trava logo no começo, perde horas
+  e desiste. E o melhor: nêo precisa ser programador! Primeiro, aprende o OSWork: você abre o terminal, cria a pasta do projeto, coloca o Claude Code ou o Codex para trabalhar nela, guarda tudo no GitHub
   e sobe para um servidor. Depois disso, montar o seu Jarvis fica fácil, porque você já sabe onde cada coisa mora. E o curso é de graça. Tá tudo no inema ponto club. Ou comenta OSWORK que eu te mando o
   link.
 
@@ -58,13 +58,13 @@ etapas:
   foco:
   - 0.5
   - 0.5
-  cena: Personagem 3D frustrado com as mãos na cabeça diante de um notebook com uma grande janela vermelha de erro; nuvenzinha de tempestade sobre a cabeça.
+  cena: Personagem 3D frustrado com as mêos na cabeça diante de um notebook com uma grande janela vermelha de erro; nuvenzinha de tempestade sobre a cabeça.
 - id: facilidade
   nome: FACILIDADE
-  gatilho: não precisa ser programador
-  por_que: derruba a objeção que faz a pessoa desistir antes de tentar
+  gatilho: nêo precisa ser programador
+  por_que: derruba a objeçêo que faz a pessoa desistir antes de tentar
   ancora: melhor
-  linha1: NÃO PRECISA SER
+  linha1: NêO PRECISA SER
   linha2: PROGRAMADOR
   destaque:
     titulo: PASSO A PASSO
@@ -79,7 +79,7 @@ etapas:
 - id: descoberta
   nome: DESCOBERTA
   gatilho: 'existe um caminho: o OSWork'
-  por_que: dá nome à solução e mostra os passos em verbos simples
+  por_que: dá nome à soluçêo e mostra os passos em verbos simples
   ancora: primeiro
   linha1: APRENDA
   linha2: O OSWORK
@@ -115,7 +115,7 @@ etapas:
 - id: comentario
   nome: COMENTÁRIO
   gatilho: grátis no inema.club ou uma palavra para comentar
-  por_que: 'dá o caminho (o site) e uma ação pequena e fácil: comentar uma palavra'
+  por_que: 'dá o caminho (o site) e uma açêo pequena e fácil: comentar uma palavra'
   ancora: curso
   linha1: CURSO GRÁTIS NO
   linha2: INEMA.CLUB
@@ -128,15 +128,15 @@ etapas:
   foco:
   - 0.5
   - 0.5
-  cena: Mão 3D segurando um celular com uma tela de vídeo e uma área de comentários cheia de corações e balões coloridos, sem letras.
+  cena: Mêo 3D segurando um celular com uma tela de vídeo e uma área de comentários cheia de corações e balões coloridos, sem letras.
 cta:
   ancora: comenta
   linha1: ou comenta
   palavra: OSWORK
   linha2: que eu te mando o link
-legenda_envio: ANTES DO SEU JARVIS, APRENDA O OSWORK — versão animação 3D (mesma fala, outra apresentação). Curso grátis no inema.club.
+legenda_envio: ANTES DO SEU JARVIS, APRENDA O OSWORK — versêo animaçêo 3D (mesma fala, outra apresentaçêo). Curso grátis no inema.club.
 canal: lives1
 layout: dividido
-estilo: 'Ilustração 3D estilo filme de animação (personagens 3D simpáticos, materiais macios, cores vivas e alegres), vertical 9:16, ambiente CLARO de dia com luz suave. COMPOSIÇÃO OBRIGATÓRIA: o assunto
+estilo: 'Ilustraçêo 3D estilo filme de animaçêo (personagens 3D simpáticos, materiais macios, cores vivas e alegres), vertical 9:16, ambiente CLARO de dia com luz suave. COMPOSIÇêO OBRIGATÓRIA: o assunto
   principal fica inteiro entre 40% e 70% da altura; o terço de cima é fundo calmo (parede, céu, janela) porque ali entra o título. Sem texto, sem letras, sem números, sem logotipos, sem robôs.'
 youtube_20261012: https://www.youtube.com/shorts/K0iVpTUeqzI

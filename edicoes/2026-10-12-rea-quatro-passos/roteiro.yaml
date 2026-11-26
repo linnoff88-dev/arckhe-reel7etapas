@@ -1,28 +1,28 @@
-# reel7etapas — edição 2026-10-12-rea-quatro-passos (REA na prática: clonar app com IA em 4 passos)
+# reel7etapas — ediçêo 2026-10-12-rea-quatro-passos (REA na prática: clonar app com IA em 4 passos)
 tema: "Clone um app com IA em 4 passos"
 data: "12/10/2026"
 palavra: PASSOS
 fala: |
-  Você pode ter a sua versão daquele aplicativo que usa todo dia, em quatro passos. Imagina a função que você mais gosta funcionando do seu jeito, no seu computador. O problema: quem tenta de qualquer jeito trava. No nosso teste, um arquivo gigante parou tudo por mais de vinte minutos. Mas calma, você não precisa programar, só seguir a ordem. Instala o REA com um comando, escolhe o seu agente, pede em português e confere cada função. Num projeto normal, a análise levou só vinte segundos, e o app fica do seu jeito. Tá tudo no inema ponto club. Ou comenta PASSOS que eu te mando o link.
+  Você pode ter a sua versêo daquele aplicativo que usa todo dia, em quatro passos. Imagina a funçêo que você mais gosta funcionando do seu jeito, no seu computador. O problema: quem tenta de qualquer jeito trava. No nosso teste, um arquivo gigante parou tudo por mais de vinte minutos. Mas calma, você nêo precisa programar, só seguir a ordem. Instala o REA com um comando, escolhe o seu agente, pede em português e confere cada funçêo. Num projeto normal, a análise levou só vinte segundos, e o app fica do seu jeito. Tá tudo no inema ponto club. Ou comenta PASSOS que eu te mando o link.
 # Fatos: teste INEMA de 10/10/2026 (guia inematds/rea-engenharia-reversa): projeto normal 20 s; arquivo JS único gigante travou >20 min (só kill -9). Comando: npx rea-agents@latest setup.
 # As 7 etapas: cada uma entra na palavra 'ancora' da fala (minúscula, sem acento) e troca imagem, câmera, manchete e destaque.
-# camera: push | pull | pan_dir | pan_esq | sobe   ·   foco: [x, y] (0–1) do plano fechado   ·   destaque: cartão à direita do avatar
-# 'gatilho' e 'por_que' não aparecem no vídeo: vão para o mapa.jpg (a explicação do modelo).
+# camera: push | pull | pan_dir | pan_esq | sobe   ·   foco: [x, y] (0–1) do plano fechado   ·   destaque: cartêo à direita do avatar
+# 'gatilho' e 'por_que' nêo aparecem no vídeo: vêo para o mapa.jpg (a explicaçêo do modelo).
 etapas:
   - id: gancho
     nome: GANCHO
-    gatilho: "o app que você usa, versão sua"
+    gatilho: "o app que você usa, versêo sua"
     por_que: "resultado concreto e pessoal em 2 s, com número fechado (4 passos)"
     capa: {linha1: "SEU PRÓPRIO APP", linha2: "EM 4 PASSOS", sub: "CLONADO COM IA"}
     camera: push
     foco: [0.5, 0.55]
-    cena: "Mesa clara de escritório de dia, luz de janela. Um notebook aberto mostra um aplicativo colorido; ao lado, saindo da tela como um holograma, uma cópia idêntica do mesmo aplicativo sendo montada peça por peça por pequenas mãos robóticas. Quatro degraus luminosos numerados de 1 a 4 sobem na frente do notebook. Cores vivas, tudo bem iluminado."
+    cena: "Mesa clara de escritório de dia, luz de janela. Um notebook aberto mostra um aplicativo colorido; ao lado, saindo da tela como um holograma, uma cópia idêntica do mesmo aplicativo sendo montada peça por peça por pequenas mêos robóticas. Quatro degraus luminosos numerados de 1 a 4 sobem na frente do notebook. Cores vivas, tudo bem iluminado."
   - id: desejo
     nome: DESEJO
-    gatilho: "a função favorita do seu jeito"
-    por_que: "a pessoa se vê usando a sua versão, personalizada"
+    gatilho: "a funçêo favorita do seu jeito"
+    por_que: "a pessoa se vê usando a sua versêo, personalizada"
     ancora: imagina
-    linha1: "A FUNÇÃO QUE"
+    linha1: "A FUNÇêO QUE"
     linha2: "VOCÊ MAIS GOSTA"
     destaque: {titulo: "DO SEU JEITO", texto: "no seu\ncomputador"}
     camera: pull
@@ -39,13 +39,13 @@ etapas:
     destaque: {titulo: "+20 MIN", texto: "parado num\narquivo gigante", cor: vermelho}
     camera: pan_dir
     foco: [0.5, 0.55]
-    cena: "Homem de uns 40 anos num escritório claro de dia, mãos na cabeça, olhando um notebook cuja tela mostra uma barra de progresso parada em vermelho e um ícone de ampulheta enorme. Ao lado, uma pilha gigante de papéis desabando sobre a mesa. Luz de janela, rosto bem iluminado, expressão de frustração."
+    cena: "Homem de uns 40 anos num escritório claro de dia, mêos na cabeça, olhando um notebook cuja tela mostra uma barra de progresso parada em vermelho e um ícone de ampulheta enorme. Ao lado, uma pilha gigante de papéis desabando sobre a mesa. Luz de janela, rosto bem iluminado, expressêo de frustraçêo."
   - id: facilidade
     nome: FACILIDADE
-    gatilho: "não precisa programar"
-    por_que: "derruba a objeção principal: 'isso é coisa de programador'"
+    gatilho: "nêo precisa programar"
+    por_que: "derruba a objeçêo principal: 'isso é coisa de programador'"
     ancora: calma
-    linha1: "NÃO PRECISA"
+    linha1: "NêO PRECISA"
     linha2: "PROGRAMAR"
     destaque: {titulo: "SÓ A ORDEM", texto: "siga os\npassos"}
     camera: push
@@ -61,7 +61,7 @@ etapas:
     destaque: {titulo: "4 PASSOS", texto: "instala, escolhe\npede, confere"}
     camera: sobe
     foco: [0.5, 0.48]
-    cena: "Vista de cima de uma mesa clara de dia: um notebook com um terminal de fundo escuro e letras verdes, ao lado quatro cartões de papel coloridos enfileirados com ícones simples (uma caixa sendo aberta, um robô, um balão de conversa, um check verde). Uma mão coloca o último cartão. Luz natural, visual limpo."
+    cena: "Vista de cima de uma mesa clara de dia: um notebook com um terminal de fundo escuro e letras verdes, ao lado quatro cartões de papel coloridos enfileirados com ícones simples (uma caixa sendo aberta, um robô, um balêo de conversa, um check verde). Uma mêo coloca o último cartêo. Luz natural, visual limpo."
   - id: beneficio
     nome: BENEFÍCIO
     gatilho: "vinte segundos e o app do seu jeito"
@@ -76,14 +76,14 @@ etapas:
   - id: comentario
     nome: COMENTÁRIO
     gatilho: "tudo no inema.club ou uma palavra para comentar"
-    por_que: "dá o caminho (o site) e uma ação pequena e fácil: comentar uma palavra"
+    por_que: "dá o caminho (o site) e uma açêo pequena e fácil: comentar uma palavra"
     ancora: inema
     linha1: "TUDO NO"
     linha2: "INEMA.CLUB"
     destaque: {titulo: "GRÁTIS", texto: "guia com\ntodos os\ncomandos"}
     camera: push
     foco: [0.5, 0.5]
-    cena: "Mão segurando um smartphone na vertical numa sala clara de dia, janela ao fundo desfocada. Na tela do celular, no alto, um vídeo vertical mostrando quatro degraus luminosos e um aplicativo colorido; embaixo, a área de comentários com avatares redondos, corações e balões de comentário, sem letras legíveis. Tela bem iluminada."
+    cena: "Mêo segurando um smartphone na vertical numa sala clara de dia, janela ao fundo desfocada. Na tela do celular, no alto, um vídeo vertical mostrando quatro degraus luminosos e um aplicativo colorido; embaixo, a área de comentários com avatares redondos, corações e balões de comentário, sem letras legíveis. Tela bem iluminada."
 # CTA (entra na palavra 'ancora' da última etapa).
 cta: {ancora: comenta, linha1: "ou comenta", palavra: "PASSOS", linha2: "que eu te mando o link"}
 legenda_envio: "SEU PRÓPRIO APP EM 4 PASSOS — reel no modelo de 7 etapas (REA na prática: instala, escolhe o agente, pede em português e confere)."

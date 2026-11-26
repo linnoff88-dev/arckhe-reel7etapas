@@ -1,12 +1,12 @@
-# reel7etapas — edição 2026-10-11-repos-claude (refaz curto: 10 repositórios grátis para o Claude)
+# reel7etapas — ediçêo 2026-10-11-repos-claude (refaz curto: 10 repositórios grátis para o Claude)
 tema: "Dez ferramentas grátis viram uma agência"
 data: "11/10/2026"
 palavra: AGÊNCIA
 fala: |
-  Dez ferramentas de graça transformam o seu computador numa agência inteira. Pensa em editar vídeo, criar site, fazer aplicativo e achar clientes, tudo sozinho, sem contratar ninguém. Tem gente pagando caro todo mês por ferramenta que existe de graça. E o melhor: você não precisa saber programar, você só pede em português. São dez repositórios gratuitos para a inteligência artificial do Claude: um edita vídeo, outro faz site com rolagem de cinema, outro tira a cara de robô do texto e outro testa tudo antes de entregar. O cliente não paga pela ferramenta, ele paga pelo problema que você resolve. Tá tudo no inema ponto club. Ou comenta AGÊNCIA que eu te mando o link.
+  Dez ferramentas de graça transformam o seu computador numa agência inteira. Pensa em editar vídeo, criar site, fazer aplicativo e achar clientes, tudo sozinho, sem contratar ninguém. Tem gente pagando caro todo mês por ferramenta que existe de graça. E o melhor: você nêo precisa saber programar, você só pede em português. Sêo dez repositórios gratuitos para a inteligência artificial do Claude: um edita vídeo, outro faz site com rolagem de cinema, outro tira a cara de robô do texto e outro testa tudo antes de entregar. O cliente nêo paga pela ferramenta, ele paga pelo problema que você resolve. Tá tudo no inema ponto club. Ou comenta AGÊNCIA que eu te mando o link.
 # As 7 etapas: cada uma entra na palavra 'ancora' da fala (minúscula, sem acento) e troca imagem, câmera, manchete e destaque.
-# camera: push | pull | pan_dir | pan_esq | sobe   ·   foco: [x, y] (0–1) do plano fechado   ·   destaque: cartão à direita do avatar
-# 'gatilho' e 'por_que' não aparecem no vídeo: vão para o mapa.jpg (a explicação do modelo).
+# camera: push | pull | pan_dir | pan_esq | sobe   ·   foco: [x, y] (0–1) do plano fechado   ·   destaque: cartêo à direita do avatar
+# 'gatilho' e 'por_que' nêo aparecem no vídeo: vêo para o mapa.jpg (a explicaçêo do modelo).
 etapas:
   - id: gancho
     nome: GANCHO
@@ -38,11 +38,11 @@ etapas:
     destaque: {titulo: "R$ / MÊS", texto: "por ferramenta\nque existe\nde graça", cor: vermelho}
     camera: pan_dir
     foco: [0.5, 0.55]
-    cena: "Mesa de madeira de dia com várias faturas de assinatura de software empilhadas, um cartão de crédito, notas de real de 100 e de 50 espalhadas e uma calculadora. A mão de um homem de meia-idade segura uma fatura com expressão de preocupação. Luz da janela lateral, com um tom levemente avermelhado."
+    cena: "Mesa de madeira de dia com várias faturas de assinatura de software empilhadas, um cartêo de crédito, notas de real de 100 e de 50 espalhadas e uma calculadora. A mêo de um homem de meia-idade segura uma fatura com expressêo de preocupaçêo. Luz da janela lateral, com um tom levemente avermelhado."
   - id: facilidade
     nome: FACILIDADE
-    gatilho: "não precisa programar"
-    por_que: "derruba a objeção que faz a pessoa desistir antes de tentar"
+    gatilho: "nêo precisa programar"
+    por_que: "derruba a objeçêo que faz a pessoa desistir antes de tentar"
     ancora: melhor
     linha1: "SEM PROGRAMAR"
     linha2: "VOCÊ SÓ PEDE"
@@ -53,14 +53,14 @@ etapas:
   - id: descoberta
     nome: DESCOBERTA
     gatilho: "existe um kit: dez repositórios"
-    por_que: "dá nome à solução e mostra o que ela faz, em verbos simples"
+    por_que: "dá nome à soluçêo e mostra o que ela faz, em verbos simples"
     ancora: repositorios
     linha1: "10 REPOSITÓRIOS"
     linha2: "PARA O CLAUDE"
     destaque: {titulo: "ELES", texto: "editam vídeo\nfazem site\ntestam tudo"}
     camera: sobe
     foco: [0.5, 0.48]
-    cena: "Vista de cima de uma mesa clara de dia com dez caixas de ferramentas abertas, organizadas em duas fileiras, cada uma com um objeto que brilha em dourado: uma claquete, uma página de site, um celular, uma lupa, um cadeado, uma folha de texto, um cartão de pagamento, um gráfico de busca. Ao centro, um notebook aberto. Luz natural, visual limpo."
+    cena: "Vista de cima de uma mesa clara de dia com dez caixas de ferramentas abertas, organizadas em duas fileiras, cada uma com um objeto que brilha em dourado: uma claquete, uma página de site, um celular, uma lupa, um cadeado, uma folha de texto, um cartêo de pagamento, um gráfico de busca. Ao centro, um notebook aberto. Luz natural, visual limpo."
   - id: beneficio
     nome: BENEFÍCIO
     gatilho: "o cliente paga pelo problema resolvido"
@@ -71,18 +71,18 @@ etapas:
     destaque: {titulo: "VOCÊ VENDE", texto: "o problema\nresolvido"}
     camera: pan_esq
     foco: [0.45, 0.45]
-    cena: "Dona de uma padaria, de avental, sorrindo e apertando a mão de um jovem profissional dentro da padaria de dia; no balcão, um notebook mostra o site novo da padaria. Luz do sol entrando pela vitrine, pães ao fundo. Clima de negócio fechado."
+    cena: "Dona de uma padaria, de avental, sorrindo e apertando a mêo de um jovem profissional dentro da padaria de dia; no balcêo, um notebook mostra o site novo da padaria. Luz do sol entrando pela vitrine, pêes ao fundo. Clima de negócio fechado."
   - id: comentario
     nome: COMENTÁRIO
     gatilho: "tudo no inema.club ou uma palavra para comentar"
-    por_que: "dá o caminho (o site) e uma ação pequena e fácil: comentar uma palavra"
+    por_que: "dá o caminho (o site) e uma açêo pequena e fácil: comentar uma palavra"
     ancora: inema
     linha1: "TUDO NO"
     linha2: "INEMA.CLUB"
     destaque: {titulo: "GRÁTIS", texto: "a lista e\ncomo usar\ncada uma"}
     camera: push
     foco: [0.5, 0.5]
-    cena: "Mão segurando um smartphone na vertical numa sala clara de dia, janela ao fundo desfocada. Na tela do celular, no alto, um vídeo vertical mostrando um notebook com janelas douradas; embaixo, a área de comentários com avatares redondos, corações e balões de comentário, sem letras legíveis. Tela bem iluminada."
+    cena: "Mêo segurando um smartphone na vertical numa sala clara de dia, janela ao fundo desfocada. Na tela do celular, no alto, um vídeo vertical mostrando um notebook com janelas douradas; embaixo, a área de comentários com avatares redondos, corações e balões de comentário, sem letras legíveis. Tela bem iluminada."
 # CTA (entra na palavra 'ancora' da última etapa).
 cta: {ancora: comenta, linha1: "ou comenta", palavra: "AGÊNCIA", linha2: "que eu te mando o link"}
 legenda_envio: "10 FERRAMENTAS GRÁTIS VIRAM UMA AGÊNCIA — reel no modelo de 7 etapas (refaz curto dos 10 repositórios para o Claude)."

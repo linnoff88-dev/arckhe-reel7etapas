@@ -9,6 +9,6 @@ Cada linha é um assunto em andamento: leia o snapshot do assunto que for contin
 
 ---
 
-Mais recente: `handoffs/history/2026-10-18T230041Z-r7e-gatilho-d10.md` — 2026-10-18 — r7e: gancho gatilho (D9) + propósito/plano (D10); 5 reels D10 no v3; 2 reels de gestão (lives3) esperando a
+Mais recente: `handoffs/history/2026-10-18T230041Z-r7e-gatilho-d10.md` — 2026-10-18 — r7e: gancho gatilho (D9) + propósito/plano (D10); 5 reels D10 no v3; 2 reels de gestêo (lives3) esperando a
 
 O conteúdo de cada trabalho fica no snapshot citado: abra o do assunto que for continuar (o /prime faz isso).

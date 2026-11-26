@@ -1,9 +1,9 @@
-# reel7etapas — edição 2026-10-16-concorrente-e-o-cliente (vídeo EmaXeEdlJkI: os concorrentes dos SaaS serão os profissionais que os usavam, com REA + vibe code)
+# reel7etapas — ediçêo 2026-10-16-concorrente-e-o-cliente (vídeo EmaXeEdlJkI: os concorrentes dos SaaS serêo os profissionais que os usavam, com REA + vibe code)
 tema: "O maior concorrente do software por assinatura vai ser o profissional que usava ele (REA + vibe code)"
 data: "16/10/2026"
 palavra: REA
 fala: |
-  O maior concorrente dos programas por assinatura vai ser quem usava eles. O contador que conhece cada tela do sistema. A dentista que sabe tudo o que falta na agenda. Pra empresa de software, é o pior cenário: o cliente sabe exatamente o que presta e o que sobra. E ele não precisa saber programar: descreve em português e a inteligência artificial escreve o código. Junta isso com o REA, a engenharia reversa que entende como o programa original funciona, e nasce um concorrente. Feito por quem vive o problema todo dia, mais simples e mais barato. Tá tudo no inema ponto club. Quer o link? Me pede aqui nos comentários.
+  O maior concorrente dos programas por assinatura vai ser quem usava eles. O contador que conhece cada tela do sistema. A dentista que sabe tudo o que falta na agenda. Pra empresa de software, é o pior cenário: o cliente sabe exatamente o que presta e o que sobra. E ele nêo precisa saber programar: descreve em português e a inteligência artificial escreve o código. Junta isso com o REA, a engenharia reversa que entende como o programa original funciona, e nasce um concorrente. Feito por quem vive o problema todo dia, mais simples e mais barato. Tá tudo no inema ponto club. Quer o link? Me pede aqui nos comentários.
 etapas:
   - id: gancho
     nome: GANCHO
@@ -36,11 +36,11 @@ etapas:
     destaque: {titulo: "PRA EMPRESA", texto: "o cliente sabe\no que sobra", cor: vermelho}
     camera: pan_dir
     foco: [0.5, 0.5]
-    cena: "Sala de reunião de uma empresa de software, clara, de dia: um executivo de terno, sozinho à mesa, olha preocupado para um gráfico vermelho em queda na tela da parede, sem números legíveis. Luz fria de janela, destaque vermelho no gráfico."
+    cena: "Sala de reuniêo de uma empresa de software, clara, de dia: um executivo de terno, sozinho à mesa, olha preocupado para um gráfico vermelho em queda na tela da parede, sem números legíveis. Luz fria de janela, destaque vermelho no gráfico."
   - id: facilidade
     nome: FACILIDADE
-    gatilho: "não precisa programar: descreve em português"
-    por_que: "derruba a objeção técnica"
+    gatilho: "nêo precisa programar: descreve em português"
+    por_que: "derruba a objeçêo técnica"
     ancora: programar
     linha1: "SEM SABER"
     linha2: "PROGRAMAR"
@@ -51,14 +51,14 @@ etapas:
   - id: descoberta
     nome: DESCOBERTA
     gatilho: "vibe code + REA = nasce um concorrente"
-    por_que: "dá nome à combinação"
+    por_que: "dá nome à combinaçêo"
     ancora: junta
     linha1: "VIBE CODE"
     linha2: "+ REA"
     destaque: {titulo: "REA", texto: "entende como\no original funciona"}
     camera: sobe
     foco: [0.5, 0.48]
-    cena: "Bancada clara de oficina, de dia, com luz de janela: duas peças grandes de quebra-cabeça de madeira, uma azul e uma branca, sendo encaixadas por duas mãos humanas; ao fundo, um notebook aberto. Visual limpo, cores naturais, destaque azul."
+    cena: "Bancada clara de oficina, de dia, com luz de janela: duas peças grandes de quebra-cabeça de madeira, uma azul e uma branca, sendo encaixadas por duas mêos humanas; ao fundo, um notebook aberto. Visual limpo, cores naturais, destaque azul."
   - id: beneficio
     nome: BENEFÍCIO
     gatilho: "feito por quem vive o problema"
@@ -73,14 +73,14 @@ etapas:
   - id: comentario
     nome: COMENTÁRIO
     gatilho: "tudo no inema.club, peça o link"
-    por_que: "dá o caminho e uma ação pequena"
+    por_que: "dá o caminho e uma açêo pequena"
     ancora: inema
     linha1: "TUDO NO"
     linha2: "INEMA.CLUB"
     destaque: {titulo: "GRÁTIS", texto: "guia aberto\npra você"}
     camera: push
     foco: [0.5, 0.5]
-    cena: "Mão do contador de camisa branca segurando um smartphone na vertical no mesmo escritório de contabilidade claro de dia. Na tela do celular, no alto, um vídeo vertical com peças de quebra-cabeça; embaixo, a área de comentários com avatares redondos, corações e balões, sem letras legíveis. Tela bem iluminada."
+    cena: "Mêo do contador de camisa branca segurando um smartphone na vertical no mesmo escritório de contabilidade claro de dia. Na tela do celular, no alto, um vídeo vertical com peças de quebra-cabeça; embaixo, a área de comentários com avatares redondos, corações e balões, sem letras legíveis. Tela bem iluminada."
 cta: {ancora: link, linha1: "quer o link?", palavra: "ME PEDE", linha2: "aqui nos comentários"}
 legenda_envio: "O concorrente é o cliente: o profissional que usava o software vai fazer o dele com REA + vibe code. Reel r7e do vídeo do Wes Roth."
 canal: lives4

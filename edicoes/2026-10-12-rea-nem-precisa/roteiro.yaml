@@ -1,13 +1,13 @@
-# reel7etapas — edição 2026-10-12-rea-nem-precisa (refaz de dAzs_rU6080: o seu agente recria o app até sem o REA)
+# reel7etapas — ediçêo 2026-10-12-rea-nem-precisa (refaz de dAzs_rU6080: o seu agente recria o app até sem o REA)
 tema: "Você nem precisa de ferramenta especial pra recriar um programa"
 data: "12/10/2026"
 palavra: RECRIAR
 fala: |
-  Você nem precisa de ferramenta especial pra recriar um programa. Vou te mostrar. Pensa no aplicativo que você mais usa, e você com a sua própria versão dele, do seu jeito. Só que a internet tá vendendo isso como mágica, e tem gente pagando caro por aplicativo que só embrulha a inteligência artificial. E o melhor: não precisa programar. Você só descreve o que gosta. Num teste, o agente sozinho, sem o REA, recriou o visualizador de fotos do Mac e terminou primeiro. O seu agente olha, entende e refaz. É você criando o seu, em vez de pagar pelo dos outros. Tá tudo no inema ponto club. Ou comenta RECRIAR que eu te mando o link.
+  Você nem precisa de ferramenta especial pra recriar um programa. Vou te mostrar. Pensa no aplicativo que você mais usa, e você com a sua própria versêo dele, do seu jeito. Só que a internet tá vendendo isso como mágica, e tem gente pagando caro por aplicativo que só embrulha a inteligência artificial. E o melhor: nêo precisa programar. Você só descreve o que gosta. Num teste, o agente sozinho, sem o REA, recriou o visualizador de fotos do Mac e terminou primeiro. O seu agente olha, entende e refaz. É você criando o seu, em vez de pagar pelo dos outros. Tá tudo no inema ponto club. Ou comenta RECRIAR que eu te mando o link.
 # Fato da etapa DESCOBERTA: na referência, o Claude sem biblioteca terminou o clone do Preview antes do agente com REA (o com REA saiu mais fiel).
 # As 7 etapas: cada uma entra na palavra 'ancora' da fala (minúscula, sem acento) e troca imagem, câmera, manchete e destaque.
-# camera: push | pull | pan_dir | pan_esq | sobe   ·   foco: [x, y] (0–1) do plano fechado   ·   destaque: cartão à direita do avatar
-# 'gatilho' e 'por_que' não aparecem no vídeo: vão para o mapa.jpg (a explicação do modelo).
+# camera: push | pull | pan_dir | pan_esq | sobe   ·   foco: [x, y] (0–1) do plano fechado   ·   destaque: cartêo à direita do avatar
+# 'gatilho' e 'por_que' nêo aparecem no vídeo: vêo para o mapa.jpg (a explicaçêo do modelo).
 etapas:
   - id: gancho
     nome: GANCHO
@@ -19,10 +19,10 @@ etapas:
     cena: "Mesa de trabalho clara de dia, luz do sol entrando pela janela. No centro, um notebook aberto; da tela sai, montando-se no ar, uma janela de aplicativo de fotos feita de blocos dourados de luz. Ao lado do notebook, uma caixa de ferramentas fechada e empoeirada, deixada de lado. Cores quentes, ambiente bem iluminado."
   - id: desejo
     nome: DESEJO
-    gatilho: "a sua versão do app que você mais usa"
+    gatilho: "a sua versêo do app que você mais usa"
     por_que: "a pessoa se imagina dona do aplicativo do dia a dia, do jeito dela"
     ancora: pensa
-    linha1: "A SUA VERSÃO"
+    linha1: "A SUA VERSêO"
     linha2: "DO SEU JEITO"
     destaque: {titulo: "SEU", texto: "o app que\nvocê mais usa"}
     camera: pull
@@ -39,11 +39,11 @@ etapas:
     destaque: {titulo: "SÓ A CASCA", texto: "app que só\nembrulha\na IA", cor: vermelho}
     camera: pan_dir
     foco: [0.5, 0.55]
-    cena: "Caixa de presente grande e brilhante, com laço vermelho, aberta sobre uma mesa clara de dia; dentro dela, só um pequeno chip simples. Ao lado, um cartão de crédito e uma pilha de faturas com valores em vermelho. A mão de uma mulher de uns 45 anos segura a tampa, decepcionada. Luz natural da janela, tons quentes com destaque vermelho."
+    cena: "Caixa de presente grande e brilhante, com laço vermelho, aberta sobre uma mesa clara de dia; dentro dela, só um pequeno chip simples. Ao lado, um cartêo de crédito e uma pilha de faturas com valores em vermelho. A mêo de uma mulher de uns 45 anos segura a tampa, decepcionada. Luz natural da janela, tons quentes com destaque vermelho."
   - id: facilidade
     nome: FACILIDADE
-    gatilho: "não precisa programar"
-    por_que: "derruba a objeção 'isso é coisa de programador'"
+    gatilho: "nêo precisa programar"
+    por_que: "derruba a objeçêo 'isso é coisa de programador'"
     ancora: melhor
     linha1: "SEM"
     linha2: "PROGRAMAR"
@@ -68,24 +68,24 @@ etapas:
     por_que: "fecha a imagem: autonomia e economia"
     ancora: criando
     linha1: "CRIE O SEU"
-    linha2: "NÃO PAGUE O DOS OUTROS"
+    linha2: "NêO PAGUE O DOS OUTROS"
     destaque: {titulo: "SEU", texto: "feito por\nvocê, do\nseu jeito"}
     camera: pan_esq
     foco: [0.5, 0.45]
-    cena: "Homem de uns 35 anos numa oficina-escritório clara de dia, sorrindo, mostrando no notebook o aplicativo que ele criou, com detalhes dourados personalizados; na mesa, uma tesoura cortando ao meio um cartão de assinatura de papel. Luz natural, cores quentes, ambiente bem iluminado."
+    cena: "Homem de uns 35 anos numa oficina-escritório clara de dia, sorrindo, mostrando no notebook o aplicativo que ele criou, com detalhes dourados personalizados; na mesa, uma tesoura cortando ao meio um cartêo de assinatura de papel. Luz natural, cores quentes, ambiente bem iluminado."
   - id: comentario
     nome: COMENTÁRIO
     gatilho: "tudo no inema.club ou uma palavra para comentar"
-    por_que: "dá o caminho (o site) e uma ação pequena: comentar RECRIAR"
+    por_que: "dá o caminho (o site) e uma açêo pequena: comentar RECRIAR"
     ancora: inema
     linha1: "TUDO NO"
     linha2: "INEMA.CLUB"
     destaque: {titulo: "GRÁTIS", texto: "cursos e\nprojetos\nabertos"}
     camera: push
     foco: [0.5, 0.5]
-    cena: "Mão segurando um smartphone na vertical numa sala clara de dia, com luz da janela ao fundo desfocada. Na tela do celular, no alto, um vídeo vertical mostrando um notebook com um aplicativo dourado sendo montado; embaixo, a área de comentários com avatares redondos, corações e balões, sem letras legíveis. Tela bem iluminada."
+    cena: "Mêo segurando um smartphone na vertical numa sala clara de dia, com luz da janela ao fundo desfocada. Na tela do celular, no alto, um vídeo vertical mostrando um notebook com um aplicativo dourado sendo montado; embaixo, a área de comentários com avatares redondos, corações e balões, sem letras legíveis. Tela bem iluminada."
 cta: {ancora: comenta, linha1: "ou comenta", palavra: "RECRIAR", linha2: "que eu te mando o link"}
 legenda_envio: "VOCÊ NEM PRECISA DE FERRAMENTA PRA RECRIAR UM APP — reel no modelo de 7 etapas (gancho → desejo → medo → facilidade → descoberta → benefício → comentário)."
 canal: lives1
-contexto_youtube: "Short vertical do INEMA.CLUB (Nei Maldaner): você nem precisa de ferramenta especial para recriar um programa. Pense no app que você mais usa e na sua própria versão dele. A internet vende isso como mágica e tem gente pagando caro por app que só embrulha a IA. Não precisa programar: você descreve o que gosta. Num teste, o agente sozinho, sem o REA (Reverse Engineer Anything), recriou o visualizador de fotos do Mac e terminou primeiro. Crie o seu em vez de pagar pelo dos outros. CTA: tudo no inema.club ou comente RECRIAR. Título com gancho forte, começando por 'Você NEM PRECISA de ferramenta pra recriar um app', com #shorts. Sem citar autores ou canais de origem."
+contexto_youtube: "Short vertical do INEMA.CLUB (Nei Maldaner): você nem precisa de ferramenta especial para recriar um programa. Pense no app que você mais usa e na sua própria versêo dele. A internet vende isso como mágica e tem gente pagando caro por app que só embrulha a IA. Nêo precisa programar: você descreve o que gosta. Num teste, o agente sozinho, sem o REA (Reverse Engineer Anything), recriou o visualizador de fotos do Mac e terminou primeiro. Crie o seu em vez de pagar pelo dos outros. CTA: tudo no inema.club ou comente RECRIAR. Título com gancho forte, começando por 'Você NEM PRECISA de ferramenta pra recriar um app', com #shorts. Sem citar autores ou canais de origem."
 youtube_20261012: https://www.youtube.com/shorts/HwbWFVrWC4w

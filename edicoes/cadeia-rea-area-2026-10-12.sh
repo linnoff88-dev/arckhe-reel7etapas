@@ -1,6 +1,6 @@
 #!/bin/bash
 # cadeia 12/10: quando o avatar de cada reel REA chegar, roda 'fazer' (imagens já prontas → montar → validar → mapa).
-# NÃO publica: a sessão seguinte confere as folhas (build/revisao) e o palavras.json (REA) e roda 'publicar'.
+# NêO publica: a sessêo seguinte confere as folhas (build/revisao) e o palavras.json (REA) e roda 'publicar'.
 cd ~/projetos/reel7etapas || exit 1
 for e in 2026-10-12-rea-area 2026-10-12-rea-clone-tudo; do
   until [ -s edicoes/$e/avatar/avatar.mp4 ]; do sleep 60; done
