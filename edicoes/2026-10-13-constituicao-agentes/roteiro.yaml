@@ -3,8 +3,8 @@ tema: "A constituiçêo dos seus agentes"
 data: "13/10/2026"
 palavra: AGENTE
 fala: |
-  Seu ajudante digital pode decidir certo até quando ninguém previu a situaçêo. Já pensou deixar o atendimento rodando sozinho, sem medo de passar vergonha com cliente? Tem empresa colocando robô pra falar com cliente só com uma lista de ordens, e na primeira pergunta diferente ele faz besteira. E o melhor: nêo precisa ser programador. Faça como a empresa que criou o Claude: escreva a constituiçêo dos seus agentes. A missêo, as prioridades, o que ele nunca faz e quando chamar uma pessoa. Depois teste com casos difíceis antes de cada mudança. Assim o agente julga como a sua melhor funcionária julgaria. Tá tudo no inema ponto club. Ou comenta AGENTE que eu te mando o link.
-# Fatos: inematds/constituicao-agentes — modelo em 9 seções (missêo, prioridades, princípios, limites, permissões,
+  Seu ajudante digital pode decidir certo até quando ninguém previu a situaçêo. Já pensou deixar o atendimento rodando sozinho, sem medo de passar vergonha com cliente? Tem empresa colocando robô pra falar com cliente só com uma lista de ordens, e na primeira pergunta diferente ele faz besteira. E o melhor: nêo precisa ser programador. Faça como a empresa que criou o Claude: escreva a constituiçêo dos seus agentes. A missêo, as prioridades, o que ele nunca faz e quando chamar uma pessoa. Depois teste com casos difíceis antes de cada mudança. Assim o agente julga como a sua melhor funcionária julgaria. Tá tudo no ARCKHÉ ponto club. Ou comenta AGENTE que eu te mando o link.
+# Fatos: linnoff88-dev/constituicao-agentes — modelo em 9 seções (missêo, prioridades, princípios, limites, permissões,
 # escalonamento, casos difíceis, mediçêo, revisêo), 8 casos de teste, inspirado na constituiçêo do Claude (Anthropic, 22/01/2026, CC0).
 etapas:
   - id: gancho
@@ -73,11 +73,11 @@ etapas:
     cena: "Manhê clara num pequeno escritório, luz do dia neutra pela janela; uma gestora de uns 40 anos sorri com uma xícara de café diante de um monitor que mostra uma lista de testes toda marcada com checks verdes. Cores neutras com azul e verde, sem letras legíveis."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou uma palavra para comentar"
+    gatilho: "tudo no ARCKHÉ AI ou uma palavra para comentar"
     por_que: "dá o caminho (o site) e uma açêo pequena: comentar AGENTE"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "modelo pronto\ne casos de teste"}
     camera: push
     foco: [0.5, 0.5]

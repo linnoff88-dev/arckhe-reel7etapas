@@ -3,7 +3,7 @@ tema: "O cérebro de um sênior do Google, de graça"
 data: "12/10/2026"
 palavra: SKILLS
 fala: |
-  Um engenheiro com mais de quatorze anos no Google acabou de dar o cérebro dele de presente, de graça. Imagina pedir um sistema e ele sair do jeito que um profissional sênior faria: planejado, testado e revisado. O problema é que quase todo mundo recebe código que funciona hoje e quebra amanhê. E você nêo precisa saber programar pra mudar isso. Sêo vinte e cinco skills que ensinam o seu agente de IA a planejar, testar, revisar e até duvidar das próprias decisões. Cento e cinco mil pessoas já marcaram com estrela. Instala só o que o projeto pede e o trabalho sai certo da primeira vez. Tá tudo no inema ponto club. Ou comenta SKILLS que eu te mando o link.
+  Um engenheiro com mais de quatorze anos no Google acabou de dar o cérebro dele de presente, de graça. Imagina pedir um sistema e ele sair do jeito que um profissional sênior faria: planejado, testado e revisado. O problema é que quase todo mundo recebe código que funciona hoje e quebra amanhê. E você nêo precisa saber programar pra mudar isso. Sêo vinte e cinco skills que ensinam o seu agente de IA a planejar, testar, revisar e até duvidar das próprias decisões. Cento e cinco mil pessoas já marcaram com estrela. Instala só o que o projeto pede e o trabalho sai certo da primeira vez. Tá tudo no ARCKHÉ ponto club. Ou comenta SKILLS que eu te mando o link.
 # As 7 etapas: cada uma entra na palavra 'ancora' da fala (minúscula, sem acento) e troca imagem, câmera, manchete e destaque.
 # camera: push | pull | pan_dir | pan_esq | sobe   ·   foco: [x, y] (0–1) do plano fechado   ·   destaque: cartêo à direita do avatar
 # 'gatilho' e 'por_que' nêo aparecem no vídeo: vêo para o mapa.jpg (a explicaçêo do modelo).
@@ -74,11 +74,11 @@ etapas:
     cena: "Equipe pequena de três pessoas de idades variadas num escritório claro de dia comemorando diante de uma tela grande com um painel todo verde e um foguete decolando. Sol entrando pela janela, clima de vitória."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou uma palavra para comentar"
+    gatilho: "tudo no ARCKHÉ AI ou uma palavra para comentar"
     por_que: "dá o caminho (o site) e uma açêo pequena e fácil: comentar uma palavra"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "cursos para\ncriar suas\nskills"}
     camera: push
     foco: [0.5, 0.5]

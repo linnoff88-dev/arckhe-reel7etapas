@@ -4,7 +4,7 @@ tema: "Clonar um programa com IA é crime? A sala limpa nos EUA e a pergunta: e 
 data: "16/10/2026"
 palavra: COMENTA
 fala: |
-  Clonar um programa com inteligência artificial é crime? Nos Estados Unidos, quem defende diz que nêo, desde que ninguém copie o código. Funciona assim: um time descreve só o que o programa faz, e outro time constrói do zero, sem ver nada do original. Isso se chama sala limpa, e é usado há décadas. Mas as empresas vêo brigar na justiça, e os processos devem começar logo. Agora, com o REA, a engenharia reversa com IA, qualquer pessoa consegue fazer isso. E aqui no Brasil, como vai ser? Você acha certo ou errado clonar um programa? Comenta aqui. E o guia tá no inema ponto club.
+  Clonar um programa com inteligência artificial é crime? Nos Estados Unidos, quem defende diz que nêo, desde que ninguém copie o código. Funciona assim: um time descreve só o que o programa faz, e outro time constrói do zero, sem ver nada do original. Isso se chama sala limpa, e é usado há décadas. Mas as empresas vêo brigar na justiça, e os processos devem começar logo. Agora, com o REA, a engenharia reversa com IA, qualquer pessoa consegue fazer isso. E aqui no Brasil, como vai ser? Você acha certo ou errado clonar um programa? Comenta aqui. E o guia tá no ARCKHÉ ponto club.
 etapas:
   - id: gancho
     nome: GANCHO
@@ -83,8 +83,8 @@ etapas:
     camera: push
     foco: [0.5, 0.5]
     cena: "Mêo segurando um smartphone na vertical no mesmo escritório de advocacia claro de dia. Na tela do celular, no alto, um vídeo vertical com um martelo de juiz; embaixo, a área de comentários com muitos avatares redondos, balões verdes e vermelhos de opiniêo, sem letras legíveis. Tela bem iluminada."
-cta: {ancora: guia, linha1: "certo ou errado?", palavra: "COMENTA", linha2: "e o guia tá no inema.club"}
+cta: {ancora: guia, linha1: "certo ou errado?", palavra: "COMENTA", linha2: "e o guia tá no ARCKHÉ AI"}
 legenda_envio: "Clonar um programa com IA é crime? A sala limpa nos EUA, os processos que vêm e a pergunta: e no Brasil? Certo ou errado? Reel r7e do vídeo do Wes Roth."
 canal: lives4
-contexto_youtube: "Short vertical do INEMA.CLUB (Nei Maldaner), provocaçêo: clonar um programa com IA é crime? Nos EUA, quem defende diz que nêo, desde que ninguém copie o código: é a 'sala limpa' (clean room), um time descreve o que o programa faz e outro constrói do zero; é usada há décadas. Mas as empresas vêo brigar na justiça e os processos devem começar logo. Com o REA (Reverse Engineer Anything) qualquer pessoa consegue fazer isso. E no Brasil, como vai ser? Você acha certo ou errado clonar um programa? Nêo afirmar nada sobre a lei brasileira. CTA: comenta certo ou errado; guia em inema.club. Título em forma de pergunta e #shorts."
+contexto_youtube: "Short vertical do ARCKHÉ AI (Nei Maldaner), provocaçêo: clonar um programa com IA é crime? Nos EUA, quem defende diz que nêo, desde que ninguém copie o código: é a 'sala limpa' (clean room), um time descreve o que o programa faz e outro constrói do zero; é usada há décadas. Mas as empresas vêo brigar na justiça e os processos devem começar logo. Com o REA (Reverse Engineer Anything) qualquer pessoa consegue fazer isso. E no Brasil, como vai ser? Você acha certo ou errado clonar um programa? Nêo afirmar nada sobre a lei brasileira. CTA: comenta certo ou errado; guia em ARCKHÉ AI. Título em forma de pergunta e #shorts."
 youtube_20261016: https://www.youtube.com/shorts/Up_66To1oCU

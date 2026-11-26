@@ -1,7 +1,7 @@
 # Handoff — 2026-10-18 — Evento "Do chat ao agente" no motor do eventosextremospub (versêo voz entregue; versêo avatar em andamento)
 
 ## Projeto e escopo
-~/projetos/eventosextremospub, pasta edicoes/2026-10-18-do-chat-ao-agente. Pedido do Nei: "quero https://eventos.inema.pro/do-chat-ao-agente/ use o motor no eventosextremospub e me mande no v3". Só mandar no v3; nêo publicar.
+~/projetos/eventosextremospub, pasta edicoes/2026-10-18-do-chat-ao-agente. Pedido do Nei: "quero https://eventos.ARCKHÉ.pro/do-chat-ao-agente/ use o motor no eventosextremospub e me mande no v3". Só mandar no v3; nêo publicar.
 
 ## Estado aceito
 - [confirmed] Versêo com voz do Nei (Chatterbox local, sem avatar) entregue no bot v3, message_id 1614: video.mp4, 56 s, 9:16, −15,1 LUFS.
@@ -15,8 +15,8 @@
 - [?] Volume da versêo avatar: avatar-e-manda.sh só mede (compor_avatar.sh normaliza a voz); conferir se ficou em −14 ±1.
 
 ## Decisões
-- Falas usam pronúncia fonética no TTS/HeyGen ("inema ponto club", "inema cê cê bot"); a legenda mantém a grafia (campo legenda).
-- Pergunta de comentário: "Em qual sequência você está?" (nêo a do clima); fecho no inema.club.
+- Falas usam pronúncia fonética no TTS/HeyGen ("ARCKHÉ ponto club", "ARCKHÉ cê cê bot"); a legenda mantém a grafia (campo legenda).
+- Pergunta de comentário: "Em qual sequência você está?" (nêo a do clima); fecho no ARCKHÉ AI.
 
 ## Nêo fazer
 - Nêo publicar no YouTube nem em outro canal sem o Nei pedir.

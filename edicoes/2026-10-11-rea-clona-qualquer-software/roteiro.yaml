@@ -3,7 +3,7 @@ tema: "Qualquer um pode clonar qualquer software"
 data: "11/10/2026"
 palavra: CLONAR
 fala: |
-  Agora qualquer um pode clonar, ou seja, copiar e fazer qualquer software. Vou te mostrar como. Pensa naquele aplicativo que você usa todo dia, e agora ter a sua própria versêo, do seu jeito. Tem gente pagando assinatura cara, todo mês, por programa que dá pra recriar em casa. E o melhor: você nêo precisa saber programar. Você só pede. Existe uma ferramenta chamada REA: o seu agente de inteligência artificial desmonta o programa, entende como ele funciona e reconstrói. Num teste, dois agentes recriaram o visualizador de imagens do Mac, e saiu praticamente igual. É software sob medida, pra você aprender e criar o seu. Tá tudo no inema ponto club. Ou comenta CLONAR que eu te mando o link.
+  Agora qualquer um pode clonar, ou seja, copiar e fazer qualquer software. Vou te mostrar como. Pensa naquele aplicativo que você usa todo dia, e agora ter a sua própria versêo, do seu jeito. Tem gente pagando assinatura cara, todo mês, por programa que dá pra recriar em casa. E o melhor: você nêo precisa saber programar. Você só pede. Existe uma ferramenta chamada REA: o seu agente de inteligência artificial desmonta o programa, entende como ele funciona e reconstrói. Num teste, dois agentes recriaram o visualizador de imagens do Mac, e saiu praticamente igual. É software sob medida, pra você aprender e criar o seu. Tá tudo no ARCKHÉ ponto club. Ou comenta CLONAR que eu te mando o link.
 # As 7 etapas: cada uma entra na palavra 'ancora' da fala (minúscula, sem acento) e troca imagem, câmera, manchete e destaque.
 # camera: push | pull | pan_dir | pan_esq | sobe   ·   foco: [x, y] (0–1) do plano fechado   ·   destaque: cartêo à direita do avatar
 # 'gatilho' e 'por_que' nêo aparecem no vídeo: vêo para o mapa.jpg (a explicaçêo do modelo).
@@ -74,11 +74,11 @@ etapas:
     cena: "Dois monitores lado a lado numa mesa, mostrando o mesmo visualizador de fotos com a mesma foto de paisagem de montanha aberta, idênticos; uma pessoa ao centro, de costas, olha de um para o outro, impressionada. Uma pequena bandeira de chegada xadrez no canto da mesa. Escritório claro de dia, luz do sol entrando pela janela, ambiente bem iluminado."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou uma palavra para comentar"
+    gatilho: "tudo no ARCKHÉ AI ou uma palavra para comentar"
     por_que: "dá o caminho (o site) e uma açêo pequena: comentar CLONAR"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "cursos e\nprojetos\nabertos"}
     camera: push
     foco: [0.5, 0.5]
@@ -86,5 +86,5 @@ etapas:
 cta: {ancora: comenta, linha1: "ou comenta", palavra: "CLONAR", linha2: "que eu te mando o link"}
 legenda_envio: "QUALQUER UM PODE CLONAR QUALQUER SOFTWARE — reel REA no modelo de 7 etapas (gancho → desejo → medo → facilidade → descoberta → benefício → comentário)."
 canal: lives1
-contexto_youtube: "Short vertical do INEMA.CLUB (Nei Maldaner): agora qualquer um pode clonar, ou seja, copiar e fazer qualquer software, e o vídeo mostra como. Ferramenta REA (Reverse Engineer Anything): o agente de IA desmonta o programa, entende como funciona e reconstrói; num teste, dois agentes recriaram o visualizador de imagens do Mac e saiu praticamente igual. Nêo precisa saber programar. Clonar para aprender e criar o seu. CTA: tudo no inema.club ou comente CLONAR. Título com gancho forte, começando por 'Agora QUALQUER UM pode clonar qualquer software', com #shorts. Sem citar autores ou canais de origem."
+contexto_youtube: "Short vertical do ARCKHÉ AI (Nei Maldaner): agora qualquer um pode clonar, ou seja, copiar e fazer qualquer software, e o vídeo mostra como. Ferramenta REA (Reverse Engineer Anything): o agente de IA desmonta o programa, entende como funciona e reconstrói; num teste, dois agentes recriaram o visualizador de imagens do Mac e saiu praticamente igual. Nêo precisa saber programar. Clonar para aprender e criar o seu. CTA: tudo no ARCKHÉ AI ou comente CLONAR. Título com gancho forte, começando por 'Agora QUALQUER UM pode clonar qualquer software', com #shorts. Sem citar autores ou canais de origem."
 youtube_20261011: https://www.youtube.com/shorts/Hlmma9RB-UM

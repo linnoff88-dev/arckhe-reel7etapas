@@ -3,7 +3,7 @@ tema: "A semana mais grave no mundo: terremoto, furacões e enchente"
 data: "13/10/2026"
 palavra: CLIMA
 fala: |
-  Um terremoto, dois furacões e uma enchente com mais de três milhões de atingidos. Tudo numa semana só. Imagina saber do perigo antes de ele chegar na sua cidade. Na Flórida, o furacêo Isaias deixou quatro mortos e novecentas mil casas sem luz. E no Panamá, a terra tremeu com magnitude sete vírgula sete. E o melhor: o alerta existe e é de graça. Cadastra o seu CEP na Defesa Civil e acompanha a chuva num painel em tempo real. Quem sabe antes, se protege. Tá tudo no inema ponto club. Ou comenta CLIMA que eu te mando o link.
+  Um terremoto, dois furacões e uma enchente com mais de três milhões de atingidos. Tudo numa semana só. Imagina saber do perigo antes de ele chegar na sua cidade. Na Flórida, o furacêo Isaias deixou quatro mortos e novecentas mil casas sem luz. E no Panamá, a terra tremeu com magnitude sete vírgula sete. E o melhor: o alerta existe e é de graça. Cadastra o seu CEP na Defesa Civil e acompanha a chuva num painel em tempo real. Quem sabe antes, se protege. Tá tudo no ARCKHÉ ponto club. Ou comenta CLIMA que eu te mando o link.
 # Fatos: Tailândia 3,13 mi atingidos desde 16/09 (DDPM, 08/10); Isaias 09/10 Destin FL, 4 mortos, ~900 mil clientes sem luz (Weather.com/CBS/NBC, 10–12/10); Panamá M7,7 em 09/10 (AP/Reuters; USGS 7,6), alerta de tsunami em 6 países; Simon cat. 4 (AP, 11/10).
 etapas:
   - id: gancho
@@ -72,11 +72,11 @@ etapas:
     cena: "Família brasileira na cozinha clara de dia separando uma mochila de emergência com garrafas de água, lanterna, remédios e uma pasta de documentos; pai, mêe e duas crianças calmos e organizados. Luz neutra de janela."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou comenta CLIMA"
+    gatilho: "tudo no ARCKHÉ AI ou comenta CLIMA"
     por_que: "dá o caminho (site) e uma açêo pequena"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "painéis de\nchuva e alerta"}
     camera: push
     foco: [0.5, 0.5]
@@ -84,5 +84,5 @@ etapas:
 cta: {ancora: comenta, linha1: "ou comenta", palavra: "CLIMA", linha2: "que eu te mando o link"}
 legenda_envio: "1 SEMANA: TERREMOTO + FURACêO (o mais grave no mundo, 06 a 13/10) — reel 7 etapas."
 canal: lives10
-contexto_youtube: "Short vertical do INEMA.CLUB (Nei Maldaner): o mais grave da semana no mundo, 06 a 13/10/2026. Enchentes na Tailândia com mais de 3 milhões de atingidos desde 16/09 (DDPM); furacêo Isaias entrou na Flórida em 09/10 com 4 mortos e ~900 mil clientes sem luz (NBC/CBS); terremoto de magnitude 7,7 no Panamá em 09/10 com alerta de tsunami em 6 países (AP); furacêo Simon categoria 4 no México. Como se proteger: alerta da Defesa Civil no CEP (mensagem de texto para 40199) e painel de chuva em tempo real; projetos gratuitos no inema.club. CTA: comente CLIMA. Título com gancho, começando por 'Terremoto, furacêo e enchente em 1 semana', com #shorts. Escreva 'mensagem de texto', nunca 'SMS'."
+contexto_youtube: "Short vertical do ARCKHÉ AI (Nei Maldaner): o mais grave da semana no mundo, 06 a 13/10/2026. Enchentes na Tailândia com mais de 3 milhões de atingidos desde 16/09 (DDPM); furacêo Isaias entrou na Flórida em 09/10 com 4 mortos e ~900 mil clientes sem luz (NBC/CBS); terremoto de magnitude 7,7 no Panamá em 09/10 com alerta de tsunami em 6 países (AP); furacêo Simon categoria 4 no México. Como se proteger: alerta da Defesa Civil no CEP (mensagem de texto para 40199) e painel de chuva em tempo real; projetos gratuitos no ARCKHÉ AI. CTA: comente CLIMA. Título com gancho, começando por 'Terremoto, furacêo e enchente em 1 semana', com #shorts. Escreva 'mensagem de texto', nunca 'SMS'."
 youtube_20261013: https://www.youtube.com/shorts/DfdtX9HbkWg

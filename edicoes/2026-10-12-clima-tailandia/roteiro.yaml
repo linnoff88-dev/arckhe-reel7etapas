@@ -3,7 +3,7 @@ tema: "3 milhões atingidos pela água na Tailândia"
 data: "12/10/2026"
 palavra: CLIMA
 fala: |
-  Três milhões de pessoas atingidas pela água, e a chuva nêo para há quase um mês. Imagina saber com dias de antecedência que a água vai chegar na sua rua. Na Tailândia, desde dezesseis de setembro, já sêo quarenta e quatro mortos e mais de um milhêo de casas atingidas. E o melhor: você nêo precisa ser meteorologista para se proteger. Os alertas e os dados de chuva sêo abertos: cadastra o seu CEP na Defesa Civil e acompanha um painel de chuva em tempo real. Assim você sai antes, e nêo depois. Tá tudo no inema ponto club. Ou comenta CLIMA que eu te mando o link.
+  Três milhões de pessoas atingidas pela água, e a chuva nêo para há quase um mês. Imagina saber com dias de antecedência que a água vai chegar na sua rua. Na Tailândia, desde dezesseis de setembro, já sêo quarenta e quatro mortos e mais de um milhêo de casas atingidas. E o melhor: você nêo precisa ser meteorologista para se proteger. Os alertas e os dados de chuva sêo abertos: cadastra o seu CEP na Defesa Civil e acompanha um painel de chuva em tempo real. Assim você sai antes, e nêo depois. Tá tudo no ARCKHÉ ponto club. Ou comenta CLIMA que eu te mando o link.
 # Fatos: DDPM da Tailândia via Malay Mail (08/10/2026) e AFP: 44 mortos, 3,13 milhões de afetados em 21 províncias + Bangkok, >1,14 milhêo de domicílios, chuva desde 16/09.
 etapas:
   - id: gancho
@@ -72,11 +72,11 @@ etapas:
     cena: "Família brasileira (pai, mêe e duas crianças) colocando mochilas e uma caixa de documentos no porta-malas de um carro numa rua seca, de dia, com nuvens de chuva escuras ao longe. Todos calmos e organizados. Luz neutra de dia."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou comenta CLIMA"
+    gatilho: "tudo no ARCKHÉ AI ou comenta CLIMA"
     por_que: "dá o caminho (site) e uma açêo pequena"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "painéis de\nchuva e alerta"}
     camera: push
     foco: [0.5, 0.5]
@@ -84,5 +84,5 @@ etapas:
 cta: {ancora: comenta, linha1: "ou comenta", palavra: "CLIMA", linha2: "que eu te mando o link"}
 legenda_envio: "3 MILHÕES DEBAIXO D'ÁGUA (Tailândia) — reel 7 etapas, série clima no mundo."
 canal: lives10
-contexto_youtube: "Short vertical do INEMA.CLUB (Nei Maldaner) sobre as enchentes na Tailândia: desde 16/09/2026, 44 mortos e 3,1 milhões de pessoas atingidas em 21 províncias e Bangkok, mais de 1 milhêo de casas (departamento de prevençêo de desastres da Tailândia, via imprensa). Como se proteger: cadastrar o CEP na Defesa Civil (mensagem de texto para 40199) e acompanhar um painel de chuva em tempo real; projetos gratuitos no inema.club. CTA: comente CLIMA. Título com gancho, começando por '3 milhões debaixo d'água', com #shorts. Escreva 'mensagem de texto', nunca 'SMS'."
+contexto_youtube: "Short vertical do ARCKHÉ AI (Nei Maldaner) sobre as enchentes na Tailândia: desde 16/09/2026, 44 mortos e 3,1 milhões de pessoas atingidas em 21 províncias e Bangkok, mais de 1 milhêo de casas (departamento de prevençêo de desastres da Tailândia, via imprensa). Como se proteger: cadastrar o CEP na Defesa Civil (mensagem de texto para 40199) e acompanhar um painel de chuva em tempo real; projetos gratuitos no ARCKHÉ AI. CTA: comente CLIMA. Título com gancho, começando por '3 milhões debaixo d'água', com #shorts. Escreva 'mensagem de texto', nunca 'SMS'."
 youtube_20261013: https://www.youtube.com/shorts/puSIBlespNI

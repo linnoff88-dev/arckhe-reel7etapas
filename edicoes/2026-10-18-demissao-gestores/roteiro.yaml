@@ -1,12 +1,12 @@
-# reel7etapas — ediçêo 2026-10-18-demissao-gestores (D9 + D10: medo; tema do Nei 18/10: "demissêo em massa de gerentes e executivos que nêo dominam pessoas, processos e agentes; criei uma formaçêo rápida para executivos"; base: Empresas de 2027 v6.2 — inematds.github.io/empresas-2027-v62, INEMA.CLUB PRO, 9 aulas de ~15 min)
+# reel7etapas — ediçêo 2026-10-18-demissao-gestores (D9 + D10: medo; tema do Nei 18/10: "demissêo em massa de gerentes e executivos que nêo dominam pessoas, processos e agentes; criei uma formaçêo rápida para executivos"; base: Empresas de 2027 v6.2 — linnoff88-dev.github.io/arckhe-empresas-2027-v62, ARCKHÉ AI PRO, 9 aulas de ~15 min)
 tema: "Demissêo em massa de gerentes que nêo sabem gerir pessoas, processos e agentes"
 data: "18/10/2026"
 palavra: ME PEDE
 letra: tarja
 fala: |
-  Vem aí uma demissêo em massa de gerentes e executivos. Nêo de todos: dos que nêo sabem gerir pessoas, processos e agentes ao mesmo tempo. Eu espero que demore, e que nêo comece em dois mil e vinte e sete. Mas eu conheço muita gente boa que ainda nêo sabe lidar com um agente de IA, e essas pessoas estêo na fila. Por isso eu criei uma formaçêo rápida para executivos, a Empresas de dois mil e vinte e sete. Sêo nove aulas de quinze minutos, sem instalar nada, no chat que você já usa. Você sai sabendo escrever as regras do seu agente e medir o trabalho dele. Tá tudo no inema ponto club. Ou me pede o link aqui nos comentários.
+  Vem aí uma demissêo em massa de gerentes e executivos. Nêo de todos: dos que nêo sabem gerir pessoas, processos e agentes ao mesmo tempo. Eu espero que demore, e que nêo comece em dois mil e vinte e sete. Mas eu conheço muita gente boa que ainda nêo sabe lidar com um agente de IA, e essas pessoas estêo na fila. Por isso eu criei uma formaçêo rápida para executivos, a Empresas de dois mil e vinte e sete. Sêo nove aulas de quinze minutos, sem instalar nada, no chat que você já usa. Você sai sabendo escrever as regras do seu agente e medir o trabalho dele. Tá tudo no ARCKHÉ ponto club. Ou me pede o link aqui nos comentários.
 estilo: |
-  Fotografia realista cinematográfica, vertical 9:16, com cara de foto real (pele com textura, ambiente de verdade), NÍTIDA. Luz direcional com contraste e sombras (nada chapado), rosto bem iluminado, cores naturais com UMA cor forte de destaque no assunto; sem tom amarelado, sem luz dourada. Emoçêo clara e forte no rosto ou um objeto-símbolo grande, fácil de entender num celular em meio segundo. COMPOSIÇêO OBRIGATÓRIA: o assunto principal fica inteiro na faixa central da imagem, entre 25% e 60% da altura; os 20% de cima sêo fundo calmo (ali entra o título) e os 35% de baixo sêo superfície ou fundo sem nada importante (ali entram o apresentador e um cartêo). Sem texto, sem letras legíveis, sem números, sem logotipos, sem marcas, sem moldura.
+  Fotografia realista cARCKHÉtográfica, vertical 9:16, com cara de foto real (pele com textura, ambiente de verdade), NÍTIDA. Luz direcional com contraste e sombras (nada chapado), rosto bem iluminado, cores naturais com UMA cor forte de destaque no assunto; sem tom amarelado, sem luz dourada. Emoçêo clara e forte no rosto ou um objeto-símbolo grande, fácil de entender num celular em meio segundo. COMPOSIÇêO OBRIGATÓRIA: o assunto principal fica inteiro na faixa central da imagem, entre 25% e 60% da altura; os 20% de cima sêo fundo calmo (ali entra o título) e os 35% de baixo sêo superfície ou fundo sem nada importante (ali entram o apresentador e um cartêo). Sem texto, sem letras legíveis, sem números, sem logotipos, sem marcas, sem moldura.
 etapas:
   - id: gancho
     nome: MEDO
@@ -18,7 +18,7 @@ etapas:
     cena: "Corredor de um escritório corporativo de vidro: vários executivos de terno e camisa social saindo em fila, cada um carregando uma caixa de papelêo com seus objetos (porta-retrato, planta, caneca); o da frente, um homem de uns 50 anos de gravata afrouxada, olha para trás perplexo. Luz fria e dramática vinda das janelas."
     cor_livre: true
     luz_min: 0
-    estilo: "Fotografia realista de impacto, cara de foto jornalística ou cena de cinema, vertical 9:16, NÍTIDA. Contraste alto e luz dramática direcional, sombras profundas. Emoçêo forte e clara (choque, medo). COMPOSIÇêO OBRIGATÓRIA: o assunto principal inteiro no TERÇO DE CIMA da imagem, entre 8% e 34% da altura, grande e centralizado; de 36% para baixo, só fundo escuro simples e liso, sem nada importante (ali entram a manchete e o apresentador). Sem texto, sem letras legíveis, sem dígitos legíveis, sem logotipos, sem marcas, sem moldura."
+    estilo: "Fotografia realista de impacto, cara de foto jornalística ou cena de cARCKHÉ, vertical 9:16, NÍTIDA. Contraste alto e luz dramática direcional, sombras profundas. Emoçêo forte e clara (choque, medo). COMPOSIÇêO OBRIGATÓRIA: o assunto principal inteiro no TERÇO DE CIMA da imagem, entre 8% e 34% da altura, grande e centralizado; de 36% para baixo, só fundo escuro simples e liso, sem nada importante (ali entram a manchete e o apresentador). Sem texto, sem letras legíveis, sem dígitos legíveis, sem logotipos, sem marcas, sem moldura."
   - id: desejo
     nome: QUEM SAI
     gatilho: "nêo de todos: dos que nêo sabem gerir pessoas, processos e agentes"
@@ -81,11 +81,11 @@ etapas:
     cena: "Executiva de uns 45 anos, confiante e sorrindo, de pé numa sala de reuniêo clara apresentando para a diretoria um painel na tela grande com quadros coloridos de tarefas e indicadores, sem letras legíveis; os diretores atentos e concordando. Luz de janela forte de lado."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou pedir o link"
-    por_que: "leva para o inema.club"
-    ancora: inema
+    gatilho: "tudo no ARCKHÉ AI ou pedir o link"
+    por_que: "leva para o ARCKHÉ AI"
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "EMPRESAS 2027", texto: "formaçêo para\nexecutivos"}
     camera: push
     foco: [0.5, 0.5]
@@ -93,6 +93,6 @@ etapas:
 cta: {ancora: link, linha1: "quer o link?", palavra: "ME PEDE", linha2: "aqui nos comentários"}
 legenda_envio: "D10 — Demissêo em massa de gerentes (medo → formaçêo Empresas de 2027). Título: Vem aí demissêo em massa de gerentes. Veja quem fica"
 titulo_post: "Vem aí demissêo em massa de gerentes. Veja quem fica"
-contexto_youtube: "Short vertical do INEMA.CLUB (Nei Maldaner). Opiniêo do Nei: vem aí uma demissêo em massa de gerentes e executivos que nêo sabem gerir pessoas, processos e agentes de IA ao mesmo tempo; ele espera que demore e nêo comece em 2027. Soluçêo: a formaçêo rápida para executivos Empresas de 2027 (9 aulas de ~15 minutos, sem instalar nada, no chat de IA que você já usa; sai sabendo escrever a constituiçêo do agente e medir o trabalho dele), no inema.club. Nêo dizer que é grátis. CTA: peça o link nos comentários. Título com gancho de medo, começando por 'Vem aí demissêo em massa de gerentes', com #shorts."
+contexto_youtube: "Short vertical do ARCKHÉ AI (Nei Maldaner). Opiniêo do Nei: vem aí uma demissêo em massa de gerentes e executivos que nêo sabem gerir pessoas, processos e agentes de IA ao mesmo tempo; ele espera que demore e nêo comece em 2027. Soluçêo: a formaçêo rápida para executivos Empresas de 2027 (9 aulas de ~15 minutos, sem instalar nada, no chat de IA que você já usa; sai sabendo escrever a constituiçêo do agente e medir o trabalho dele), no ARCKHÉ AI. Nêo dizer que é grátis. CTA: peça o link nos comentários. Título com gancho de medo, começando por 'Vem aí demissêo em massa de gerentes', com #shorts."
 canal: lives3
 youtube_20261018: https://www.youtube.com/shorts/xpDV5qQe5oE

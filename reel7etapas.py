@@ -173,7 +173,7 @@ def _codex(r, i, e):
     if dst.exists() and dst.stat().st_size > 50_000:
         return "codex"
     req = urllib.request.Request(FLUX_API, headers={"content-type": "application/json"}, data=json.dumps(
-        {"model": "flux2-klein", "prompt": "cinematic photograph, no text, " + e["cena"], "width": 768, "height": 1344,
+        {"model": "flux2-klein", "prompt": "cARCKHÉtic photograph, no text, " + e["cena"], "width": 768, "height": 1344,
          "steps": 4, "seed": 7 + i}).encode())
     with urllib.request.urlopen(req, timeout=1800) as resp:
         dst.write_bytes(base64.b64decode(json.loads(resp.read())["image"]))
@@ -665,8 +665,8 @@ class Desenho:
         im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
         i = L.etapa(t); e = r["etapas"][i]
         f = fnt(MXB, 30)
-        d.text((SAFE[0], SAFE[1] + 4), "INEMA.CLUB", font=f, fill=BRANCO + (220,))
-        self._reg(t, "marca", (SAFE[0], SAFE[1] + 4, SAFE[0] + f.getlength("INEMA.CLUB"), SAFE[1] + 36))
+        d.text((SAFE[0], SAFE[1] + 4), "ARCKHÉ AI", font=f, fill=BRANCO + (220,))
+        self._reg(t, "marca", (SAFE[0], SAFE[1] + 4, SAFE[0] + f.getlength("ARCKHÉ AI"), SAFE[1] + 36))
         if LAY is not None and LAY["forma"] == "circulo" and i > 0:      # aro dourado do avatar redondo
             ax, ay, aw, ah = LAY["av"]
             d.ellipse((ax - 10, ay - 10, ax + aw + 10, ay + ah + 10), fill=AMB + (255,))
@@ -814,7 +814,7 @@ def cmd_montar(pasta):
     ax, ay, aw, ah = (AVX, AVY, AVW, AVH) if LAY is None else LAY["av"]
     if LAY is not None:                     # recorte na proporçêo da caixa do layout, centrado no rosto achado
         crop = _recorte(r, crop, aw, ah)
-    tag = B / "tag.txt"; tag.write_text(r.get("tag", "NEI MALDANER  |  INEMA"))
+    tag = B / "tag.txt"; tag.write_text(r.get("tag", "NEI MALDANER  |  ARCKHÉ"))
     yexp = f"if(lt(t,{i0 + 0.35:.2f}),{ay}+(1-(t-{i0:.2f})/0.35)*140,{ay})" if (LAY is None or LAY["forma"] == "ret") else str(ay)
     en = f"gte(t,{i0:.2f})"
     if LAY is not None and LAY["forma"] == "circulo":
@@ -901,7 +901,7 @@ def cmd_mapa(pasta):
     pad, cab, rod = 30, 230, 300
     M = Image.new("RGB", (pad + 7 * (cw + pad), cab + chh + rod + pad), ESC); d = ImageDraw.Draw(M)
     d.text((pad, 40), "REEL EM 7 ETAPAS", font=fnt(ANTON, 96), fill=AMB)
-    d.text((pad, 160), f"exemplo: {r.get('tema', '')}  ·  INEMA.CLUB", font=fnt(MXB, 40), fill=BRANCO)
+    d.text((pad, 160), f"exemplo: {r.get('tema', '')}  ·  ARCKHÉ AI", font=fnt(MXB, 40), fill=BRANCO)
     for k, e in enumerate(r["etapas"]):
         t = ini[k] + min(1.5, (ini[k + 1] - ini[k]) * 0.6) if k else 0.0
         if k == 6 and tp.get("cta"):
@@ -941,10 +941,10 @@ def cmd_publicar(pasta):
     if not m.exists() or m.stat().st_mtime < v.stat().st_mtime:   # 'fazer' parado num portêo nêo chega ao mapa
         cmd_mapa(pasta)
     rc.cmd_enviar(pasta, r.get("legenda_envio"))
-    ctx = (r.get("contexto_youtube") or f"Short vertical do INEMA.CLUB: {r.get('tema', '')}. Fala: {r['fala'].strip()}") + (
-        " Material gratuito em https://inema.club. Na descriçêo, inclua: 'Este reel foi feito com o modelo reel7etapas "
+    ctx = (r.get("contexto_youtube") or f"Short vertical do ARCKHÉ AI: {r.get('tema', '')}. Fala: {r['fala'].strip()}") + (
+        " Material gratuito em https://ARCKHÉ AI. Na descriçêo, inclua: 'Este reel foi feito com o modelo reel7etapas "
         "(gancho, desejo, medo, facilidade, descoberta, benefício e comentário). Guia do modelo: "
-        "https://inematds.github.io/reel7etapas/guia/'. Português do Brasil.")
+        "https://linnoff88-dev.github.io/arckhe-/guia/'. Português do Brasil.")
     canal = r.get("canal", "lives1")
     seco = subprocess.run([str(YT_PUBX), "publicar", str(v), "--canal", canal, "--contexto", ctx, "--dry-run"],
                           cwd=YT_PUBX.parent, capture_output=True, text=True, timeout=900).stdout

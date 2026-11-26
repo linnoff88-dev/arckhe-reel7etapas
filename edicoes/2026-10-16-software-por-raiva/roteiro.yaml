@@ -3,7 +3,7 @@ tema: "Software por raiva: quem trata mal o cliente ganha um clone de graça (e 
 data: "16/10/2026"
 palavra: REA
 fala: |
-  Muita gente vai criar o próprio software por raiva, nêo por dinheiro. Imagina nunca mais depender de quem te tratou mal. Uma das maiores empresas de programas foi processada nos Estados Unidos por esconder a multa pra cancelar: metade do que faltava do ano. Agora nêo precisa ser uma empresa pra fazer outro: uma pessoa e a inteligência artificial bastam. Já refizeram do zero a suíte de criaçêo inteira, de graça. E o nome da chave é REA, engenharia reversa de qualquer software. Quem trata mal o cliente vai ganhar um concorrente de graça. Isso pode quebrar muita empresa. Tá tudo no inema ponto club. Quer o link? Me pede aqui nos comentários.
+  Muita gente vai criar o próprio software por raiva, nêo por dinheiro. Imagina nunca mais depender de quem te tratou mal. Uma das maiores empresas de programas foi processada nos Estados Unidos por esconder a multa pra cancelar: metade do que faltava do ano. Agora nêo precisa ser uma empresa pra fazer outro: uma pessoa e a inteligência artificial bastam. Já refizeram do zero a suíte de criaçêo inteira, de graça. E o nome da chave é REA, engenharia reversa de qualquer software. Quem trata mal o cliente vai ganhar um concorrente de graça. Isso pode quebrar muita empresa. Tá tudo no ARCKHÉ ponto club. Quer o link? Me pede aqui nos comentários.
 etapas:
   - id: gancho
     nome: GANCHO
@@ -73,11 +73,11 @@ etapas:
     cena: "Uma grande chave de metal prateada encaixada na fechadura de uma porta de vidro de um prédio comercial moderno, de dia; atrás do vidro, um escritório de software vazio com cadeiras e mesas. Luz clara de dia, cores neutras, destaque azul no reflexo."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club, peça o link"
+    gatilho: "tudo no ARCKHÉ AI, peça o link"
     por_que: "dá o caminho e uma açêo pequena"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "o guia do REA\naberto pra você"}
     camera: push
     foco: [0.5, 0.5]
@@ -85,5 +85,5 @@ etapas:
 cta: {ancora: link, linha1: "quer o link?", palavra: "ME PEDE", linha2: "aqui nos comentários"}
 legenda_envio: "Software por raiva, nêo pelo preço: quem trata mal o cliente ganha um clone de graça, e o REA é a chave. Reel r7e do vídeo do Wes Roth."
 canal: lives4
-contexto_youtube: "Short vertical do INEMA.CLUB (Nei Maldaner): muita gente vai criar o próprio software por raiva do tratamento, nêo pelo preço ('spite SaaS'). Exemplo: a Adobe foi processada pela FTC (2024) por esconder a multa de cancelamento (50% do restante do ano); já refizeram do zero uma suíte de criaçêo gratuita (ArtCraft/PhotoCraft, clean room). A chave é o REA (Reverse Engineer Anything), engenharia reversa com IA. Quem trata mal o cliente ganha um concorrente de graça, e isso pode quebrar muita empresa de software. CTA: peça o link nos comentários. Título com gancho forte e #shorts."
+contexto_youtube: "Short vertical do ARCKHÉ AI (Nei Maldaner): muita gente vai criar o próprio software por raiva do tratamento, nêo pelo preço ('spite SaaS'). Exemplo: a Adobe foi processada pela FTC (2024) por esconder a multa de cancelamento (50% do restante do ano); já refizeram do zero uma suíte de criaçêo gratuita (ArtCraft/PhotoCraft, clean room). A chave é o REA (Reverse Engineer Anything), engenharia reversa com IA. Quem trata mal o cliente ganha um concorrente de graça, e isso pode quebrar muita empresa de software. CTA: peça o link nos comentários. Título com gancho forte e #shorts."
 youtube_20261016: https://www.youtube.com/shorts/QfeZ8xXdnEU

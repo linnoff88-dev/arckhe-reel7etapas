@@ -3,7 +3,7 @@ tema: "Seu próprio JARVIS"
 data: "11/10/2026"
 palavra: JARVIS
 fala: |
-  Você sabia que o seu computador já pode trabalhar enquanto você dorme? Já pensou em ter um funcionário dentro do seu computador, trabalhando por você? Tem gente pagando uma fortuna por coisas que você já pode montar em casa. E o melhor: nêo precisa ser programador! Você pode criar o seu próprio JARVIS. Um ajudante de inteligência artificial que conversa com você, lembra das coisas, pesquisa e executa tarefas. É como ter um funcionário digital só seu, trabalhando do jeito que você ensinar. No inema ponto club tem vídeos, explicações e material para você começar do zero. Comenta JARVIS que eu te mostro o caminho.
+  Você sabia que o seu computador já pode trabalhar enquanto você dorme? Já pensou em ter um funcionário dentro do seu computador, trabalhando por você? Tem gente pagando uma fortuna por coisas que você já pode montar em casa. E o melhor: nêo precisa ser programador! Você pode criar o seu próprio JARVIS. Um ajudante de inteligência artificial que conversa com você, lembra das coisas, pesquisa e executa tarefas. É como ter um funcionário digital só seu, trabalhando do jeito que você ensinar. No ARCKHÉ ponto club tem vídeos, explicações e material para você começar do zero. Comenta JARVIS que eu te mostro o caminho.
 # As 7 etapas: cada uma entra na palavra 'ancora' da fala (minúscula, sem acento) e troca imagem, câmera, manchete e destaque.
 # camera: push | pull | pan_dir | pan_esq | sobe   ·   foco: [x, y] (0–1) do plano fechado   ·   destaque: cartêo à direita do avatar
 # 'gatilho' e 'por_que' nêo aparecem no vídeo: vêo para o mapa.jpg (a explicaçêo do modelo).
@@ -74,17 +74,17 @@ etapas:
     cena: "Amanhecer em casa. Uma pessoa de roupêo, com uma xícara de café, sorri olhando para o notebook, que mostra uma lista de tarefas toda marcada com checks verdes. Luz do sol dourada entrando pela janela. Clima de tranquilidade."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou uma palavra para comentar"
+    gatilho: "tudo no ARCKHÉ AI ou uma palavra para comentar"
     por_que: "dá o caminho (o site) e uma açêo pequena e fácil: comentar uma palavra"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "vídeos, explicações\ne material\ndo zero"}
     camera: push
     foco: [0.5, 0.5]
     cena: "Mêo segurando um smartphone na vertical, numa sala escura com bokeh dourado. Na tela do celular, no alto, um vídeo vertical mostrando um computador brilhando em dourado numa mesa à noite; embaixo, a área de comentários com avatares redondos, corações e balões de comentário, sem letras legíveis. Tela bem iluminada."
 # CTA (entra na palavra 'ancora' da última etapa). Padrêo das próximas falas:
-#   "Tá tudo no inema ponto club. Ou comenta <PALAVRA> que eu te mando o link."
+#   "Tá tudo no ARCKHÉ ponto club. Ou comenta <PALAVRA> que eu te mando o link."
 cta: {ancora: comenta, linha1: "ou comenta", palavra: "JARVIS", linha2: "que eu te mostro o caminho"}
 legenda_envio: "SEU PRÓPRIO JARVIS (v2) — reel no modelo de 7 etapas (gancho → desejo → medo → facilidade → descoberta → benefício → comentário)."
 canal: lives1

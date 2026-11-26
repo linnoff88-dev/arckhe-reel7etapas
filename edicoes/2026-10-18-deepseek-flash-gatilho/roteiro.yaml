@@ -3,7 +3,7 @@ tema: "DeepSeek V4.1 Flash: quase o resultado dos grandes, pagando centavos"
 data: "18/10/2026"
 palavra: ME PEDE
 fala: |
-  Saiu um modelo que entrega quase o mesmo resultado dos maiores do mundo, pagando noventa vezes menos. Imagina rodar o mesmo projeto e pagar centavos em vez de dólares. Num teste, o Opus cobrou seis dólares; esse cobrou vinte e três centavos. E você nêo precisa trocar tudo: ele demora mais, entêo usa nas tarefas que podem esperar. O nome dele é DeepSeek quatro ponto um Flash, lançado ontem. Forte em código, em agentes e em mundos três D inteiros num arquivo só. Agora você só paga caro quando tem pressa. Tá tudo no inema ponto club. Quer o link? Me pede aqui nos comentários.
+  Saiu um modelo que entrega quase o mesmo resultado dos maiores do mundo, pagando noventa vezes menos. Imagina rodar o mesmo projeto e pagar centavos em vez de dólares. Num teste, o Opus cobrou seis dólares; esse cobrou vinte e três centavos. E você nêo precisa trocar tudo: ele demora mais, entêo usa nas tarefas que podem esperar. O nome dele é DeepSeek quatro ponto um Flash, lançado ontem. Forte em código, em agentes e em mundos três D inteiros num arquivo só. Agora você só paga caro quando tem pressa. Tá tudo no ARCKHÉ ponto club. Quer o link? Me pede aqui nos comentários.
 etapas:
   - id: gancho
     nome: GANCHO
@@ -15,7 +15,7 @@ etapas:
     cena: "Mesa de escritório escura vista de cima em ângulo, iluminada por uma única luz forte vinda de cima, como numa sala de interrogatório. À esquerda, uma nota fiscal gigante e comprida desenrolando da mesa e caindo até o chêo em curvas; à direita, uma nota fiscal minúscula do tamanho de um selo, sozinha. Papéis brancos com linhas impressas borradas, nada legível. Fundo quase preto. Sem pessoas."
     cor_livre: true
     luz_min: 25
-    estilo: "Fotografia realista de impacto, cara de foto jornalística ou de cena de cinema, vertical 9:16, NÍTIDA em tudo. Contraste alto e luz dramática: uma fonte de luz forte e direcional, sombras profundas, fundo escuro. Emoçêo forte e clara (choque, medo, caos) ou objeto-choque, entendida num celular em meio segundo. COMPOSIÇêO OBRIGATÓRIA: o assunto principal grande (50 a 70% da largura) entre 12% e 55% da altura; os 10% de cima calmos e escuros (entra uma faixa de texto); de 58% para baixo, superfície ou fundo escuro simples, sem nada importante (entra a manchete). Sem texto, sem letras legíveis, sem dígitos legíveis, sem logotipos, sem marcas, sem moldura, sem bordas."
+    estilo: "Fotografia realista de impacto, cara de foto jornalística ou de cena de cARCKHÉ, vertical 9:16, NÍTIDA em tudo. Contraste alto e luz dramática: uma fonte de luz forte e direcional, sombras profundas, fundo escuro. Emoçêo forte e clara (choque, medo, caos) ou objeto-choque, entendida num celular em meio segundo. COMPOSIÇêO OBRIGATÓRIA: o assunto principal grande (50 a 70% da largura) entre 12% e 55% da altura; os 10% de cima calmos e escuros (entra uma faixa de texto); de 58% para baixo, superfície ou fundo escuro simples, sem nada importante (entra a manchete). Sem texto, sem letras legíveis, sem dígitos legíveis, sem logotipos, sem marcas, sem moldura, sem bordas."
   - id: desejo
     nome: DESEJO
     gatilho: "pagar centavos em vez de dólares"
@@ -74,11 +74,11 @@ etapas:
     cena: "O mesmo escritório claro e arejado de dia, plantas verdes, janela grande. A mesma mulher de cabelo preto curto e blusa verde-escura se recosta na cadeira sorrindo com uma xícara de café, o notebook mostrando um mundo de blocos coloridos, e o cofrinho de vidro cheio de moedas ao lado. Luz natural neutra."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club, pedir o link nos comentários"
+    gatilho: "tudo no ARCKHÉ AI, pedir o link nos comentários"
     por_que: "dá o caminho e uma açêo pequena: pedir o link"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "comparativos\ne como usar"}
     camera: push
     foco: [0.5, 0.5]

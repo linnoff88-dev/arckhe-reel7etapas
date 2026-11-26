@@ -3,8 +3,8 @@ tema: "Clone um app com IA em 4 passos"
 data: "12/10/2026"
 palavra: PASSOS
 fala: |
-  Você pode ter a sua versêo daquele aplicativo que usa todo dia, em quatro passos. Imagina a funçêo que você mais gosta funcionando do seu jeito, no seu computador. O problema: quem tenta de qualquer jeito trava. No nosso teste, um arquivo gigante parou tudo por mais de vinte minutos. Mas calma, você nêo precisa programar, só seguir a ordem. Instala o REA com um comando, escolhe o seu agente, pede em português e confere cada funçêo. Num projeto normal, a análise levou só vinte segundos, e o app fica do seu jeito. Tá tudo no inema ponto club. Ou comenta PASSOS que eu te mando o link.
-# Fatos: teste INEMA de 10/10/2026 (guia inematds/rea-engenharia-reversa): projeto normal 20 s; arquivo JS único gigante travou >20 min (só kill -9). Comando: npx rea-agents@latest setup.
+  Você pode ter a sua versêo daquele aplicativo que usa todo dia, em quatro passos. Imagina a funçêo que você mais gosta funcionando do seu jeito, no seu computador. O problema: quem tenta de qualquer jeito trava. No nosso teste, um arquivo gigante parou tudo por mais de vinte minutos. Mas calma, você nêo precisa programar, só seguir a ordem. Instala o REA com um comando, escolhe o seu agente, pede em português e confere cada funçêo. Num projeto normal, a análise levou só vinte segundos, e o app fica do seu jeito. Tá tudo no ARCKHÉ ponto club. Ou comenta PASSOS que eu te mando o link.
+# Fatos: teste ARCKHÉ de 10/10/2026 (guia linnoff88-dev/rea-engenharia-reversa): projeto normal 20 s; arquivo JS único gigante travou >20 min (só kill -9). Comando: npx rea-agents@latest setup.
 # As 7 etapas: cada uma entra na palavra 'ancora' da fala (minúscula, sem acento) e troca imagem, câmera, manchete e destaque.
 # camera: push | pull | pan_dir | pan_esq | sobe   ·   foco: [x, y] (0–1) do plano fechado   ·   destaque: cartêo à direita do avatar
 # 'gatilho' e 'por_que' nêo aparecem no vídeo: vêo para o mapa.jpg (a explicaçêo do modelo).
@@ -75,11 +75,11 @@ etapas:
     cena: "Jovem de uns 30 anos num escritório claro de dia, comemorando com o punho erguido diante de um notebook que mostra um cronômetro marcando 20 segundos e um aplicativo pronto ao lado com checks verdes. Luz forte do sol pela janela, clima de vitória."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou uma palavra para comentar"
+    gatilho: "tudo no ARCKHÉ AI ou uma palavra para comentar"
     por_que: "dá o caminho (o site) e uma açêo pequena e fácil: comentar uma palavra"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "guia com\ntodos os\ncomandos"}
     camera: push
     foco: [0.5, 0.5]

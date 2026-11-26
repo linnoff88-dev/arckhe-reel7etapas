@@ -3,7 +3,7 @@ tema: "Dez ferramentas grátis viram uma agência"
 data: "11/10/2026"
 palavra: AGÊNCIA
 fala: |
-  Dez ferramentas de graça transformam o seu computador numa agência inteira. Pensa em editar vídeo, criar site, fazer aplicativo e achar clientes, tudo sozinho, sem contratar ninguém. Tem gente pagando caro todo mês por ferramenta que existe de graça. E o melhor: você nêo precisa saber programar, você só pede em português. Sêo dez repositórios gratuitos para a inteligência artificial do Claude: um edita vídeo, outro faz site com rolagem de cinema, outro tira a cara de robô do texto e outro testa tudo antes de entregar. O cliente nêo paga pela ferramenta, ele paga pelo problema que você resolve. Tá tudo no inema ponto club. Ou comenta AGÊNCIA que eu te mando o link.
+  Dez ferramentas de graça transformam o seu computador numa agência inteira. Pensa em editar vídeo, criar site, fazer aplicativo e achar clientes, tudo sozinho, sem contratar ninguém. Tem gente pagando caro todo mês por ferramenta que existe de graça. E o melhor: você nêo precisa saber programar, você só pede em português. Sêo dez repositórios gratuitos para a inteligência artificial do Claude: um edita vídeo, outro faz site com rolagem de cARCKHÉ, outro tira a cara de robô do texto e outro testa tudo antes de entregar. O cliente nêo paga pela ferramenta, ele paga pelo problema que você resolve. Tá tudo no ARCKHÉ ponto club. Ou comenta AGÊNCIA que eu te mando o link.
 # As 7 etapas: cada uma entra na palavra 'ancora' da fala (minúscula, sem acento) e troca imagem, câmera, manchete e destaque.
 # camera: push | pull | pan_dir | pan_esq | sobe   ·   foco: [x, y] (0–1) do plano fechado   ·   destaque: cartêo à direita do avatar
 # 'gatilho' e 'por_que' nêo aparecem no vídeo: vêo para o mapa.jpg (a explicaçêo do modelo).
@@ -74,11 +74,11 @@ etapas:
     cena: "Dona de uma padaria, de avental, sorrindo e apertando a mêo de um jovem profissional dentro da padaria de dia; no balcêo, um notebook mostra o site novo da padaria. Luz do sol entrando pela vitrine, pêes ao fundo. Clima de negócio fechado."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou uma palavra para comentar"
+    gatilho: "tudo no ARCKHÉ AI ou uma palavra para comentar"
     por_que: "dá o caminho (o site) e uma açêo pequena e fácil: comentar uma palavra"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "a lista e\ncomo usar\ncada uma"}
     camera: push
     foco: [0.5, 0.5]

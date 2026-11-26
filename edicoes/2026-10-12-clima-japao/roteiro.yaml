@@ -3,7 +3,7 @@ tema: "832 mm em dois dias no Japêo"
 data: "12/10/2026"
 palavra: CLIMA
 fala: |
-  Oitocentos e trinta e dois milímetros de chuva em dois dias. É mais do que chove num ano inteiro em boa parte do sertêo. Imagina ter tempo de tirar a sua família de casa antes da água subir. No Japêo, o tufêo Dujuan deixou sete mortos, e um milhêo e novecentas mil pessoas receberam ordem de sair de casa. E o melhor: o aviso existe e é de graça. Cadastra o seu CEP na Defesa Civil e acompanha a chuva num painel em tempo real. Quem recebe o alerta cedo tem tempo de agir. Tá tudo no inema ponto club. Ou comenta CLIMA que eu te mando o link.
+  Oitocentos e trinta e dois milímetros de chuva em dois dias. É mais do que chove num ano inteiro em boa parte do sertêo. Imagina ter tempo de tirar a sua família de casa antes da água subir. No Japêo, o tufêo Dujuan deixou sete mortos, e um milhêo e novecentas mil pessoas receberam ordem de sair de casa. E o melhor: o aviso existe e é de graça. Cadastra o seu CEP na Defesa Civil e acompanha a chuva num painel em tempo real. Quem recebe o alerta cedo tem tempo de agir. Tá tudo no ARCKHÉ ponto club. Ou comenta CLIMA que eu te mando o link.
 # Fatos: JMA via imprensa: 832 mm em 48 h em Oshima, maior desde 1991; Kyodo: 7 mortos, 5 desaparecidos; FDMA: 1,9 milhêo sob ordem de evacuaçêo (21–22/09/2026).
 etapas:
   - id: gancho
@@ -72,11 +72,11 @@ etapas:
     cena: "Casal brasileiro de uns 45 anos numa sala clara de dia arrumando calmamente uma mochila de emergência com lanterna, garrafas de água, remédios e uma pasta de documentos sobre a mesa. Luz neutra de dia."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou comenta CLIMA"
+    gatilho: "tudo no ARCKHÉ AI ou comenta CLIMA"
     por_que: "dá o caminho (site) e uma açêo pequena"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "painéis de\nchuva e alerta"}
     camera: push
     foco: [0.5, 0.5]
@@ -84,5 +84,5 @@ etapas:
 cta: {ancora: comenta, linha1: "ou comenta", palavra: "CLIMA", linha2: "que eu te mando o link"}
 legenda_envio: "832 MM EM 2 DIAS (tufêo no Japêo) — reel 7 etapas, série clima no mundo."
 canal: lives10
-contexto_youtube: "Short vertical do INEMA.CLUB (Nei Maldaner) sobre o tufêo Dujuan no Japêo (21–22/09/2026): 832 mm de chuva em 48 horas na ilha de Oshima, o maior volume desde 1991 (agência meteorológica do Japêo, via imprensa), 7 mortos (Kyodo) e 1,9 milhêo de pessoas com ordem de evacuaçêo. Como se proteger: cadastrar o CEP na Defesa Civil (mensagem de texto para 40199) e acompanhar um painel de chuva; projetos gratuitos no inema.club. CTA: comente CLIMA. Título com gancho, começando por '832 mm em 2 dias', com #shorts. Escreva 'mensagem de texto', nunca 'SMS'."
+contexto_youtube: "Short vertical do ARCKHÉ AI (Nei Maldaner) sobre o tufêo Dujuan no Japêo (21–22/09/2026): 832 mm de chuva em 48 horas na ilha de Oshima, o maior volume desde 1991 (agência meteorológica do Japêo, via imprensa), 7 mortos (Kyodo) e 1,9 milhêo de pessoas com ordem de evacuaçêo. Como se proteger: cadastrar o CEP na Defesa Civil (mensagem de texto para 40199) e acompanhar um painel de chuva; projetos gratuitos no ARCKHÉ AI. CTA: comente CLIMA. Título com gancho, começando por '832 mm em 2 dias', com #shorts. Escreva 'mensagem de texto', nunca 'SMS'."
 youtube_20261013: https://www.youtube.com/shorts/stHBQmp8nxw

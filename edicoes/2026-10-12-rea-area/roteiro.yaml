@@ -4,8 +4,8 @@ tema: "A área REA: tudo pronto num lugar só para você clonar qualquer softwar
 data: "12/10/2026"
 palavra: CLONAR
 fala: |
-  Montei uma área inteira pra você clonar qualquer software. Imagina pegar o programa que você usa todo dia e ter a sua própria versêo. Sozinho, você perde semanas no escuro e continua pagando assinatura todo mês. Mas você nêo precisa ser especialista: o seu agente faz o trabalho pesado, em quatro passos. A área se chama REA: tem o guia completo em três idiomas e o link do repositório oficial. Tem também o nosso teste real, cinco vídeos do básico ao técnico e os cuidados antes de começar. Tudo aberto e gratuito. Tá tudo no inema ponto club. Ou comenta CLONAR que eu te mando o link.
-# Conteúdo conferido em eventos.inema.pro/rea/ (12/10/2026): guia PT/EN/ES, 4 passos, teste real 6.4.0, 5 vídeos, cuidados, repo morluto/rea.
+  Montei uma área inteira pra você clonar qualquer software. Imagina pegar o programa que você usa todo dia e ter a sua própria versêo. Sozinho, você perde semanas no escuro e continua pagando assinatura todo mês. Mas você nêo precisa ser especialista: o seu agente faz o trabalho pesado, em quatro passos. A área se chama REA: tem o guia completo em três idiomas e o link do repositório oficial. Tem também o nosso teste real, cinco vídeos do básico ao técnico e os cuidados antes de começar. Tudo aberto e gratuito. Tá tudo no ARCKHÉ ponto club. Ou comenta CLONAR que eu te mando o link.
+# Conteúdo conferido em eventos.ARCKHÉ.pro/rea/ (12/10/2026): guia PT/EN/ES, 4 passos, teste real 6.4.0, 5 vídeos, cuidados, repo morluto/rea.
 etapas:
   - id: gancho
     nome: GANCHO
@@ -73,11 +73,11 @@ etapas:
     cena: "Jovem de uns 25 anos sorrindo num sofá claro de dia, com um notebook no colo; na parede atrás dele, uma grade de cinco telas de vídeo penduradas como quadros, cada uma mostrando uma cena diferente de pessoas trabalhando com computador, sem letras. Luz clara de dia, cores vivas e limpas."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou uma palavra para comentar"
+    gatilho: "tudo no ARCKHÉ AI ou uma palavra para comentar"
     por_que: "dá o caminho (o site) e uma açêo pequena: comentar CLONAR"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "área aberta\npra você"}
     camera: push
     foco: [0.5, 0.5]
@@ -85,5 +85,5 @@ etapas:
 cta: {ancora: comenta, linha1: "ou comenta", palavra: "CLONAR", linha2: "que eu te mando o link"}
 legenda_envio: "REA: uma área pronta pra você clonar qualquer software — guia em 3 idiomas, 4 passos, teste real, 5 vídeos e cuidados. Reel no modelo de 7 etapas (1º com avatar no quadro 0)."
 canal: lives1
-contexto_youtube: "Short vertical do INEMA.CLUB (Nei Maldaner): montei uma área inteira para você clonar qualquer software — a área REA (Reverse Engineer Anything) no eventos.inema.pro/rea. Imagina ter a sua própria versêo do programa que você usa todo dia. Sozinho você perde semanas e continua pagando assinatura. Nêo precisa ser especialista: o agente de IA faz o trabalho pesado em 4 passos. Na área: guia completo em português, inglês e espanhol, link do repositório oficial, nosso teste real, 5 vídeos do básico ao técnico e os cuidados. Tudo aberto e gratuito. CTA: tudo no inema.club ou comente CLONAR. Título com gancho forte (ex.: 'Clone QUALQUER software: a área pronta e grátis'), com #shorts. Sem citar autores ou canais de origem."
+contexto_youtube: "Short vertical do ARCKHÉ AI (Nei Maldaner): montei uma área inteira para você clonar qualquer software — a área REA (Reverse Engineer Anything) no eventos.ARCKHÉ.pro/rea. Imagina ter a sua própria versêo do programa que você usa todo dia. Sozinho você perde semanas e continua pagando assinatura. Nêo precisa ser especialista: o agente de IA faz o trabalho pesado em 4 passos. Na área: guia completo em português, inglês e espanhol, link do repositório oficial, nosso teste real, 5 vídeos do básico ao técnico e os cuidados. Tudo aberto e gratuito. CTA: tudo no ARCKHÉ AI ou comente CLONAR. Título com gancho forte (ex.: 'Clone QUALQUER software: a área pronta e grátis'), com #shorts. Sem citar autores ou canais de origem."
 youtube_20261012: https://www.youtube.com/shorts/jz1lHYxc2ZA

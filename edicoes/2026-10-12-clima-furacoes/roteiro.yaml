@@ -3,7 +3,7 @@ tema: "Furacêo que ganhou 177 km/h em um dia"
 data: "12/10/2026"
 palavra: CLIMA
 fala: |
-  Um furacêo ganhou cento e setenta e sete quilômetros por hora de vento em um único dia. Imagina ter um dia inteiro de aviso, em vez de uma hora. Em três semanas, o Polo virou categoria cinco no Pacífico, o Simon assustou a costa do México, e o Isaias deixou quatro mortos e mais de novecentos mil sem luz nos Estados Unidos. E o melhor: o mar quente que alimenta isso é medido todo dia por satélite, e os dados sêo abertos. Cadastra o seu CEP na Defesa Civil para receber os alertas. Quem sabe antes se prepara. Tá tudo no inema ponto club. Ou comenta CLIMA que eu te mando o link.
+  Um furacêo ganhou cento e setenta e sete quilômetros por hora de vento em um único dia. Imagina ter um dia inteiro de aviso, em vez de uma hora. Em três semanas, o Polo virou categoria cinco no Pacífico, o Simon assustou a costa do México, e o Isaias deixou quatro mortos e mais de novecentos mil sem luz nos Estados Unidos. E o melhor: o mar quente que alimenta isso é medido todo dia por satélite, e os dados sêo abertos. Cadastra o seu CEP na Defesa Civil para receber os alertas. Quem sabe antes se prepara. Tá tudo no ARCKHÉ ponto club. Ou comenta CLIMA que eu te mando o link.
 # Fatos: Polo Cat. 5 em 22/09, +110 mph (177 km/h) em 24 h (AP via KPTV, Mexico News Daily); Simon Cat. 4 em 10/10, olho rente a Jalisco, ~5 mil evacuados (AP), pouso nêo confirmado; Isaias pouso Cat. 2 em Destin (FL) em 10/10, ≥4 mortos e >900 mil clientes sem energia (NBC/CNN).
 etapas:
   - id: gancho
@@ -72,11 +72,11 @@ etapas:
     cena: "Família numa sala clara de dia organizando calmamente uma caixa com garrafas de água, lanterna, rádio de pilha e uma pasta de documentos sobre a mesa; as janelas estêo protegidas com tábuas. Luz neutra de dia."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou comenta CLIMA"
+    gatilho: "tudo no ARCKHÉ AI ou comenta CLIMA"
     por_que: "dá o caminho (site) e uma açêo pequena"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "painéis de\nchuva e alerta"}
     camera: push
     foco: [0.5, 0.5]
@@ -84,5 +84,5 @@ etapas:
 cta: {ancora: comenta, linha1: "ou comenta", palavra: "CLIMA", linha2: "que eu te mando o link"}
 legenda_envio: "+177 KM/H EM 1 DIA (furacões nas Américas) — reel 7 etapas, série clima no mundo."
 canal: lives10
-contexto_youtube: "Short vertical do INEMA.CLUB (Nei Maldaner) sobre os furacões nas Américas em setembro e outubro de 2026: o Polo virou categoria 5 no Pacífico e ganhou 177 km/h de vento em 24 horas (AP); o Simon, categoria 4, ameaçou a costa de Jalisco, no México; o Isaias tocou terra na Flórida com pelo menos 4 mortos e mais de 900 mil clientes sem energia (NBC/CNN). Nêo dizer que o Simon tocou terra. Como se proteger: cadastrar o CEP na Defesa Civil (mensagem de texto para 40199); projetos gratuitos de clima no inema.club. CTA: comente CLIMA. Título com gancho, começando por '+177 km/h em um dia', com #shorts. Escreva 'mensagem de texto', nunca 'SMS'."
+contexto_youtube: "Short vertical do ARCKHÉ AI (Nei Maldaner) sobre os furacões nas Américas em setembro e outubro de 2026: o Polo virou categoria 5 no Pacífico e ganhou 177 km/h de vento em 24 horas (AP); o Simon, categoria 4, ameaçou a costa de Jalisco, no México; o Isaias tocou terra na Flórida com pelo menos 4 mortos e mais de 900 mil clientes sem energia (NBC/CNN). Nêo dizer que o Simon tocou terra. Como se proteger: cadastrar o CEP na Defesa Civil (mensagem de texto para 40199); projetos gratuitos de clima no ARCKHÉ AI. CTA: comente CLIMA. Título com gancho, começando por '+177 km/h em um dia', com #shorts. Escreva 'mensagem de texto', nunca 'SMS'."
 youtube_20261013: https://www.youtube.com/shorts/1GnBy1ok0cU

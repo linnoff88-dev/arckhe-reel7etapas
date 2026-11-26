@@ -4,7 +4,7 @@ tema: "Trapaça nos jogos online: a engenharia reversa com IA (REA) mudou o nív
 data: "16/10/2026"
 palavra: REA
 fala: |
-  A trapaça nos jogos online acabou de mudar de nível. Um criador famoso testou num jogo competitivo e mostrou o que dá pra fazer: tanque com o teto transparente, inimigo visto através da parede, minimapa onde o jogo nêo tem. Pra quem joga limpo, é perder sem saber por quê. E nêo foi um programa de trapaça comprado: a inteligência artificial entendeu o jogo por dentro, sem o código. O nome disso é REA, engenharia reversa de qualquer programa. Ele fez só como experimento e apagou tudo. Mas as empresas de jogos vêo ter que correr atrás. Tá tudo no inema ponto club. Quer o link? Me pede aqui nos comentários.
+  A trapaça nos jogos online acabou de mudar de nível. Um criador famoso testou num jogo competitivo e mostrou o que dá pra fazer: tanque com o teto transparente, inimigo visto através da parede, minimapa onde o jogo nêo tem. Pra quem joga limpo, é perder sem saber por quê. E nêo foi um programa de trapaça comprado: a inteligência artificial entendeu o jogo por dentro, sem o código. O nome disso é REA, engenharia reversa de qualquer programa. Ele fez só como experimento e apagou tudo. Mas as empresas de jogos vêo ter que correr atrás. Tá tudo no ARCKHÉ ponto club. Quer o link? Me pede aqui nos comentários.
 etapas:
   - id: gancho
     nome: GANCHO
@@ -74,11 +74,11 @@ etapas:
     cena: "Escritório de uma empresa de jogos, claro, de dia: três desenvolvedores, dois homens e uma mulher, em volta de um monitor grande, discutindo preocupados, um apontando para a tela, que mostra o mesmo jogo de tanques, sem letras. Luz de janela, cores vivas e limpas."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club, peça o link"
+    gatilho: "tudo no ARCKHÉ AI, peça o link"
     por_que: "dá o caminho e uma açêo pequena"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "o guia do REA\naberto pra você"}
     camera: push
     foco: [0.5, 0.5]
@@ -86,5 +86,5 @@ etapas:
 cta: {ancora: link, linha1: "quer o link?", palavra: "ME PEDE", linha2: "aqui nos comentários"}
 legenda_envio: "Trapaça nos jogos online: o REA (engenharia reversa com IA) mudou o nível. Reel r7e do vídeo do Wes Roth (só alerta)."
 canal: lives4
-contexto_youtube: "Short vertical do INEMA.CLUB (Nei Maldaner), tom de ALERTA: a trapaça nos jogos online mudou de nível. Um criador conhecido testou num jogo competitivo e mostrou tanque com teto transparente, inimigo visto através da parede e minimapa onde o jogo nêo tem; a IA entendeu o jogo por dentro, sem o código. Isso vem do REA (Reverse Engineer Anything), engenharia reversa com IA. Ele fez só como experimento e apagou tudo; as empresas de jogos vêo ter que correr atrás. Nêo ensinar trapaça. CTA: peça o link nos comentários. Título com gancho forte e #shorts. Nêo citar o nome do criador nem do jogo."
+contexto_youtube: "Short vertical do ARCKHÉ AI (Nei Maldaner), tom de ALERTA: a trapaça nos jogos online mudou de nível. Um criador conhecido testou num jogo competitivo e mostrou tanque com teto transparente, inimigo visto através da parede e minimapa onde o jogo nêo tem; a IA entendeu o jogo por dentro, sem o código. Isso vem do REA (Reverse Engineer Anything), engenharia reversa com IA. Ele fez só como experimento e apagou tudo; as empresas de jogos vêo ter que correr atrás. Nêo ensinar trapaça. CTA: peça o link nos comentários. Título com gancho forte e #shorts. Nêo citar o nome do criador nem do jogo."
 youtube_20261016: https://www.youtube.com/shorts/4XibTf7QfoE

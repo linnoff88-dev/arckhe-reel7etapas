@@ -1,6 +1,6 @@
 # reel7etapas
 
-[![reel7etapas](guia/assets/banner-es.jpg)](https://inematds.github.io/reel7etapas/guia/es/)
+[![reel7etapas](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ reel7etapas es un modelo para escribir videos cortos (Reels, Shorts, TikTok) y u
 
 **Una idea se convierte en un reel 9:16 en 7 etapas de gatillo** — gancho → deseo → miedo → facilidad → descubrimiento → beneficio → comentario — con el avatar de Nei hablando, una imagen por etapa, titular y panel que cambian en la palabra justa del discurso, subtítulos palabra por palabra y el cierre "COMENTA &lt;PALABRA&gt;".
 
-📖 Guía: **https://inematds.github.io/reel7etapas/guia/es/**
+📖 Guía: **https://linnoff88-dev.github.io/arckhe-/guia/es/**
 
 ![Las 7 etapas en el ejemplo JARVIS](edicoes/2026-10-11-jarvis/mapa.jpg)
 
@@ -41,12 +41,12 @@ python3 reel7etapas.py publicar edicoes/<pasta>  # bot do Telegram + YouTube (yt
 
 Portones que bloquean: imagen vertical, clara y sin repetición; todo dentro de la zona segura de Reels/Shorts; subtítulo de máximo 3 palabras y fuente ≥ 64 px; imagen que cambia como máximo cada 3,5 s; habla igual al guion; −14 LUFS; `qa_short.py` de makeshorts aprobado.
 
-Cierre estándar del habla: "Tá tudo no inema ponto club. Ou comenta &lt;PALAVRA&gt; que eu te mando o link." (Está todo en inema punto club. O comenta &lt;PALABRA&gt; y te mando el enlace.)
+Cierre estándar del habla: "Tá tudo no ARCKHÉ ponto club. Ou comenta &lt;PALAVRA&gt; que eu te mando o link." (Está todo en ARCKHÉ punto club. O comenta &lt;PALABRA&gt; y te mando el enlace.)
 
 Ejemplo completo: [`edicoes/2026-10-11-jarvis/roteiro.yaml`](edicoes/2026-10-11-jarvis/roteiro.yaml). Para Claude Code o Codex, la skill está en [`skill/SKILL.md`](skill/SKILL.md).
 
 ## Dependencias
 
-[reelcomenta](https://github.com/inematds/reelcomenta) (transcripción, recorte del rostro, estudio HeyGen, envío), cardshorts (MusicGen, Whisper), explicavideos (estudio HeyGen), Codex CLI (`image_gen`; flux2-klein local solo como respaldo), makeshorts (`qa_short.py`), ffmpeg, Pillow, OpenCV, PyYAML.
+[reelcomenta](https://github.com/linnoff88-dev/reelcomenta) (transcripción, recorte del rostro, estudio HeyGen, envío), cardshorts (MusicGen, Whisper), explicavideos (estudio HeyGen), Codex CLI (`image_gen`; flux2-klein local solo como respaldo), makeshorts (`qa_short.py`), ffmpeg, Pillow, OpenCV, PyYAML.
 
-Parte del ecosistema **[INEMA.CLUB](https://inema.club)**. Licencia MIT.
+Parte del ecosistema **[ARCKHÉ AI](https://ARCKHÉ AI)**. Licencia MIT.

@@ -5,13 +5,13 @@ Mesma lógica do gerar_cena.py da ediçêo 2026-10-18-do-chat-ao-agente (modelo 
 uso: python3 ev_cena.py <pasta-da-edicao>     (precisa de falas.json, avatar/tempos.json e ficha.json)
 
 ficha.json:
- {"marca": "INEMA · ...", "selo": "ALERTA INEMA",
-  "telas": [{"src": "capa/x.png", "de": "f2" | ["f2", "palavra", k?], "selo": "ilustraçêo"|"inema.club"|null, "zoom": .07}],
+ {"marca": "ARCKHÉ · ...", "selo": "ALERTA ARCKHÉ",
+  "telas": [{"src": "capa/x.png", "de": "f2" | ["f2", "palavra", k?], "selo": "ilustraçêo"|"ARCKHÉ AI"|null, "zoom": .07}],
             (a 1ª tela é a abertura, de -1.0; cada tela vai até o início da seguinte)
   "paineis": [{"de": "f1" | ["f1","palavra"], "ate": "f2"?, "k": "TÍTULO", "borda": "red|am|vd",
                "itens": [["f1", "palavra", "texto", k?]], "contador": {"ate": 1700, "de": 0, "dec": 0, "em": ["f1","1.700"],
                "cor": "#ff2a1f", "unid": "..."}, "l": "linha pequena"}],
-  "cta": {"em": ["f7","pede"], "a": "...", "b": "..."}, "club": {"em": ["f7","inema.club"], "a": "inema.club", "b": "..."},
+  "cta": {"em": ["f7","pede"], "a": "...", "b": "..."}, "club": {"em": ["f7","ARCKHÉ AI"], "a": "ARCKHÉ AI", "b": "..."},
   "fonte": "<b>...</b> · ...", "cores": {"palavra": "#hex"}}
 """
 import difflib, json, re, sys, unicodedata
@@ -105,7 +105,7 @@ club = {"ini": em(*F["club"]["em"]), "fim": DUR, "a": F["club"]["a"], "b": F["cl
 fontes = [{"ini": .3, "fim": DUR, "html": F["fonte"]}]
 
 CORES = {n(k): v for k, v in F.get("cores", {}).items()}
-CORES.setdefault("inemaclub", "#FACC15"); CORES.setdefault("comentarios", "#FACC15"); CORES.setdefault("link", "#FACC15")
+CORES.setdefault("ARCKHÉclub", "#FACC15"); CORES.setdefault("comentarios", "#FACC15"); CORES.setdefault("link", "#FACC15")
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:

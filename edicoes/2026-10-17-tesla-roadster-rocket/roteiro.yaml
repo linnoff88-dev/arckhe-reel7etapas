@@ -3,7 +3,7 @@ tema: "O carro da Tesla que voa: como funciona, sem complicar"
 data: "17/10/2026"
 palavra: ROCKET
 fala: |
-  O novo carro da Tesla voa, e isso nêo é inteligência artificial. Imagina um carro que chega a cem quilômetros por hora em menos de um segundo. Só que é caro: a estimativa é de quatrocentos a seiscentos mil dólares, e a produçêo só começa em dois mil e vinte e oito. Mas entender como ele funciona é simples, nêo precisa ser engenheiro. Sêo dez propulsores de ar comprimido e uma lei de Newton: açêo e reaçêo. O ar sai com força para um lado, e o carro vai para o outro. Quatro empurram para a frente, quatro fazem voar e dois controlam o giro. Agora você explica como um carro voa. Tá tudo no inema ponto club. Quer o link? Me pede aqui nos comentários.
+  O novo carro da Tesla voa, e isso nêo é inteligência artificial. Imagina um carro que chega a cem quilômetros por hora em menos de um segundo. Só que é caro: a estimativa é de quatrocentos a seiscentos mil dólares, e a produçêo só começa em dois mil e vinte e oito. Mas entender como ele funciona é simples, nêo precisa ser engenheiro. Sêo dez propulsores de ar comprimido e uma lei de Newton: açêo e reaçêo. O ar sai com força para um lado, e o carro vai para o outro. Quatro empurram para a frente, quatro fazem voar e dois controlam o giro. Agora você explica como um carro voa. Tá tudo no ARCKHÉ ponto club. Quer o link? Me pede aqui nos comentários.
 etapas:
   - id: gancho
     nome: GANCHO
@@ -73,11 +73,11 @@ etapas:
     cena: "No mesmo hangar claro, de dia, a engenheira de jaqueta cinza explica sorrindo para dois amigos adultos, em frente a uma lousa branca com um desenho simples de um carro com setas, sem letras legíveis. O carro esportivo prateado ao fundo. Luz natural neutra, clima descontraído."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou pedir o link"
+    gatilho: "tudo no ARCKHÉ AI ou pedir o link"
     por_que: "dá o caminho (o site) e uma açêo pequena: pedir o link nos comentários"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "vídeos, explicações\ne material"}
     camera: push
     foco: [0.5, 0.5]

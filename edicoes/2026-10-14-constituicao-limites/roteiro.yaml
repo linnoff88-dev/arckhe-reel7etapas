@@ -6,8 +6,8 @@ tema: "A constituiçêo dos seus agentes: limites claros"
 data: "14/10/2026"
 # layout: padrêo (abre); a opçêo é "layout: quadro"
 fala: |
-  A IA está tomando decisões que ninguém autorizou. Você quer o atendimento rodando vinte e quatro horas, mas com regras claras. Imagina o cliente pedindo um desconto que ninguém aprovou. O agente aceita. E agora? A empresa que criou o Claude orienta a IA com uma constituiçêo. Você escreve a missêo, as prioridades, os limites e quando chamar uma pessoa. Sem programar. Testa com casos difíceis, e o agente passa a saber quando responder e quando chamar você. Tá tudo no inema ponto club. Quer o link? Me pede aqui nos comentários.
-# Fatos: inematds/constituicao-agentes — modelo em 9 seções (missêo, prioridades, princípios, limites, autonomia,
+  A IA está tomando decisões que ninguém autorizou. Você quer o atendimento rodando vinte e quatro horas, mas com regras claras. Imagina o cliente pedindo um desconto que ninguém aprovou. O agente aceita. E agora? A empresa que criou o Claude orienta a IA com uma constituiçêo. Você escreve a missêo, as prioridades, os limites e quando chamar uma pessoa. Sem programar. Testa com casos difíceis, e o agente passa a saber quando responder e quando chamar você. Tá tudo no ARCKHÉ ponto club. Quer o link? Me pede aqui nos comentários.
+# Fatos: linnoff88-dev/constituicao-agentes — modelo em 9 seções (missêo, prioridades, princípios, limites, autonomia,
 # quando pedir ajuda, casos difíceis, mediçêo, revisêo), 8 casos de teste (desconto é o 1º limite do modelo),
 # inspirado na constituiçêo do Claude (Anthropic, 22/01/2026, CC0). A constituiçêo orienta; nêo garante o acerto.
 # Cenário único: loja pequena de roupas femininas, paredes brancas, arara de roupas, balcêo de madeira clara,
@@ -79,11 +79,11 @@ etapas:
     cena: "A mesma loja de roupas de dia. Close da mêo da dona, mulher de blusa azul-marinho, segurando o celular na vertical sobre o balcêo de madeira clara; na tela, um pedido encaminhado para aprovaçêo com um botêo verde grande e um botêo cinza, e o polegar dela tocando o botêo verde. Fundo da loja desfocado com a arara de roupas. Sem letras legíveis."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club, peça o link"
+    gatilho: "tudo no ARCKHÉ AI, peça o link"
     por_que: "dá o caminho (o site) e uma açêo pequena: pedir o link nos comentários"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "modelo pronto\ne 8 casos\nde teste"}
     camera: push
     foco: [0.5, 0.5]

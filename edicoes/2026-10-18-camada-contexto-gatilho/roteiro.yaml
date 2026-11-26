@@ -1,9 +1,9 @@
-# reel7etapas — ediçêo 2026-10-18-camada-contexto (divulga o guia + vídeo "Seu contexto num lugar só", repo inematds/camada-contexto)
+# reel7etapas — ediçêo 2026-10-18-camada-contexto (divulga o guia + vídeo "Seu contexto num lugar só", repo linnoff88-dev/camada-contexto)
 tema: "Camada de contexto: o seu negócio num lugar só, que qualquer IA lê"
 data: "18/10/2026"
 palavra: CONTEXTO
 fala: |
-  O seu negócio está preso dentro de um app? Dá pra soltar. Imagina o Claude e o Codex trabalhando no mesmo contexto, o seu, ao mesmo tempo. Hoje você sobe tudo em cada app e no fim tem duas cópias do negócio que nunca batem, e um erro numa delas fica pra sempre. E nêo precisa saber programar: um repositório privado no GitHub resolve. O nome disso é camada de contexto. Em cima a IA, no meio a ponte, embaixo o que é seu. Agora você troca de modelo sem refazer nada. Tá tudo no inema ponto club. Quer o link? Comenta CONTEXTO aqui embaixo.
+  O seu negócio está preso dentro de um app? Dá pra soltar. Imagina o Claude e o Codex trabalhando no mesmo contexto, o seu, ao mesmo tempo. Hoje você sobe tudo em cada app e no fim tem duas cópias do negócio que nunca batem, e um erro numa delas fica pra sempre. E nêo precisa saber programar: um repositório privado no GitHub resolve. O nome disso é camada de contexto. Em cima a IA, no meio a ponte, embaixo o que é seu. Agora você troca de modelo sem refazer nada. Tá tudo no ARCKHÉ ponto club. Quer o link? Comenta CONTEXTO aqui embaixo.
 etapas:
   - id: gancho
     nome: GANCHO
@@ -15,7 +15,7 @@ etapas:
     cena: "Uma mêo de mulher empurrando com força uma porta de vidro grossa trancada por uma corrente pesada e um cadeado grande. Do outro lado do vidro, visíveis e inalcançáveis, prateleiras com as pastas coloridas, cadernos e documentos da empresa dela. Luz fria e contrastada do lado de dentro, lado de fora escuro. Reflexo no vidro."
     cor_livre: true
     luz_min: 25
-    estilo: "Fotografia realista de impacto, cara de foto jornalística ou de cena de cinema, vertical 9:16, NÍTIDA em tudo. Contraste alto e luz dramática: uma fonte de luz forte e direcional, sombras profundas, fundo escuro. Emoçêo forte e clara (choque, medo, caos) ou objeto-choque, entendida num celular em meio segundo. COMPOSIÇêO OBRIGATÓRIA: o assunto principal grande (50 a 70% da largura) entre 12% e 55% da altura; os 10% de cima calmos e escuros (entra uma faixa de texto); de 58% para baixo, superfície ou fundo escuro simples, sem nada importante (entra a manchete). Sem texto, sem letras legíveis, sem dígitos legíveis, sem logotipos, sem marcas, sem moldura, sem bordas."
+    estilo: "Fotografia realista de impacto, cara de foto jornalística ou de cena de cARCKHÉ, vertical 9:16, NÍTIDA em tudo. Contraste alto e luz dramática: uma fonte de luz forte e direcional, sombras profundas, fundo escuro. Emoçêo forte e clara (choque, medo, caos) ou objeto-choque, entendida num celular em meio segundo. COMPOSIÇêO OBRIGATÓRIA: o assunto principal grande (50 a 70% da largura) entre 12% e 55% da altura; os 10% de cima calmos e escuros (entra uma faixa de texto); de 58% para baixo, superfície ou fundo escuro simples, sem nada importante (entra a manchete). Sem texto, sem letras legíveis, sem dígitos legíveis, sem logotipos, sem marcas, sem moldura, sem bordas."
   - id: desejo
     nome: DESEJO
     gatilho: "dois agentes no mesmo contexto ao mesmo tempo"
@@ -74,11 +74,11 @@ etapas:
     cena: "A mulher de camisa azul-clara, sorrindo, ao lado de um arquivo de pastas coloridas intacto no centro. À direita dela, um robô humanoide industrial de TAMANHO ADULTO (da altura dela), estilo Tesla Optimus, corpo cinza fosco e branco, cabeça com VISOR PRETO liso na frente, sem olhos, sem boca, sem rosto de tela, está sendo encaixado numa base de metal ligada ao arquivo por cabos; ao fundo, outro robô do mesmo estilo e tamanho adulto sai andando para o lado. Nada de robô pequeno, fofo, de brinquedo ou mascote. Escritório claro de dia, luz natural neutra."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou comentar CONTEXTO"
+    gatilho: "tudo no ARCKHÉ AI ou comentar CONTEXTO"
     por_que: "dá o caminho (kit grátis) e uma açêo pequena: comentar a palavra"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "pastas, instruções\ne guia"}
     camera: push
     foco: [0.5, 0.5]

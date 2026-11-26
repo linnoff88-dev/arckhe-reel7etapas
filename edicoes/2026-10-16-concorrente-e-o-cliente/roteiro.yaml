@@ -3,7 +3,7 @@ tema: "O maior concorrente do software por assinatura vai ser o profissional que
 data: "16/10/2026"
 palavra: REA
 fala: |
-  O maior concorrente dos programas por assinatura vai ser quem usava eles. O contador que conhece cada tela do sistema. A dentista que sabe tudo o que falta na agenda. Pra empresa de software, é o pior cenário: o cliente sabe exatamente o que presta e o que sobra. E ele nêo precisa saber programar: descreve em português e a inteligência artificial escreve o código. Junta isso com o REA, a engenharia reversa que entende como o programa original funciona, e nasce um concorrente. Feito por quem vive o problema todo dia, mais simples e mais barato. Tá tudo no inema ponto club. Quer o link? Me pede aqui nos comentários.
+  O maior concorrente dos programas por assinatura vai ser quem usava eles. O contador que conhece cada tela do sistema. A dentista que sabe tudo o que falta na agenda. Pra empresa de software, é o pior cenário: o cliente sabe exatamente o que presta e o que sobra. E ele nêo precisa saber programar: descreve em português e a inteligência artificial escreve o código. Junta isso com o REA, a engenharia reversa que entende como o programa original funciona, e nasce um concorrente. Feito por quem vive o problema todo dia, mais simples e mais barato. Tá tudo no ARCKHÉ ponto club. Quer o link? Me pede aqui nos comentários.
 etapas:
   - id: gancho
     nome: GANCHO
@@ -72,11 +72,11 @@ etapas:
     cena: "Consultório odontológico claro de dia: uma dentista de uns 40 anos, de jaleco branco, sorri mostrando num tablet a agenda simples que ela mesma fez, em blocos coloridos sem letras, para uma recepcionista sorridente. Luz clara de dia, cores vivas e limpas."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club, peça o link"
+    gatilho: "tudo no ARCKHÉ AI, peça o link"
     por_que: "dá o caminho e uma açêo pequena"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "guia aberto\npra você"}
     camera: push
     foco: [0.5, 0.5]
@@ -84,5 +84,5 @@ etapas:
 cta: {ancora: link, linha1: "quer o link?", palavra: "ME PEDE", linha2: "aqui nos comentários"}
 legenda_envio: "O concorrente é o cliente: o profissional que usava o software vai fazer o dele com REA + vibe code. Reel r7e do vídeo do Wes Roth."
 canal: lives4
-contexto_youtube: "Short vertical do INEMA.CLUB (Nei Maldaner): o maior concorrente dos programas por assinatura (SaaS) vai ser o profissional que usava eles — o contador que conhece cada tela, a dentista que sabe o que falta na agenda. Ele descreve em português e a IA escreve o código (vibe code); com o REA (Reverse Engineer Anything) entende como o original funciona. Nasce um concorrente mais simples e mais barato, feito por quem vive o problema. CTA: peça o link nos comentários. Título com gancho forte e #shorts."
+contexto_youtube: "Short vertical do ARCKHÉ AI (Nei Maldaner): o maior concorrente dos programas por assinatura (SaaS) vai ser o profissional que usava eles — o contador que conhece cada tela, a dentista que sabe o que falta na agenda. Ele descreve em português e a IA escreve o código (vibe code); com o REA (Reverse Engineer Anything) entende como o original funciona. Nasce um concorrente mais simples e mais barato, feito por quem vive o problema. CTA: peça o link nos comentários. Título com gancho forte e #shorts."
 youtube_20261016: https://www.youtube.com/shorts/7l3r-trsbtk

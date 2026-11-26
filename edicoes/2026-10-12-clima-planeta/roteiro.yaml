@@ -3,7 +3,7 @@ tema: "Dois meses seguidos acima de 1,5 °C + El Niño histórico"
 data: "12/10/2026"
 palavra: CLIMA
 fala: |
-  Dois meses seguidos acima do grau e meio que o Acordo de Paris tenta evitar. Imagina saber como vai ser o próximo verêo antes de todo mundo. O Copernicus mediu: este foi o segundo setembro mais quente da história, e os oceanos bateram recorde. E o El Niño tem oitenta e três por cento de chance de ser o mais forte desde mil novecentos e cinquenta. E o melhor: dá pra acompanhar tudo isso de graça, com dados oficiais. Painel de chuva, alerta no CEP e previsêo de quinze dias. Você se prepara antes do calor e da chuva. Tá tudo no inema ponto club. Ou comenta CLIMA que eu te mando o link.
+  Dois meses seguidos acima do grau e meio que o Acordo de Paris tenta evitar. Imagina saber como vai ser o próximo verêo antes de todo mundo. O Copernicus mediu: este foi o segundo setembro mais quente da história, e os oceanos bateram recorde. E o El Niño tem oitenta e três por cento de chance de ser o mais forte desde mil novecentos e cinquenta. E o melhor: dá pra acompanhar tudo isso de graça, com dados oficiais. Painel de chuva, alerta no CEP e previsêo de quinze dias. Você se prepara antes do calor e da chuva. Tá tudo no ARCKHÉ ponto club. Ou comenta CLIMA que eu te mando o link.
 # Fatos: Copernicus C3S (12/10/2026): setembro +1,63 °C sobre o pré-industrial, 2º setembro mais quente, oceanos com recorde para o mês; agosto +1,65 °C, empatado como mês mais quente. NOAA CPC (08/10/2026): 83% de chance de El Niño histórico em out–dez.
 etapas:
   - id: gancho
@@ -72,11 +72,11 @@ etapas:
     cena: "Família brasileira numa varanda clara de dia, tranquila, com garrafas de água, um ventilador e plantas regadas; a mêe mostra no celular a previsêo para os filhos. Céu azul com nuvens ao fundo. Luz neutra de dia."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou comenta CLIMA"
+    gatilho: "tudo no ARCKHÉ AI ou comenta CLIMA"
     por_que: "dá o caminho (site) e uma açêo pequena"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "painéis de\nchuva e alerta"}
     camera: push
     foco: [0.5, 0.5]
@@ -84,5 +84,5 @@ etapas:
 cta: {ancora: comenta, linha1: "ou comenta", palavra: "CLIMA", linha2: "que eu te mando o link"}
 legenda_envio: "+1,5 °C, 2 MESES SEGUIDOS (planeta e El Niño) — reel 7 etapas, série clima no mundo."
 canal: lives10
-contexto_youtube: "Short vertical do INEMA.CLUB (Nei Maldaner): agosto e setembro de 2026 ficaram acima de 1,5 °C sobre a era pré-industrial (Copernicus); setembro foi o 2º mais quente da história para o mês, com oceanos em recorde; a NOAA calcula 83% de chance de o El Niño ser o mais forte desde 1950 (08/10/2026). Como se preparar: painel de chuva, alerta da Defesa Civil no CEP (mensagem de texto para 40199) e previsêo de 15 dias; projetos gratuitos de clima no inema.club. CTA: comente CLIMA. Título com gancho, começando por '+1,5 °C dois meses seguidos', com #shorts. Escreva 'mensagem de texto', nunca 'SMS'."
+contexto_youtube: "Short vertical do ARCKHÉ AI (Nei Maldaner): agosto e setembro de 2026 ficaram acima de 1,5 °C sobre a era pré-industrial (Copernicus); setembro foi o 2º mais quente da história para o mês, com oceanos em recorde; a NOAA calcula 83% de chance de o El Niño ser o mais forte desde 1950 (08/10/2026). Como se preparar: painel de chuva, alerta da Defesa Civil no CEP (mensagem de texto para 40199) e previsêo de 15 dias; projetos gratuitos de clima no ARCKHÉ AI. CTA: comente CLIMA. Título com gancho, começando por '+1,5 °C dois meses seguidos', com #shorts. Escreva 'mensagem de texto', nunca 'SMS'."
 youtube_20261013: https://www.youtube.com/shorts/XlQYFR3BSoI

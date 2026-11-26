@@ -1,9 +1,9 @@
-# reel7etapas — ediçêo 2026-10-11-videos-com-ia (área Vídeos com IA: https://eventos.inema.pro/videos/)
+# reel7etapas — ediçêo 2026-10-11-videos-com-ia (área Vídeos com IA: https://eventos.ARCKHÉ.pro/videos/)
 tema: "Crie vídeo automático com uma frase"
 data: "11/10/2026"
 palavra: VÍDEO
 fala: |
-  Crie vídeo automático com uma frase. Imagina ter vídeo novo no seu canal toda semana, ou até todo dia. Hoje todo mundo edita no PC ou no celular, mas dá trabalho, toma horas, e programa bom de ediçêo custa caro. E você nêo precisa saber editar nem aparecer na câmera. O INEMA juntou todos os sistemas de vídeo num lugar só: explicativo com avatar, documentário, reel, filme a partir de fotos, anúncio e até clipe de música. Você escreve uma frase, e o sistema faz o roteiro, a voz, a montagem e publica. Simples, em escala, com projetos abertos e gratuitos. Tá tudo no inema ponto club. Ou comenta VÍDEO que eu te mando o link.
+  Crie vídeo automático com uma frase. Imagina ter vídeo novo no seu canal toda semana, ou até todo dia. Hoje todo mundo edita no PC ou no celular, mas dá trabalho, toma horas, e programa bom de ediçêo custa caro. E você nêo precisa saber editar nem aparecer na câmera. O ARCKHÉ juntou todos os sistemas de vídeo num lugar só: explicativo com avatar, documentário, reel, filme a partir de fotos, anúncio e até clipe de música. Você escreve uma frase, e o sistema faz o roteiro, a voz, a montagem e publica. Simples, em escala, com projetos abertos e gratuitos. Tá tudo no ARCKHÉ ponto club. Ou comenta VÍDEO que eu te mando o link.
 # As 7 etapas: cada uma entra na palavra 'ancora' da fala (minúscula, sem acento) e troca imagem, câmera, manchete e destaque.
 # camera: push | pull | pan_dir | pan_esq | sobe   ·   foco: [x, y] (0–1) do plano fechado   ·   destaque: cartêo à direita do avatar
 # 'gatilho' e 'por_que' nêo aparecem no vídeo: vêo para o mapa.jpg (a explicaçêo do modelo).
@@ -74,17 +74,17 @@ etapas:
     cena: "Pequeno estúdio caseiro de manhê: uma pessoa com uma xícara de café sorri diante de três monitores lado a lado, cada um mostrando um vídeo diferente pronto, com barras de progresso completas e checks verdes. Luz do sol dourada entrando pela janela."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou uma palavra para comentar"
+    gatilho: "tudo no ARCKHÉ AI ou uma palavra para comentar"
     por_que: "dá o caminho (o site) e uma açêo pequena e fácil: comentar uma palavra"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "sistemas,\nguias e cursos\nde vídeo"}
     camera: push
     foco: [0.5, 0.5]
-    cena: "Mêo segurando um smartphone na vertical, numa sala clara e iluminada de dia com bokeh dourado e luminoso ao fundo. Na tela do celular, no alto, um vídeo vertical mostrando uma claquete de cinema dourada brilhando; embaixo, a área de comentários com avatares redondos, corações e balões de comentário, sem letras legíveis. Imagem clara e luminosa."
+    cena: "Mêo segurando um smartphone na vertical, numa sala clara e iluminada de dia com bokeh dourado e luminoso ao fundo. Na tela do celular, no alto, um vídeo vertical mostrando uma claquete de cARCKHÉ dourada brilhando; embaixo, a área de comentários com avatares redondos, corações e balões de comentário, sem letras legíveis. Imagem clara e luminosa."
 cta: {ancora: comenta, linha1: "ou comenta", palavra: "VÍDEO", linha2: "que eu te mando o link"}
-legenda_envio: "CRIE VÍDEO AUTOMÁTICO COM UMA FRASE — reel 7 etapas sobre a área Vídeos com IA (https://eventos.inema.pro/videos/)."
-contexto_youtube: "Short vertical do INEMA.CLUB: Crie vídeo automático com uma frase. Apresenta a área Vídeos com IA do INEMA (https://eventos.inema.pro/videos/), que reúne num lugar só todos os sistemas de vídeo abertos e gratuitos: explicativo com avatar, documentário, reel, filme a partir de fotos, anúncio e clipe de música, cada um com guia. Inclua o link https://eventos.inema.pro/videos/ no topo da descriçêo."
+legenda_envio: "CRIE VÍDEO AUTOMÁTICO COM UMA FRASE — reel 7 etapas sobre a área Vídeos com IA (https://eventos.ARCKHÉ.pro/videos/)."
+contexto_youtube: "Short vertical do ARCKHÉ AI: Crie vídeo automático com uma frase. Apresenta a área Vídeos com IA do ARCKHÉ (https://eventos.ARCKHÉ.pro/videos/), que reúne num lugar só todos os sistemas de vídeo abertos e gratuitos: explicativo com avatar, documentário, reel, filme a partir de fotos, anúncio e clipe de música, cada um com guia. Inclua o link https://eventos.ARCKHÉ.pro/videos/ no topo da descriçêo."
 canal: lives1
 youtube_20261011: https://www.youtube.com/shorts/IXet6B0PzZI

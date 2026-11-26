@@ -3,7 +3,7 @@ tema: "Quando a IA diz nêo, quebre essa restriçêo"
 data: "12/10/2026"
 palavra: LIBERA
 fala: |
-  Quando a inteligência artificial diz nêo, tem um jeito de quebrar essa restriçêo. Vou te mostrar. Imagina o programa que você mais usa, com o botêo que sempre faltou, do seu jeito. Só que os modelos famosos às vezes travam no meio e se recusam a desmontar o programa. E o melhor: nêo precisa programar. Você só descreve o que quer. Num teste, um modelo aberto, sem trava, junto com o REA, refez o player de vídeo do Mac com velocidade livre, por quatro dólares. É o seu agente trabalhando sem barreira, no seu computador. Tá tudo no inema ponto club. Ou comenta LIBERA que eu te mando o link.
+  Quando a inteligência artificial diz nêo, tem um jeito de quebrar essa restriçêo. Vou te mostrar. Imagina o programa que você mais usa, com o botêo que sempre faltou, do seu jeito. Só que os modelos famosos às vezes travam no meio e se recusam a desmontar o programa. E o melhor: nêo precisa programar. Você só descreve o que quer. Num teste, um modelo aberto, sem trava, junto com o REA, refez o player de vídeo do Mac com velocidade livre, por quatro dólares. É o seu agente trabalhando sem barreira, no seu computador. Tá tudo no ARCKHÉ ponto club. Ou comenta LIBERA que eu te mando o link.
 # Fato da etapa DESCOBERTA: na referência, um modelo aberto sem trava (GLM) com o REA refez o QuickTime ("Tempo", velocidade granular); a 1ª versêo custou US$ 4 e saiu ~80% num pedido só.
 # As 7 etapas: cada uma entra na palavra 'ancora' da fala (minúscula, sem acento) e troca imagem, câmera, manchete e destaque.
 # camera: push | pull | pan_dir | pan_esq | sobe   ·   foco: [x, y] (0–1) do plano fechado   ·   destaque: cartêo à direita do avatar
@@ -74,11 +74,11 @@ etapas:
     cena: "Homem de uns 35 anos num escritório claro de dia, sorrindo e de braços cruzados ao lado de um computador de mesa; da tela sai uma pequena figura robótica dourada e amigável, já sem correntes, com as correntes partidas no chêo. Luz natural, cores quentes, ambiente bem iluminado."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou uma palavra para comentar"
+    gatilho: "tudo no ARCKHÉ AI ou uma palavra para comentar"
     por_que: "dá o caminho (o site) e uma açêo pequena: comentar LIBERA"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "cursos e\nprojetos\nabertos"}
     camera: push
     foco: [0.5, 0.5]
@@ -86,5 +86,5 @@ etapas:
 cta: {ancora: comenta, linha1: "ou comenta", palavra: "LIBERA", linha2: "que eu te mando o link"}
 legenda_envio: "A IA DISSE NêO? QUEBRE A TRAVA — reel no modelo de 7 etapas (gancho → desejo → medo → facilidade → descoberta → benefício → comentário)."
 canal: lives4
-contexto_youtube: "Short vertical do INEMA.CLUB (Nei Maldaner): quando a inteligência artificial diz nêo, tem um jeito de quebrar essa restriçêo. Imagine o programa que você mais usa com o botêo que sempre faltou. Os modelos famosos às vezes travam e se recusam a desmontar o programa. Nêo precisa programar: você descreve o que quer. Num teste, um modelo aberto sem trava, junto com o REA (Reverse Engineer Anything), refez o player de vídeo do Mac com velocidade livre por quatro dólares. É o seu agente sem barreira, no seu computador. CTA: tudo no inema.club ou comente LIBERA. Título com gancho forte, começando por 'A IA disse NêO? Quebre a trava', com #shorts. Sem citar autores ou canais de origem."
+contexto_youtube: "Short vertical do ARCKHÉ AI (Nei Maldaner): quando a inteligência artificial diz nêo, tem um jeito de quebrar essa restriçêo. Imagine o programa que você mais usa com o botêo que sempre faltou. Os modelos famosos às vezes travam e se recusam a desmontar o programa. Nêo precisa programar: você descreve o que quer. Num teste, um modelo aberto sem trava, junto com o REA (Reverse Engineer Anything), refez o player de vídeo do Mac com velocidade livre por quatro dólares. É o seu agente sem barreira, no seu computador. CTA: tudo no ARCKHÉ AI ou comente LIBERA. Título com gancho forte, começando por 'A IA disse NêO? Quebre a trava', com #shorts. Sem citar autores ou canais de origem."
 youtube_20261012: https://www.youtube.com/shorts/hNwZMs_PSQc

@@ -3,7 +3,7 @@ tema: "Faça vídeos virais direto, em escala"
 data: "12/10/2026"
 palavra: VIRAL
 fala: |
-  Você manda uma ideia e recebe um vídeo viral pronto, e dá pra fazer isso em escala. Imagina publicar vídeo todo dia no seu canal, sem travar na ediçêo. Tem gente gastando horas, ou pagando editor caro, por cada vídeo curto. E o melhor: o projeto é aberto e de graça, qualquer um pode usar. Ele se chama reel sete etapas: um modelo com sete gatilhos, do gancho ao comentário. O agente escreve o roteiro, gera as imagens, coloca o avatar e confere tudo antes de publicar. Em dois dias, saíram dez vídeos com ele. Tá tudo no inema ponto club. Ou comenta VIRAL que eu te mando o link.
+  Você manda uma ideia e recebe um vídeo viral pronto, e dá pra fazer isso em escala. Imagina publicar vídeo todo dia no seu canal, sem travar na ediçêo. Tem gente gastando horas, ou pagando editor caro, por cada vídeo curto. E o melhor: o projeto é aberto e de graça, qualquer um pode usar. Ele se chama reel sete etapas: um modelo com sete gatilhos, do gancho ao comentário. O agente escreve o roteiro, gera as imagens, coloca o avatar e confere tudo antes de publicar. Em dois dias, saíram dez vídeos com ele. Tá tudo no ARCKHÉ ponto club. Ou comenta VIRAL que eu te mando o link.
 # Prova da etapa BENEFÍCIO: 10 edições com youtube_ no roteiro.yaml, publicadas em 11 e 12/10/2026 (grep -l youtube_2026 edicoes/*/roteiro.yaml).
 etapas:
   - id: gancho
@@ -72,11 +72,11 @@ etapas:
     cena: "Uma parede clara de estúdio de dia, com luz da janela, coberta por uma grade de dez smartphones verticais pendurados lado a lado, cada um tocando um vídeo curto diferente e colorido; uma pessoa ao centro, de costas, olha para a parede com os braços abertos, comemorando. Cores quentes, ambiente bem iluminado."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou uma palavra para comentar"
+    gatilho: "tudo no ARCKHÉ AI ou uma palavra para comentar"
     por_que: "dá o caminho (o site) e uma açêo pequena: comentar VIRAL"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "cursos e\nprojetos\nabertos"}
     camera: push
     foco: [0.5, 0.5]
@@ -84,5 +84,5 @@ etapas:
 cta: {ancora: comenta, linha1: "ou comenta", palavra: "VIRAL", linha2: "que eu te mando o link"}
 legenda_envio: "FAÇA VÍDEOS VIRAIS DIRETO, EM ESCALA — reel sobre o próprio reel7etapas (r7e): uma ideia vira vídeo viral em 7 etapas, aberto e de graça; 10 vídeos em 2 dias."
 canal: lives1
-contexto_youtube: "Short vertical do INEMA.CLUB (Nei Maldaner) sobre o projeto aberto reel7etapas: você manda uma ideia e recebe um vídeo viral pronto, em escala. Modelo com 7 gatilhos (gancho, desejo, medo, facilidade, descoberta, benefício, comentário); o agente escreve o roteiro, gera as imagens, coloca o avatar e confere tudo antes de publicar. Projeto aberto e gratuito (MIT), qualquer um pode usar: github.com/inematds/reel7etapas e guia https://inematds.github.io/reel7etapas/guia/. Em dois dias saíram 10 vídeos com ele. CTA: tudo no inema.club ou comente VIRAL. Título com gancho forte (ex.: 'Faça vídeos VIRAIS direto, em escala'), com #shorts."
+contexto_youtube: "Short vertical do ARCKHÉ AI (Nei Maldaner) sobre o projeto aberto reel7etapas: você manda uma ideia e recebe um vídeo viral pronto, em escala. Modelo com 7 gatilhos (gancho, desejo, medo, facilidade, descoberta, benefício, comentário); o agente escreve o roteiro, gera as imagens, coloca o avatar e confere tudo antes de publicar. Projeto aberto e gratuito (MIT), qualquer um pode usar: github.com/linnoff88-dev/reel7etapas e guia https://linnoff88-dev.github.io/arckhe-/guia/. Em dois dias saíram 10 vídeos com ele. CTA: tudo no ARCKHÉ AI ou comente VIRAL. Título com gancho forte (ex.: 'Faça vídeos VIRAIS direto, em escala'), com #shorts."
 youtube_20261012: https://www.youtube.com/shorts/BWMvag01rSA

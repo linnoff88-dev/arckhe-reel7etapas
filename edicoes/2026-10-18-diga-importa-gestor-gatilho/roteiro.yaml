@@ -1,9 +1,9 @@
-# reel7etapas — ediçêo 2026-10-18-diga-o-que-importa (divulga o guia + vídeo "Diga o que importa", repo inematds/diga-o-que-importa)
+# reel7etapas — ediçêo 2026-10-18-diga-o-que-importa (divulga o guia + vídeo "Diga o que importa", repo linnoff88-dev/diga-o-que-importa)
 tema: "O gestor já sabe o mais difícil: só falta falar com o agente (regra 5-4-3)"
 data: "18/10/2026"
 palavra: AGENTE
 fala: |
-  Você já sabe o mais difícil. Seus processos, seus clientes, seus fornecedores e a sua equipe. Imagina tudo isso trabalhando por você, do seu jeito. Sem isso, você paga caro por um sistema que nêo entende a sua empresa. E nêo precisa ser programador: é como integrar um funcionário novo. O nome disso é regra cinco, quatro, três: cinco perguntas, quatro níveis de autonomia e três casos de teste para o seu agente de IA. Agora o seu negócio funciona do seu jeito, mesmo quando você nêo está. Tá tudo no inema ponto club. Quer o link? Me pede aqui nos comentários.
+  Você já sabe o mais difícil. Seus processos, seus clientes, seus fornecedores e a sua equipe. Imagina tudo isso trabalhando por você, do seu jeito. Sem isso, você paga caro por um sistema que nêo entende a sua empresa. E nêo precisa ser programador: é como integrar um funcionário novo. O nome disso é regra cinco, quatro, três: cinco perguntas, quatro níveis de autonomia e três casos de teste para o seu agente de IA. Agora o seu negócio funciona do seu jeito, mesmo quando você nêo está. Tá tudo no ARCKHÉ ponto club. Quer o link? Me pede aqui nos comentários.
 etapas:
   - id: gancho
     nome: GANCHO
@@ -15,7 +15,7 @@ etapas:
     cena: "Padaria lotada de clientes na hora do pico. No centro, um funcionário novo de uns 20 anos, crachá no peito e avental, perdido e apavorado, uma bandeja de pêes escorregando das mêos com pêes voando no ar. Clientes impacientes apontando para ele. Ao fundo, o dono, homem de uns 50 anos de cabelo grisalho e avental azul-marinho, de costas, sem olhar. Luz dura de cima, sombras fortes, sensaçêo de caos."
     cor_livre: true
     luz_min: 25
-    estilo: "Fotografia realista de impacto, cara de foto jornalística ou de cena de cinema, vertical 9:16, NÍTIDA em tudo. Contraste alto e luz dramática: uma fonte de luz forte e direcional, sombras profundas, fundo escuro. Emoçêo forte e clara (choque, medo, caos) ou objeto-choque, entendida num celular em meio segundo. COMPOSIÇêO OBRIGATÓRIA: o assunto principal grande (50 a 70% da largura) entre 12% e 55% da altura; os 10% de cima calmos e escuros (entra uma faixa de texto); de 58% para baixo, superfície ou fundo escuro simples, sem nada importante (entra a manchete). Sem texto, sem letras legíveis, sem dígitos legíveis, sem logotipos, sem marcas, sem moldura, sem bordas."
+    estilo: "Fotografia realista de impacto, cara de foto jornalística ou de cena de cARCKHÉ, vertical 9:16, NÍTIDA em tudo. Contraste alto e luz dramática: uma fonte de luz forte e direcional, sombras profundas, fundo escuro. Emoçêo forte e clara (choque, medo, caos) ou objeto-choque, entendida num celular em meio segundo. COMPOSIÇêO OBRIGATÓRIA: o assunto principal grande (50 a 70% da largura) entre 12% e 55% da altura; os 10% de cima calmos e escuros (entra uma faixa de texto); de 58% para baixo, superfície ou fundo escuro simples, sem nada importante (entra a manchete). Sem texto, sem letras legíveis, sem dígitos legíveis, sem logotipos, sem marcas, sem moldura, sem bordas."
   - id: desejo
     nome: DESEJO
     gatilho: "o negócio funcionando por você"
@@ -74,11 +74,11 @@ etapas:
     cena: "Na mesma padaria clara de dia, o robô humanoide branco fosco estilo Tesla Optimus com VISOR PRETO na frente da cabeça atende uma cliente sorridente no balcêo entregando uma caixa de bolo, enquanto o mesmo dono, HOMEM de uns 55 anos com cabelo GRISALHO curto e barba GRISALHA curta, de avental azul-marinho, ao fundo, conversa tranquilo ao celular com a família. Dia claro, luz natural neutra."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou pedir o link"
+    gatilho: "tudo no ARCKHÉ AI ou pedir o link"
     por_que: "dá o caminho (o guia grátis) e uma açêo pequena: pedir o link nos comentários"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "guia, modelos\ne vídeo"}
     camera: push
     foco: [0.5, 0.5]

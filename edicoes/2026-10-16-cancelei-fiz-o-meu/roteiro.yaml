@@ -3,7 +3,7 @@ tema: "Cancelei a assinatura e fiz o meu: o programa que você paga, refeito só
 data: "16/10/2026"
 palavra: CLONE
 fala: |
-  Cancelei a assinatura e fiz o meu. Foi o que um criador americano disse depois de refazer o editor de vídeo dele em duas horas. Sabe aquele programa que você paga todo mês, mas só usa cinco por cento? Aí vem propaganda pedindo mais dinheiro, trava na hora de salvar, e o suporte é um robô que nêo resolve. Hoje você descreve o que precisa e a inteligência artificial monta. Agenda da clínica, controle de estoque, orçamento da obra: dá pra fazer o seu, só com o que você usa. E com o REA ela ainda entende como o original funciona. Sem mensalidade, sem propaganda, do seu jeito. Tá tudo no inema ponto club. Quer o link? Me pede aqui nos comentários.
+  Cancelei a assinatura e fiz o meu. Foi o que um criador americano disse depois de refazer o editor de vídeo dele em duas horas. Sabe aquele programa que você paga todo mês, mas só usa cinco por cento? Aí vem propaganda pedindo mais dinheiro, trava na hora de salvar, e o suporte é um robô que nêo resolve. Hoje você descreve o que precisa e a inteligência artificial monta. Agenda da clínica, controle de estoque, orçamento da obra: dá pra fazer o seu, só com o que você usa. E com o REA ela ainda entende como o original funciona. Sem mensalidade, sem propaganda, do seu jeito. Tá tudo no ARCKHÉ ponto club. Quer o link? Me pede aqui nos comentários.
 etapas:
   - id: gancho
     nome: GANCHO
@@ -71,11 +71,11 @@ etapas:
     cena: "O homem de camiseta verde-escura relaxado na cadeira do mesmo home office claro de dia, com uma caneca de café, sorrindo para o notebook que mostra o programa próprio dele, simples e limpo, sem letras. Sobre a mesa, uma fatura de assinatura rasgada ao meio. Luz clara de dia, cores vivas."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club, peça o link"
+    gatilho: "tudo no ARCKHÉ AI, peça o link"
     por_que: "dá o caminho e uma açêo pequena"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "guia aberto\npra você"}
     camera: push
     foco: [0.5, 0.5]
@@ -83,5 +83,5 @@ etapas:
 cta: {ancora: link, linha1: "quer o link?", palavra: "ME PEDE", linha2: "aqui nos comentários"}
 legenda_envio: "Cancelei a assinatura e fiz o meu: o programa que você paga, refeito com IA só com o que você usa. Reel r7e do vídeo do Wes Roth."
 canal: lives4
-contexto_youtube: "Short vertical do INEMA.CLUB (Nei Maldaner): 'cancelei a assinatura e fiz o meu' — um criador americano refez o editor de vídeo que pagava em duas horas com IA. Você usa só 5% do programa que paga; propaganda, travamento e suporte robô. Hoje você descreve o que precisa e a IA monta: agenda da clínica, controle de estoque, orçamento da obra. Com o REA (Reverse Engineer Anything) ela entende como o original funciona. Sem mensalidade, do seu jeito. CTA: peça o link nos comentários. Título com gancho forte e #shorts."
+contexto_youtube: "Short vertical do ARCKHÉ AI (Nei Maldaner): 'cancelei a assinatura e fiz o meu' — um criador americano refez o editor de vídeo que pagava em duas horas com IA. Você usa só 5% do programa que paga; propaganda, travamento e suporte robô. Hoje você descreve o que precisa e a IA monta: agenda da clínica, controle de estoque, orçamento da obra. Com o REA (Reverse Engineer Anything) ela entende como o original funciona. Sem mensalidade, do seu jeito. CTA: peça o link nos comentários. Título com gancho forte e #shorts."
 youtube_20261016: https://www.youtube.com/shorts/jBqnS1HXYX0

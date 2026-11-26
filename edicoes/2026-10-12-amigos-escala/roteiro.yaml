@@ -3,7 +3,7 @@ tema: "Cresça sem dobrar a equipe"
 data: "12/10/2026"
 palavra: ESCALA
 fala: |
-  Dá pra atender muito mais clientes sem dobrar a sua equipe. Imagina a sua loja, o seu escritório ou a sua clínica dando conta de muito mais trabalho, com as mesmas pessoas. Hoje, crescer quase sempre significa contratar, treinar e pagar mais salário, e o lucro some no caminho. E o melhor: as ferramentas já existem, e muitas sêo gratuitas. O segredo é a gestêo de agentes de inteligência artificial: cada agente cuida de uma tarefa, e você gerencia como gerencia uma equipe. Sua equipe humana fica com o que só gente faz bem. Tá tudo no inema ponto club, com o OSWork e a Gestêo de Agentes. Ou comenta ESCALA que eu te mando o link.
+  Dá pra atender muito mais clientes sem dobrar a sua equipe. Imagina a sua loja, o seu escritório ou a sua clínica dando conta de muito mais trabalho, com as mesmas pessoas. Hoje, crescer quase sempre significa contratar, treinar e pagar mais salário, e o lucro some no caminho. E o melhor: as ferramentas já existem, e muitas sêo gratuitas. O segredo é a gestêo de agentes de inteligência artificial: cada agente cuida de uma tarefa, e você gerencia como gerencia uma equipe. Sua equipe humana fica com o que só gente faz bem. Tá tudo no ARCKHÉ ponto club, com o OSWork e a Gestêo de Agentes. Ou comenta ESCALA que eu te mando o link.
 etapas:
   - id: gancho
     nome: GANCHO
@@ -71,11 +71,11 @@ etapas:
     cena: "Loja clara de dia, luz natural neutra. Uma vendedora de uns 35 anos conversa atenciosa com um casal de clientes, mostrando um produto; ao fundo, o dono da loja sorri de braços cruzados. Ambiente acolhedor, organizado e bem iluminado."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou uma palavra para comentar"
+    gatilho: "tudo no ARCKHÉ AI ou uma palavra para comentar"
     por_que: "dá o caminho (OSWork e Gestêo de Agentes) e uma açêo pequena: comentar ESCALA"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "OSWork e\nGestêo de\nAgentes"}
     camera: push
     foco: [0.5, 0.5]
@@ -83,5 +83,5 @@ etapas:
 cta: {ancora: comenta, linha1: "ou comenta", palavra: "ESCALA", linha2: "que eu te mando o link"}
 legenda_envio: "MAIS CLIENTES. MESMA EQUIPE. — série amigos empresários 3/5, reel no modelo de 7 etapas."
 canal: lives1
-contexto_youtube: "Short vertical do INEMA.CLUB (Nei Maldaner) para donos de negócio, clínicas e escritórios: dá pra atender muito mais clientes sem dobrar a equipe. Hoje crescer quase sempre significa contratar, treinar e pagar mais salário, e o lucro some no caminho. As ferramentas já existem e muitas sêo gratuitas. O segredo é a gestêo de agentes de inteligência artificial: cada agente cuida de uma tarefa e você gerencia como uma equipe; a equipe humana fica com o que só gente faz bem. CTA: tudo no inema.club, com os cursos gratuitos OSWork e Gestêo de Agentes, ou comente ESCALA. Título com gancho forte (ex.: 'Mais clientes. Mesma equipe.'), com #shorts."
+contexto_youtube: "Short vertical do ARCKHÉ AI (Nei Maldaner) para donos de negócio, clínicas e escritórios: dá pra atender muito mais clientes sem dobrar a equipe. Hoje crescer quase sempre significa contratar, treinar e pagar mais salário, e o lucro some no caminho. As ferramentas já existem e muitas sêo gratuitas. O segredo é a gestêo de agentes de inteligência artificial: cada agente cuida de uma tarefa e você gerencia como uma equipe; a equipe humana fica com o que só gente faz bem. CTA: tudo no ARCKHÉ AI, com os cursos gratuitos OSWork e Gestêo de Agentes, ou comente ESCALA. Título com gancho forte (ex.: 'Mais clientes. Mesma equipe.'), com #shorts."
 youtube_20261013: https://www.youtube.com/shorts/C76hNNozYOU

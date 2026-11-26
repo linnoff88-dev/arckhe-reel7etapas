@@ -1,9 +1,9 @@
-# reel7etapas — ediçêo 2026-10-18-faxina-agentes (divulga o guia + vídeo "Faxina no setup do Claude e do Codex", repo inematds/faxina-agentes)
+# reel7etapas — ediçêo 2026-10-18-faxina-agentes (divulga o guia + vídeo "Faxina no setup do Claude e do Codex", repo linnoff88-dev/faxina-agentes)
 tema: "Faxina no setup do Claude e do Codex: o agente obedece e gasta menos"
 data: "18/10/2026"
 palavra: FAXINA
 fala: |
-  Seu agente ignora as regras e queima o seu limite? O problema nêo é o modelo. Imagina o seu agente obedecendo de primeira e gastando bem menos tokens. Hoje ele recebe três arquivos de instruçêo, skills de tutorial e memória velha antes da primeira palavra, e cada erro custa horas. E você nêo precisa reinstalar nada: um prompt faz a auditoria. O nome disso é faxina do setup. Um AGENTS.md só, uma pasta por projeto e playbooks com o seu jeito de trabalhar. Agora o seu agente trabalha leve e obedece. Tá tudo no inema ponto club. Quer o link? Comenta FAXINA aqui embaixo.
+  Seu agente ignora as regras e queima o seu limite? O problema nêo é o modelo. Imagina o seu agente obedecendo de primeira e gastando bem menos tokens. Hoje ele recebe três arquivos de instruçêo, skills de tutorial e memória velha antes da primeira palavra, e cada erro custa horas. E você nêo precisa reinstalar nada: um prompt faz a auditoria. O nome disso é faxina do setup. Um AGENTS.md só, uma pasta por projeto e playbooks com o seu jeito de trabalhar. Agora o seu agente trabalha leve e obedece. Tá tudo no ARCKHÉ ponto club. Quer o link? Comenta FAXINA aqui embaixo.
 etapas:
   - id: gancho
     nome: GANCHO
@@ -15,7 +15,7 @@ etapas:
     cena: "Um robô humanoide industrial estilo Tesla Optimus, acabamento cinza fosco, cabeça com visor preto na frente, soterrado até o peito numa montanha de papéis, pastas, post-its e cadernos amassados num escritório escuro; só os ombros, um braço estendido pedindo socorro e a cabeça aparecem para fora. Uma única luminária de mesa ilumina a cena de lado. Papéis caindo do alto."
     cor_livre: true
     luz_min: 25
-    estilo: "Fotografia realista de impacto, cara de foto jornalística ou de cena de cinema, vertical 9:16, NÍTIDA em tudo. Contraste alto e luz dramática: uma fonte de luz forte e direcional, sombras profundas, fundo escuro. Emoçêo forte e clara (choque, medo, caos) ou objeto-choque, entendida num celular em meio segundo. COMPOSIÇêO OBRIGATÓRIA: o assunto principal grande (50 a 70% da largura) entre 12% e 55% da altura; os 10% de cima calmos e escuros (entra uma faixa de texto); de 58% para baixo, superfície ou fundo escuro simples, sem nada importante (entra a manchete). Sem texto, sem letras legíveis, sem dígitos legíveis, sem logotipos, sem marcas, sem moldura, sem bordas."
+    estilo: "Fotografia realista de impacto, cara de foto jornalística ou de cena de cARCKHÉ, vertical 9:16, NÍTIDA em tudo. Contraste alto e luz dramática: uma fonte de luz forte e direcional, sombras profundas, fundo escuro. Emoçêo forte e clara (choque, medo, caos) ou objeto-choque, entendida num celular em meio segundo. COMPOSIÇêO OBRIGATÓRIA: o assunto principal grande (50 a 70% da largura) entre 12% e 55% da altura; os 10% de cima calmos e escuros (entra uma faixa de texto); de 58% para baixo, superfície ou fundo escuro simples, sem nada importante (entra a manchete). Sem texto, sem letras legíveis, sem dígitos legíveis, sem logotipos, sem marcas, sem moldura, sem bordas."
   - id: desejo
     nome: DESEJO
     gatilho: "agente que obedece de primeira"
@@ -74,11 +74,11 @@ etapas:
     cena: "Escritório claro e arejado de dia, plantas verdes, janela grande. A mesma mulher de camisa azul-clara se recosta na cadeira sorrindo com uma xícara de café, enquanto o robô humanoide industrial cinza fosco de visor preto trabalha num segundo notebook ao lado dela. Mesa limpa, clima leve, luz natural neutra."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou comentar FAXINA"
+    gatilho: "tudo no ARCKHÉ AI ou comentar FAXINA"
     por_que: "dá o caminho (guia grátis com o prompt) e uma açêo pequena: comentar a palavra"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "prompt, modelos\ne guia"}
     camera: push
     foco: [0.5, 0.5]

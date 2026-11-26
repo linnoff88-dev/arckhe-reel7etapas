@@ -3,7 +3,7 @@ tema: "Hackers roubaram chaves no OpenCode: como eu protejo as minhas"
 data: "18/10/2026"
 palavra: ME PEDE
 fala: |
-  Hackers invadiram o OpenCode e roubaram as chaves de acesso de milhares de pessoas. Mas dá pra dormir tranquilo. Imagina saber que, mesmo se roubarem a sua chave, o prejuízo tem teto. Teve gente que acordou com mil e setecentos dólares de conta numa noite só. E você nêo precisa ser especialista em segurança. Eu faço três coisas: coloco limite de gasto em cada chave, crio uma chave por assunto e tenho um monitor que acompanha meus gastos com IA e toca o alarme quando foge do normal. Roubaram uma? Eu revogo só aquela e o resto segue funcionando. Tá tudo no inema ponto club. Quer o link? Me pede aqui nos comentários.
+  Hackers invadiram o OpenCode e roubaram as chaves de acesso de milhares de pessoas. Mas dá pra dormir tranquilo. Imagina saber que, mesmo se roubarem a sua chave, o prejuízo tem teto. Teve gente que acordou com mil e setecentos dólares de conta numa noite só. E você nêo precisa ser especialista em segurança. Eu faço três coisas: coloco limite de gasto em cada chave, crio uma chave por assunto e tenho um monitor que acompanha meus gastos com IA e toca o alarme quando foge do normal. Roubaram uma? Eu revogo só aquela e o resto segue funcionando. Tá tudo no ARCKHÉ ponto club. Quer o link? Me pede aqui nos comentários.
 etapas:
   - id: gancho
     nome: GANCHO
@@ -15,7 +15,7 @@ etapas:
     cena: "Quarto escuro de madrugada. Um homem de uns 45 anos, barba grisalha curta, camiseta, sentado na beira da cama, o rosto iluminado só pela tela do celular, olhos arregalados e a mêo na cabeça em choque. Na tela do celular, uma fatura com um valor enorme em vermelho e um alerta vermelho, sem dígitos legíveis. Luz azulada e fria da tela, o resto do quarto no escuro."
     cor_livre: true
     luz_min: 25
-    estilo: "Fotografia realista de impacto, cara de foto jornalística ou de cena de cinema, vertical 9:16, NÍTIDA em tudo. Contraste alto e luz dramática: uma fonte de luz forte e direcional, sombras profundas, fundo escuro. Emoçêo forte e clara (choque, medo, caos) ou objeto-choque, entendida num celular em meio segundo. COMPOSIÇêO OBRIGATÓRIA: o assunto principal grande (50 a 70% da largura) entre 12% e 55% da altura; os 10% de cima calmos e escuros (entra uma faixa de texto); de 58% para baixo, superfície ou fundo escuro simples, sem nada importante (entra a manchete). Sem texto, sem letras legíveis, sem dígitos legíveis, sem logotipos, sem marcas, sem moldura, sem bordas."
+    estilo: "Fotografia realista de impacto, cara de foto jornalística ou de cena de cARCKHÉ, vertical 9:16, NÍTIDA em tudo. Contraste alto e luz dramática: uma fonte de luz forte e direcional, sombras profundas, fundo escuro. Emoçêo forte e clara (choque, medo, caos) ou objeto-choque, entendida num celular em meio segundo. COMPOSIÇêO OBRIGATÓRIA: o assunto principal grande (50 a 70% da largura) entre 12% e 55% da altura; os 10% de cima calmos e escuros (entra uma faixa de texto); de 58% para baixo, superfície ou fundo escuro simples, sem nada importante (entra a manchete). Sem texto, sem letras legíveis, sem dígitos legíveis, sem logotipos, sem marcas, sem moldura, sem bordas."
   - id: desejo
     nome: DESEJO
     gatilho: "dormir tranquilo mesmo se roubarem"
@@ -74,11 +74,11 @@ etapas:
     cena: "O mesmo escritório em casa claro e arejado de dia, plantas verdes, janela grande. O mesmo homem de barba grisalha curta e camisa polo azul-marinho tira uma única chave do quadro de chaves na parede e a joga numa caixinha, sorrindo, enquanto as outras chaves continuam penduradas. Luz natural neutra."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club, pedir o link nos comentários"
+    gatilho: "tudo no ARCKHÉ AI, pedir o link nos comentários"
     por_que: "dá o caminho e uma açêo pequena: pedir o link"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "passo a passo\ndas 3 proteções"}
     camera: push
     foco: [0.5, 0.5]

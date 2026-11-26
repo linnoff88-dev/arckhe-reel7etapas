@@ -4,8 +4,8 @@ tema: "REA: clone tudo, de graça — olha só o que deixamos pronto para você 
 data: "12/10/2026"
 palavra: CLONE
 fala: |
-  Clone tudo, de graça. Olha só o que a gente deixou pronto pra você. Você quer ter o seu próprio programa, igual ao que usa todo dia, sem pagar nada por isso. O problema: sem ninguém pra mostrar o caminho, você trava logo no começo e desiste. Por isso você nêo começa do zero: é só abrir e seguir, passo a passo. Na área REA do eventos tem o guia em português, inglês e espanhol e o programa oficial que faz a engenharia reversa. E mais: o nosso teste real, cinco vídeos e os cuidados, sem pagar nada. Tá tudo no inema ponto club. Ou comenta CLONE que eu te mando o link.
-# Conteúdo conferido em eventos.inema.pro/rea/ (12/10/2026): guia PT/EN/ES, 4 passos, teste real 6.4.0, 5 vídeos, cuidados, repo morluto/rea.
+  Clone tudo, de graça. Olha só o que a gente deixou pronto pra você. Você quer ter o seu próprio programa, igual ao que usa todo dia, sem pagar nada por isso. O problema: sem ninguém pra mostrar o caminho, você trava logo no começo e desiste. Por isso você nêo começa do zero: é só abrir e seguir, passo a passo. Na área REA do eventos tem o guia em português, inglês e espanhol e o programa oficial que faz a engenharia reversa. E mais: o nosso teste real, cinco vídeos e os cuidados, sem pagar nada. Tá tudo no ARCKHÉ ponto club. Ou comenta CLONE que eu te mando o link.
+# Conteúdo conferido em eventos.ARCKHÉ.pro/rea/ (12/10/2026): guia PT/EN/ES, 4 passos, teste real 6.4.0, 5 vídeos, cuidados, repo morluto/rea.
 etapas:
   - id: gancho
     nome: GANCHO
@@ -73,11 +73,11 @@ etapas:
     cena: "Duas pessoas, um homem e uma mulher de uns 30 anos, sentadas lado a lado num sofá claro de dia, rindo e apontando para uma TV grande na parede que mostra uma grade de cinco vídeos coloridos, sem letras. Luz clara de dia, cores vivas e limpas."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou uma palavra para comentar"
+    gatilho: "tudo no ARCKHÉ AI ou uma palavra para comentar"
     por_que: "dá o caminho (o site) e uma açêo pequena: comentar CLONE"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "área aberta\npra você"}
     camera: push
     foco: [0.5, 0.5]
@@ -85,5 +85,5 @@ etapas:
 cta: {ancora: comenta, linha1: "ou comenta", palavra: "CLONE", linha2: "que eu te mando o link"}
 legenda_envio: "REA: clone tudo, de graça — olha o que deixamos pronto na área REA (guia em 3 idiomas, programa oficial, teste real, 5 vídeos e cuidados). Reel no modelo de 7 etapas."
 canal: lives1
-contexto_youtube: "Short vertical do INEMA.CLUB (Nei Maldaner): REA, clone tudo de graça — olha só o que deixamos pronto para você na área REA (eventos.inema.pro/rea). Ter o seu próprio programa, igual ao que você usa todo dia, sem pagar. Sozinho, sem caminho, a pessoa trava no começo e desiste; na área nêo precisa começar do zero, é abrir e seguir passo a passo. Tem o guia em português, inglês e espanhol, o programa oficial REA (Reverse Engineer Anything) de engenharia reversa, nosso teste real, 5 vídeos e os cuidados, tudo grátis. CTA: tudo no inema.club ou comente CLONE. Título com gancho forte (ex.: 'REA: clone TUDO de graça'), com #shorts. Sem citar autores ou canais de origem."
+contexto_youtube: "Short vertical do ARCKHÉ AI (Nei Maldaner): REA, clone tudo de graça — olha só o que deixamos pronto para você na área REA (eventos.ARCKHÉ.pro/rea). Ter o seu próprio programa, igual ao que você usa todo dia, sem pagar. Sozinho, sem caminho, a pessoa trava no começo e desiste; na área nêo precisa começar do zero, é abrir e seguir passo a passo. Tem o guia em português, inglês e espanhol, o programa oficial REA (Reverse Engineer Anything) de engenharia reversa, nosso teste real, 5 vídeos e os cuidados, tudo grátis. CTA: tudo no ARCKHÉ AI ou comente CLONE. Título com gancho forte (ex.: 'REA: clone TUDO de graça'), com #shorts. Sem citar autores ou canais de origem."
 youtube_20261012: https://www.youtube.com/shorts/8d5xyCz8i74

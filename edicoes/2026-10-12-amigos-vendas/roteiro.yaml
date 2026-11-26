@@ -3,7 +3,7 @@ tema: "Seu cliente está no celular"
 data: "12/10/2026"
 palavra: VENDAS
 fala: |
-  O seu próximo cliente nêo vai passar na frente da sua porta. Ele está no celular, agora. Imagina o seu negócio aparecendo todo dia pra quem precisa exatamente do que você faz. Muita gente boa ainda espera o cliente chegar sozinho, e vê o concorrente, às vezes pior, vendendo pelas redes. E o melhor: nêo precisa virar influenciador nem dançar em vídeo. Com agentes de inteligência artificial, você cria conteúdo, responde mensagens e acompanha cada contato, com pouco tempo por dia. É a sua vitrine aberta vinte e quatro horas na internet. Tá tudo no inema ponto club, com o OSWork e a Gestêo de Agentes. Ou comenta VENDAS que eu te mando o link.
+  O seu próximo cliente nêo vai passar na frente da sua porta. Ele está no celular, agora. Imagina o seu negócio aparecendo todo dia pra quem precisa exatamente do que você faz. Muita gente boa ainda espera o cliente chegar sozinho, e vê o concorrente, às vezes pior, vendendo pelas redes. E o melhor: nêo precisa virar influenciador nem dançar em vídeo. Com agentes de inteligência artificial, você cria conteúdo, responde mensagens e acompanha cada contato, com pouco tempo por dia. É a sua vitrine aberta vinte e quatro horas na internet. Tá tudo no ARCKHÉ ponto club, com o OSWork e a Gestêo de Agentes. Ou comenta VENDAS que eu te mando o link.
 etapas:
   - id: gancho
     nome: GANCHO
@@ -71,11 +71,11 @@ etapas:
     cena: "Dona de uma pequena confeitaria, mulher de uns 45 anos, de avental, sorrindo de dia na cozinha clara da loja enquanto confere no celular uma lista de pedidos novos com marcas verdes; sobre a bancada, caixas de doces prontas para entrega. Luz de janela neutra."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou uma palavra para comentar"
+    gatilho: "tudo no ARCKHÉ AI ou uma palavra para comentar"
     por_que: "dá o caminho (OSWork e Gestêo de Agentes) e uma açêo pequena: comentar VENDAS"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "OSWork e\nGestêo de\nAgentes"}
     camera: push
     foco: [0.5, 0.5]
@@ -83,5 +83,5 @@ etapas:
 cta: {ancora: comenta, linha1: "ou comenta", palavra: "VENDAS", linha2: "que eu te mando o link"}
 legenda_envio: "SEU CLIENTE ESTÁ NO CELULAR — série amigos empresários 4/5, reel no modelo de 7 etapas."
 canal: lives1
-contexto_youtube: "Short vertical do INEMA.CLUB (Nei Maldaner) sobre a nova era de vendas pelas redes e pela internet: o seu próximo cliente nêo vai passar na frente da sua porta, ele está no celular. Muita gente boa espera o cliente chegar enquanto o concorrente vende pelas redes. Nêo precisa virar influenciador: com agentes de inteligência artificial você cria conteúdo, responde mensagens e acompanha cada contato, com pouco tempo por dia. Uma vitrine aberta 24 horas na internet. CTA: tudo no inema.club, com os cursos gratuitos OSWork e Gestêo de Agentes, ou comente VENDAS. Título com gancho forte (ex.: 'Seu cliente está no celular'), com #shorts."
+contexto_youtube: "Short vertical do ARCKHÉ AI (Nei Maldaner) sobre a nova era de vendas pelas redes e pela internet: o seu próximo cliente nêo vai passar na frente da sua porta, ele está no celular. Muita gente boa espera o cliente chegar enquanto o concorrente vende pelas redes. Nêo precisa virar influenciador: com agentes de inteligência artificial você cria conteúdo, responde mensagens e acompanha cada contato, com pouco tempo por dia. Uma vitrine aberta 24 horas na internet. CTA: tudo no ARCKHÉ AI, com os cursos gratuitos OSWork e Gestêo de Agentes, ou comente VENDAS. Título com gancho forte (ex.: 'Seu cliente está no celular'), com #shorts."
 youtube_20261013: https://www.youtube.com/shorts/rkKHPghiy4c

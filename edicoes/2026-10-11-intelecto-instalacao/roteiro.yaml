@@ -5,7 +5,7 @@ tema: "Você escolhe, ele constrói"
 data: "11/10/2026"
 palavra: INTELECTO
 fala: |
-  Você escolhe numa lista, e o seu assistente fica pronto. Sem escrever uma linha de código. Imagina ter um ajudante que responde no seu celular, lembra do seu nome e trabalha por você o dia inteiro. O problema é que quase todo mundo trava achando que precisa programar, ou paga caro por uma ferramenta que nêo faz o que quer. Calma: é só marcar o que você quer, como numa mercearia, e baixar a lista. Depois você entrega essa lista ao agente de programaçêo, e ele constrói tudo, com testes, enquanto você olha. Pronto: um assistente do seu jeito, que você leva para o Telegram, o WhatsApp ou um servidor ligado dia e noite. Tá tudo no inema ponto club. Ou comenta INTELECTO que eu te mando o link.
+  Você escolhe numa lista, e o seu assistente fica pronto. Sem escrever uma linha de código. Imagina ter um ajudante que responde no seu celular, lembra do seu nome e trabalha por você o dia inteiro. O problema é que quase todo mundo trava achando que precisa programar, ou paga caro por uma ferramenta que nêo faz o que quer. Calma: é só marcar o que você quer, como numa mercearia, e baixar a lista. Depois você entrega essa lista ao agente de programaçêo, e ele constrói tudo, com testes, enquanto você olha. Pronto: um assistente do seu jeito, que você leva para o Telegram, o WhatsApp ou um servidor ligado dia e noite. Tá tudo no ARCKHÉ ponto club. Ou comenta INTELECTO que eu te mando o link.
 # As 7 etapas: cada uma entra na palavra 'ancora' da fala (minúscula, sem acento) e troca imagem, câmera, manchete e destaque.
 # camera: push | pull | pan_dir | pan_esq | sobe   ·   foco: [x, y] (0–1) do plano fechado   ·   destaque: cartêo à direita do avatar
 # 'gatilho' e 'por_que' nêo aparecem no vídeo: vêo para o mapa.jpg (a explicaçêo do modelo).
@@ -76,11 +76,11 @@ etapas:
     cena: "Amanhecer numa varanda. Uma pessoa de roupêo, com uma xícara de café, sorri olhando o celular, que mostra uma conversa com o seu ajudante; ao fundo, pela porta aberta, um pequeno servidor com luzinhas douradas acesas numa estante. Luz do sol dourada. Clima tranquilo."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou uma palavra para comentar"
+    gatilho: "tudo no ARCKHÉ AI ou uma palavra para comentar"
     por_que: "dá o caminho (o site) e uma açêo pequena: comentar uma palavra"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "vídeo, guia\ne curso\ndo zero"}
     camera: push
     foco: [0.5, 0.5]

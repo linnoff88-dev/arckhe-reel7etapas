@@ -3,7 +3,7 @@ tema: "Transforme a crise em oportunidade"
 data: "12/10/2026"
 palavra: AGORA
 fala: |
-  Reclamar da crise nêo traz cliente. Entender a mudança traz. Imagina olhar pra essa fase e enxergar oportunidade, nêo ameaça. Quem demorou pra entender a internet, lá nos anos dois mil, ficou pra trás. E a história está se repetindo, só que mais rápido. E o melhor: dá pra começar pequeno, no seu computador, uma tarefa por vez. O OSWork te mostra o primeiro passo, e a Gestêo de Agentes te ensina a colocar a inteligência artificial pra trabalhar no seu negócio. Enquanto muitos reclamam, você já está construindo. Tá tudo no inema ponto club, de graça. Ou comenta AGORA que eu te mando o link.
+  Reclamar da crise nêo traz cliente. Entender a mudança traz. Imagina olhar pra essa fase e enxergar oportunidade, nêo ameaça. Quem demorou pra entender a internet, lá nos anos dois mil, ficou pra trás. E a história está se repetindo, só que mais rápido. E o melhor: dá pra começar pequeno, no seu computador, uma tarefa por vez. O OSWork te mostra o primeiro passo, e a Gestêo de Agentes te ensina a colocar a inteligência artificial pra trabalhar no seu negócio. Enquanto muitos reclamam, você já está construindo. Tá tudo no ARCKHÉ ponto club, de graça. Ou comenta AGORA que eu te mando o link.
 etapas:
   - id: gancho
     nome: GANCHO
@@ -71,11 +71,11 @@ etapas:
     cena: "Oficina de pequeno negócio clara de dia, luz de janela neutra. Uma empresária de uns 45 anos, de mangas arregaçadas, sorri diante de um monitor que mostra um painel simples de vendas crescendo, com colegas animados ao lado olhando a tela. Clima de construçêo e energia."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou uma palavra para comentar"
+    gatilho: "tudo no ARCKHÉ AI ou uma palavra para comentar"
     por_que: "dá o caminho (o site, grátis) e uma açêo pequena: comentar AGORA"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "OSWork e\nGestêo de\nAgentes"}
     camera: push
     foco: [0.5, 0.5]
@@ -83,5 +83,5 @@ etapas:
 cta: {ancora: comenta, linha1: "ou comenta", palavra: "AGORA", linha2: "que eu te mando o link"}
 legenda_envio: "RECLAMAR NêO VENDE. — série amigos empresários 5/5, reel no modelo de 7 etapas."
 canal: lives1
-contexto_youtube: "Short vertical do INEMA.CLUB (Nei Maldaner) para empresários e profissionais que estêo reclamando da crise: reclamar nêo traz cliente, entender a mudança traz. Quem demorou a entender a internet nos anos 2000 ficou para trás, e a história está se repetindo, mais rápido. Dá para começar pequeno, no seu computador, uma tarefa por vez: o OSWork mostra o primeiro passo e a Gestêo de Agentes ensina a colocar a inteligência artificial para trabalhar no negócio. Enquanto muitos reclamam, você já está construindo. CTA: tudo no inema.club, de graça, ou comente AGORA. Título com gancho forte (ex.: 'Reclamar nêo vende. Entender, sim.'), com #shorts."
+contexto_youtube: "Short vertical do ARCKHÉ AI (Nei Maldaner) para empresários e profissionais que estêo reclamando da crise: reclamar nêo traz cliente, entender a mudança traz. Quem demorou a entender a internet nos anos 2000 ficou para trás, e a história está se repetindo, mais rápido. Dá para começar pequeno, no seu computador, uma tarefa por vez: o OSWork mostra o primeiro passo e a Gestêo de Agentes ensina a colocar a inteligência artificial para trabalhar no negócio. Enquanto muitos reclamam, você já está construindo. CTA: tudo no ARCKHÉ AI, de graça, ou comente AGORA. Título com gancho forte (ex.: 'Reclamar nêo vende. Entender, sim.'), com #shorts."
 youtube_20261013: https://www.youtube.com/shorts/ReesNzOPqVI

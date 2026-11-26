@@ -3,7 +3,7 @@ tema: "Nêo perca o momento"
 data: "12/10/2026"
 palavra: MOMENTO
 fala: |
-  Tem uma mudança acontecendo agora, e muita gente boa vai perder o momento. Imagina o seu negócio atendendo, vendendo e respondendo cliente o dia inteiro, mesmo com você ocupado. Eu converso com amigos empresários, médicos e profissionais liberais, e vejo muitos reclamando, sem perceber que a regra do jogo mudou. E o melhor: nêo precisa ser técnico pra entrar agora. Os agentes de inteligência artificial já trabalham como uma equipe digital, e dá pra aprender a gerenciar essa equipe. Quem entende isso cedo cresce na frente. Tá tudo no inema ponto club, com o OSWork e a Gestêo de Agentes, de graça. Ou comenta MOMENTO que eu te mando o link.
+  Tem uma mudança acontecendo agora, e muita gente boa vai perder o momento. Imagina o seu negócio atendendo, vendendo e respondendo cliente o dia inteiro, mesmo com você ocupado. Eu converso com amigos empresários, médicos e profissionais liberais, e vejo muitos reclamando, sem perceber que a regra do jogo mudou. E o melhor: nêo precisa ser técnico pra entrar agora. Os agentes de inteligência artificial já trabalham como uma equipe digital, e dá pra aprender a gerenciar essa equipe. Quem entende isso cedo cresce na frente. Tá tudo no ARCKHÉ ponto club, com o OSWork e a Gestêo de Agentes, de graça. Ou comenta MOMENTO que eu te mando o link.
 etapas:
   - id: gancho
     nome: GANCHO
@@ -71,11 +71,11 @@ etapas:
     cena: "Empresário de uns 45 anos caminhando confiante por um corredor de escritório claro de dia, com um tablet na mêo mostrando um gráfico subindo em verde. Atrás dele, colegas sorrindo. Luz natural neutra, ambiente moderno e organizado."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou uma palavra para comentar"
+    gatilho: "tudo no ARCKHÉ AI ou uma palavra para comentar"
     por_que: "dá o caminho (o site, com OSWork e Gestêo de Agentes) e uma açêo pequena: comentar MOMENTO"
-    ancora: inema
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "OSWork e\nGestêo de\nAgentes"}
     camera: push
     foco: [0.5, 0.5]
@@ -83,5 +83,5 @@ etapas:
 cta: {ancora: comenta, linha1: "ou comenta", palavra: "MOMENTO", linha2: "que eu te mando o link"}
 legenda_envio: "O JOGO MUDOU. VOCÊ PERCEBEU? — série amigos empresários 1/5, reel no modelo de 7 etapas."
 canal: lives1
-contexto_youtube: "Short vertical do INEMA.CLUB (Nei Maldaner) para empresários, empreendedores, profissionais liberais e médicos: tem uma mudança acontecendo agora e muita gente boa vai perder o momento. O negócio pode atender, vender e responder cliente o dia inteiro. Muitos reclamam sem perceber que a regra do jogo mudou. Nêo precisa ser técnico: os agentes de inteligência artificial trabalham como uma equipe digital e dá pra aprender a gerenciar essa equipe. Quem entende cedo cresce na frente. CTA: tudo no inema.club, com os cursos gratuitos OSWork e Gestêo de Agentes, ou comente MOMENTO. Título com gancho forte (ex.: 'O jogo mudou. Você percebeu?'), com #shorts."
+contexto_youtube: "Short vertical do ARCKHÉ AI (Nei Maldaner) para empresários, empreendedores, profissionais liberais e médicos: tem uma mudança acontecendo agora e muita gente boa vai perder o momento. O negócio pode atender, vender e responder cliente o dia inteiro. Muitos reclamam sem perceber que a regra do jogo mudou. Nêo precisa ser técnico: os agentes de inteligência artificial trabalham como uma equipe digital e dá pra aprender a gerenciar essa equipe. Quem entende cedo cresce na frente. CTA: tudo no ARCKHÉ AI, com os cursos gratuitos OSWork e Gestêo de Agentes, ou comente MOMENTO. Título com gancho forte (ex.: 'O jogo mudou. Você percebeu?'), com #shorts."
 youtube_20261012: https://www.youtube.com/shorts/dfR_LXJHkYQ

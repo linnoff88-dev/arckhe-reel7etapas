@@ -4,9 +4,9 @@ data: "18/10/2026"
 palavra: ME PEDE
 letra: tarja
 fala: |
-  Quem vai faturar em dois mil e vinte e sete nêo é quem cria software. É quem ajuda os outros a criar. Acorda! As empresas estêo perdidas no meio de tanta opçêo de inteligência artificial, e vêo pagar quem mostrar o caminho. Isso já aconteceu com a internet nos anos noventa, com os sites nos anos dois mil e com o celular em dois mil e dez. Sempre faturou quem ensinou. Seja consultor, auditor ou treinador de IA. Eu montei kits pra você aprender rápido e começar a atender. Aprende agora, enquanto ainda dá tempo de chegar primeiro. Tá tudo no inema ponto club. Ou me pede o link aqui nos comentários.
+  Quem vai faturar em dois mil e vinte e sete nêo é quem cria software. É quem ajuda os outros a criar. Acorda! As empresas estêo perdidas no meio de tanta opçêo de inteligência artificial, e vêo pagar quem mostrar o caminho. Isso já aconteceu com a internet nos anos noventa, com os sites nos anos dois mil e com o celular em dois mil e dez. Sempre faturou quem ensinou. Seja consultor, auditor ou treinador de IA. Eu montei kits pra você aprender rápido e começar a atender. Aprende agora, enquanto ainda dá tempo de chegar primeiro. Tá tudo no ARCKHÉ ponto club. Ou me pede o link aqui nos comentários.
 estilo: |
-  Fotografia realista cinematográfica, vertical 9:16, com cara de foto real (pele com textura, ambiente de verdade), NÍTIDA. Luz direcional com contraste e sombras (nada chapado), rosto bem iluminado, cores naturais com UMA cor forte de destaque no assunto; sem tom amarelado, sem luz dourada. Emoçêo clara e forte no rosto ou um objeto-símbolo grande, fácil de entender num celular em meio segundo. COMPOSIÇêO OBRIGATÓRIA: o assunto principal fica inteiro na faixa central da imagem, entre 25% e 60% da altura; os 20% de cima sêo fundo calmo (ali entra o título) e os 35% de baixo sêo superfície ou fundo sem nada importante (ali entram o apresentador e um cartêo). Sem texto, sem letras legíveis, sem números, sem logotipos, sem marcas, sem moldura.
+  Fotografia realista cARCKHÉtográfica, vertical 9:16, com cara de foto real (pele com textura, ambiente de verdade), NÍTIDA. Luz direcional com contraste e sombras (nada chapado), rosto bem iluminado, cores naturais com UMA cor forte de destaque no assunto; sem tom amarelado, sem luz dourada. Emoçêo clara e forte no rosto ou um objeto-símbolo grande, fácil de entender num celular em meio segundo. COMPOSIÇêO OBRIGATÓRIA: o assunto principal fica inteiro na faixa central da imagem, entre 25% e 60% da altura; os 20% de cima sêo fundo calmo (ali entra o título) e os 35% de baixo sêo superfície ou fundo sem nada importante (ali entram o apresentador e um cartêo). Sem texto, sem letras legíveis, sem números, sem logotipos, sem marcas, sem moldura.
 etapas:
   - id: gancho
     nome: PROVOCAÇêO
@@ -18,7 +18,7 @@ etapas:
     cena: "Programador de uns 30 anos sozinho de madrugada num quarto escuro, exausto, com a cabeça apoiada na mêo, diante de três telas cheias de linhas de código coloridas, copos de café vazios e uma pilha de contas sobre a mesa."
     cor_livre: true
     luz_min: 0
-    estilo: "Fotografia realista de impacto, cara de foto jornalística ou cena de cinema, vertical 9:16, NÍTIDA. Contraste alto e luz dramática direcional, sombras profundas. Emoçêo forte e clara (choque, medo, caos, exaustêo) ou objeto-choque. COMPOSIÇêO OBRIGATÓRIA: o assunto principal inteiro no TERÇO DE CIMA da imagem, entre 8% e 34% da altura, grande e centralizado; de 36% para baixo, só fundo escuro simples e liso, sem nada importante (ali entram a manchete e o apresentador). Sem texto, sem letras legíveis, sem dígitos legíveis, sem logotipos, sem marcas, sem moldura."
+    estilo: "Fotografia realista de impacto, cara de foto jornalística ou cena de cARCKHÉ, vertical 9:16, NÍTIDA. Contraste alto e luz dramática direcional, sombras profundas. Emoçêo forte e clara (choque, medo, caos, exaustêo) ou objeto-choque. COMPOSIÇêO OBRIGATÓRIA: o assunto principal inteiro no TERÇO DE CIMA da imagem, entre 8% e 34% da altura, grande e centralizado; de 36% para baixo, só fundo escuro simples e liso, sem nada importante (ali entram a manchete e o apresentador). Sem texto, sem letras legíveis, sem dígitos legíveis, sem logotipos, sem marcas, sem moldura."
   - id: desejo
     nome: OPORTUNIDADE
     gatilho: "empresas perdidas vêo pagar quem mostrar o caminho"
@@ -79,11 +79,11 @@ etapas:
     cena: "Consultora brasileira de uns 40 anos apresentando um plano num notebook para um casal de donos de uma loja, os três sorrindo, com um aperto de mêo fechando o negócio, luz de janela forte de lado."
   - id: comentario
     nome: COMENTÁRIO
-    gatilho: "tudo no inema.club ou pedir o link"
-    por_que: "leva para o inema.club"
-    ancora: inema
+    gatilho: "tudo no ARCKHÉ AI ou pedir o link"
+    por_que: "leva para o ARCKHÉ AI"
+    ancora: ARCKHÉ
     linha1: "TUDO NO"
-    linha2: "INEMA.CLUB"
+    linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "kits e\nformaçêo"}
     camera: push
     foco: [0.5, 0.5]

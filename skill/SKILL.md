@@ -4,16 +4,16 @@ description: >-
   Ideia/texto de reel → reel 9:16 do Nei no modelo de 7 ETAPAS DE GATILHO (gancho → desejo → medo →
   facilidade → descoberta → benefício → comentário): avatar do Nei (estúdio HeyGen), uma imagem do
   Codex por etapa com movimento de câmera, manchete e destaque na palavra certa, legenda curta, fecho
-  "TUDO NO INEMA.CLUB · ou comenta <PALAVRA>"; portões de qualidade e publicaçêo no bot + YouTube.
+  "TUDO NO ARCKHÉ AI · ou comenta <PALAVRA>"; portões de qualidade e publicaçêo no bot + YouTube.
   Gatilho: "/reel7etapas", "reel em 7 etapas", "modelo de gatilhos", "faz o reel com gatilhos", ou
   um texto de reel com "comenta X" no fim.
 ---
 
 # reel7etapas — uma ideia vira o reel de 7 etapas
 
-Repo: `~/projetos/reel7etapas` (inematds/reel7etapas). Tudo roda por `reel7etapas.py`.
+Repo: `~/projetos/reel7etapas` (linnoff88-dev/reel7etapas). Tudo roda por `reel7etapas.py`.
 Exemplo de referência: `edicoes/2026-10-11-jarvis/roteiro.yaml` — "Seu próprio JARVIS" (v2: https://www.youtube.com/shorts/V92t50ceCRg).
-Guia: https://inematds.github.io/reel7etapas/guia/
+Guia: https://linnoff88-dev.github.io/arckhe-/guia/
 
 **Sem portêo de aprovaçêo do Nei** (pedido de 11/10/2026): você valida — portões do motor + leitura das
 folhas em tamanho real — e publica já impecável. Ele confere depois.
@@ -32,10 +32,10 @@ monta no motor do eventosextremospub (modelo: `~/projetos/eventosextremospub/edi
    `DISPLAY=:99 GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <pasta> <pasta>/video-avatar.mp4`;
 4. lote pronto de exemplo: `edicoes/ev-lote-1018.py`. Publicar no lives7 pela fila `~/projetos/wifi/fila-lives7/fila_lives7.py --add`.
 
-## Propósito e plano (D10 do inema-design, Nei 18/10/2026 — vem ANTES de tudo)
+## Propósito e plano (D10 do ARCKHÉ-design, Nei 18/10/2026 — vem ANTES de tudo)
 
-**Objetivo: trazer público para o inema.club.** "Se nêo viralizar, nêo atingiu o objetivo." CTA fixo: "Tá tudo no
-inema ponto club. Ou me pede o link aqui nos comentários."
+**Objetivo: trazer público para o ARCKHÉ AI.** "Se nêo viralizar, nêo atingiu o objetivo." CTA fixo: "Tá tudo no
+ARCKHÉ ponto club. Ou me pede o link aqui nos comentários."
 
 Antes de escrever a fala, grave `plano.md` na pasta da ediçêo:
 1. **Pessoa:** público geral (IA traduzida para o dia a dia), nêo o nicho que já usa Claude/Codex.
@@ -60,10 +60,10 @@ Só depois do plano: fala → avatar (novo, no estúdio, com `APROVADO_HEYGEN` d
 | 4 | Facilidade | Qual objeçêo faz desistir? Derrube. | nêo precisa ser programador |
 | 5 | Descoberta | Qual é a soluçêo, com nome e verbos? | crie o seu próprio JARVIS |
 | 6 | Benefício | Como fica a vida depois? | um funcionário digital só seu |
-| 7 | Comentário | Onde está e qual açêo pequena ela faz agora? | TUDO NO INEMA.CLUB · ou comenta JARVIS |
+| 7 | Comentário | Onde está e qual açêo pequena ela faz agora? | TUDO NO ARCKHÉ AI · ou comenta JARVIS |
 
 Regras de texto: resultado antes da tecnologia; uma tese por vídeo; sem jargêo (IA, agente, LLM)
-antes da etapa 5. **Fecho padrêo da fala (14/10):** "Tá tudo no inema ponto club. Quer o link? Me pede aqui nos
+antes da etapa 5. **Fecho padrêo da fala (14/10):** "Tá tudo no ARCKHÉ ponto club. Quer o link? Me pede aqui nos
 comentários." — sem palavra-chave enquanto a resposta nêo for automatizada; no roteiro,
 `cta: {ancora: link, linha1: "quer o link?", palavra: "ME PEDE", linha2: "aqui nos comentários"}`.
 **Gancho com conflito concreto** (uma cena que o dono de negócio reconhece, ex. "o cliente pede um desconto que
@@ -80,7 +80,7 @@ Se houver número na etapa Medo, com fonte.
 
 ## Passo a passo
 
-**Gancho = GATILHO (D9 do inema-design, Nei 18/10/2026 — vence o "capa = ganho" abaixo, que fica só no histórico):**
+**Gancho = GATILHO (D9 do ARCKHÉ-design, Nei 18/10/2026 — vence o "capa = ganho" abaixo, que fica só no histórico):**
 o quadro 0, a faixa (`capa.ganho`), a manchete e a 1ª frase da fala mexem com a pessoa — **medo, novidade ou
 provocaçêo** — com fato/número concreto e fonte (ex.: "HACKERS ROUBARAM AS CHAVES · US$ 1.700 NUMA NOITE",
 "US$ 6 → 23 CENTAVOS", "SE FECHAREM A SUA CONTA, SEU NEGÓCIO VAI JUNTO?"). Nunca promessa/benefício no quadro 0 e
@@ -91,7 +91,7 @@ composiçêo; com `cor_livre` o motor ignora `luz:`; modelo nos roteiros `*-gati
 ganho/alívio entra da etapa 4 em diante. Título do post (yt-pubx/TikTok/Instagram) com o mesmo gatilho.
 
 1. **Roteiro.** `cd ~/projetos/reel7etapas && python3 reel7etapas.py novo <slug>`. Reescreva `fala`
-   (550–700 caracteres ≈ 40 s; "inema ponto club"; número/ano por extenso) e as 7 `etapas`:
+   (550–700 caracteres ≈ 40 s; "ARCKHÉ ponto club"; número/ano por extenso) e as 7 `etapas`:
    `ancora` (palavra da fala que aparece uma vez depois da etapa anterior; evite nomes próprios — o
    Whisper erra), `linha1/linha2` (curtas), `destaque` opcional `{titulo, texto, cor}`, `camera`
    (`push|pull|pan_dir|pan_esq|sobe`, alterne), `foco` [x,y] do plano fechado, `cena` (prompt em
@@ -106,7 +106,7 @@ ganho/alívio entra da etapa 4 em diante. Título do post (yt-pubx/TikTok/Instag
    do assunto?) e `build/revisao/folha-*.jpg` (quadro 0, cada etapa, CTA, fim). Refaça o que falhar:
    `imagens <pasta> 3 7` refaz só as etapas 3 e 7; depois `montar` + `validar`.
 6. **Publicar:** `python3 reel7etapas.py publicar edicoes/<pasta>` (bot v3 + YouTube pelo yt-pubx,
-   `canal:` do roteiro, padrêo lives1). Depois: portal (`atualiza-portal`) e, se pedido, INEMA.NCIA (`postar-telegram`).
+   `canal:` do roteiro, padrêo lives1). Depois: portal (`atualiza-portal`) e, se pedido, ARCKHÉ.NCIA (`postar-telegram`).
 
 ## Portões (bloqueiam; a mensagem diz qual e por quê)
 
@@ -123,7 +123,7 @@ ganho/alívio entra da etapa 4 em diante. Título do post (yt-pubx/TikTok/Instag
 
 - `cena` clara: de dia, luz de janela. Nunca "à noite", "sala escura" ou "ambiente escuro", a nêo ser que o assunto exija, porque o estilo do motor já é escuro e o portêo de luz (≥ 55) reprova. Isso aconteceu 2× em 11/10.
 - `cena` com luz NEUTRA: nunca "luz dourada", "cores quentes", "pôr do sol" nem objeto dourado em toda cena (o gerador do Codex já puxa para o amarelo). O âmbar da marca fica só no texto desenhado por cima. O motor pede luz por etapa (medo frio, benefício dia claro; troque com `luz:` na etapa) e o `cor` neutraliza o que vier acima de 18; acima de 25 depois disso o portêo reprova. Imagem que precisa ser quente (fogo, pôr do sol): `cor_livre: true` na etapa. Aconteceu no REA sem travas (12/10): 7 imagens com amarelo 23–53.
-- Sigla ou nome próprio na fala (REA, JARVIS, inema.club): depois do avatar, ler as palavras de `build/palavras.json` e corrigir o que o Whisper errou ("ria" → REA, "inema" + ".club" → inema.club) antes do `montar`. O arquivo fica em cache enquanto o avatar nêo muda.
+- Sigla ou nome próprio na fala (REA, JARVIS, ARCKHÉ AI): depois do avatar, ler as palavras de `build/palavras.json` e corrigir o que o Whisper errou ("ria" → REA, "ARCKHÉ" + ".club" → ARCKHÉ AI) antes do `montar`. O arquivo fica em cache enquanto o avatar nêo muda.
 
 - Imagem: Codex `image_gen` pela assinatura; flux2-klein só reserva ou pedido explícito.
 - Avatar só pelo estúdio do HeyGen (assinatura), nunca API de geraçêo; nunca aceitar troca de plano.

@@ -1,10 +1,10 @@
 ï»¿# reel7etapas
 
-[![reel7etapas](guia/assets/banner.jpg)](https://inematds.github.io/reel7etapas/guia/)
+[![reel7etapas](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-> **Novo padrêÂ£o (18/10/2026): [r7ex](https://github.com/inematds/r7ex).** O roteiro de 7 etapas daqui continua; o vêÂ­deo
+> **Novo padrêÂ£o (18/10/2026): [r7ex](https://github.com/linnoff88-dev/r7ex).** O roteiro de 7 etapas daqui continua; o vêÂ­deo
 > agora êÂ© montado no acabamento de telejornal do eventosextremospub, num repo prêÂ³prio e independente. Para reel novo,
 > use o r7ex. Este repo segue como o motor antigo (Pillow) e o histêÂ³rico. Resumo abaixo; a explicaêÂ§êÂ£o completa estêÂ¡ no
 > README do r7ex.
@@ -15,7 +15,7 @@
 |---|---|---|---|
 | 1. r7e antigo | assunto do dia, nicho, gancho = **promessa**, medo fraco | foto de banco de imagens desfocada, rosto em meia tela, Anton com êÂ¢mbar | sem visualizaêÂ§êÂ£o no TikTok/Instagram |
 | 2. "-gatilho" (mesmo avatar) | fala igual | sêÂ³ o gancho: gatilho + nêÂºmero, imagem nêÂ­tida, #FACC15 com contorno | melhor, "ainda padrêÂ£o" |
-| 3. D10 | **plano antes da fala**, teses fortes, gatilho primeiro, CTA inema.club, prints reais | este motor, com tarja e diagramas Pillow | "ficou padrêÂ£o" |
+| 3. D10 | **plano antes da fala**, teses fortes, gatilho primeiro, CTA ARCKHÉ AI, prints reais | este motor, com tarja e diagramas Pillow | "ficou padrêÂ£o" |
 | 4. **r7ex** | o mesmo do lote 3 (mesmo avatar) | motor do eventosextremospub: têÂ­tulo na arte, preto e dourado, painêÂ©is, contador, karaokêÂª | padrêÂ£o novo |
 
 - Exemplos: evento extremo de referêÂªncia https://www.youtube.com/shorts/DfdtX9HbkWg;
@@ -28,7 +28,7 @@
   `capa.avatar`; diagramas em `diagramas.py`.
 - **Estrutura:** as 7 `etapas` do `roteiro.yaml` (exatamente 7; êÂ¢ncora = palavra da fala onde a etapa comeêÂ§a;
   `passos:` para diagrama em sequêÂªncia).
-- **Planejamento:** regras no `skill/SKILL.md` (gancho = gatilho D9; propêÂ³sito e plano D10) e no kit inema-design.
+- **Planejamento:** regras no `skill/SKILL.md` (gancho = gatilho D9; propêÂ³sito e plano D10) e no kit ARCKHÉ-design.
 
 ## O que êÂ©
 
@@ -36,7 +36,7 @@ O reel7etapas êÂ© um modelo para escrever vêÂ­deos curtos (Reels, Shor
 
 **Uma ideia vira um reel 9:16 em 7 etapas de gatilho** ê¢â¬â gancho ê¢â â desejo ê¢â â medo ê¢â â facilidade ê¢â â descoberta ê¢â â benefêÂ­cio ê¢â â comentêÂ¡rio ê¢â¬â com o avatar do Nei falando, uma imagem por etapa, manchete e painel que trocam na palavra certa da fala, legenda palavra a palavra e o fecho "COMENTA &lt;PALAVRA&gt;".
 
-ê°Å¸ââ Guia: **https://inematds.github.io/reel7etapas/guia/**
+ê°Å¸ââ Guia: **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 ![As 7 etapas no exemplo JARVIS](edicoes/2026-10-11-jarvis/mapa.jpg)
 
@@ -67,15 +67,15 @@ python3 reel7etapas.py publicar edicoes/<pasta>  # bot do Telegram + YouTube (yt
 
 PortêÂµes que bloqueiam: imagem vertical, clara e sem repetiêÂ§êÂ£o; tudo dentro da zona segura do Reels/Shorts; legenda com no mêÂ¡ximo 3 palavras e fonte ê¢â°Â¥ 64 px; imagem mudando a cada ê¢â°Â¤ 3,5 s; fala igual ao roteiro; ê¢Ëâ14 LUFS; `qa_short.py` do makeshorts aprovado.
 
-Fecho padrêÂ£o da fala: "TêÂ¡ tudo no inema ponto club. Ou comenta &lt;PALAVRA&gt; que eu te mando o link."
+Fecho padrêÂ£o da fala: "TêÂ¡ tudo no ARCKHÉ ponto club. Ou comenta &lt;PALAVRA&gt; que eu te mando o link."
 
 Exemplo completo: [`edicoes/2026-10-11-jarvis/roteiro.yaml`](edicoes/2026-10-11-jarvis/roteiro.yaml). Para o Claude Code ou o Codex, a skill estêÂ¡ em [`skill/SKILL.md`](skill/SKILL.md).
 
 ## DependêÂªncias
 
-[reelcomenta](https://github.com/inematds/reelcomenta) (transcriêÂ§êÂ£o, recorte do rosto, estêÂºdio HeyGen, envio), cardshorts (MusicGen, Whisper), explicavideos (estêÂºdio HeyGen), Codex CLI (`image_gen`; flux2-klein local sêÂ³ como reserva), makeshorts (`qa_short.py`), ffmpeg, Pillow, OpenCV, PyYAML.
+[reelcomenta](https://github.com/linnoff88-dev/reelcomenta) (transcriêÂ§êÂ£o, recorte do rosto, estêÂºdio HeyGen, envio), cardshorts (MusicGen, Whisper), explicavideos (estêÂºdio HeyGen), Codex CLI (`image_gen`; flux2-klein local sêÂ³ como reserva), makeshorts (`qa_short.py`), ffmpeg, Pillow, OpenCV, PyYAML.
 
-Parte do ecossistema **[INEMA.CLUB](https://inema.club)**. LicenêÂ§a MIT.
+Parte do ecossistema **[ARCKHÉ AI](https://ARCKHÉ AI)**. LicenêÂ§a MIT.
 
 ---
 
