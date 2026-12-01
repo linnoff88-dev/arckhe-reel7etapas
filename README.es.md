@@ -1,6 +1,6 @@
 # reel7etapas
 
-[![reel7etapas](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![reel7etapas](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-reel7etapas/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ reel7etapas es un modelo para escribir videos cortos (Reels, Shorts, TikTok) y u
 
 **Una idea se convierte en un reel 9:16 en 7 etapas de gatillo** — gancho → deseo → miedo → facilidad → descubrimiento → beneficio → comentario — con el avatar de Nei hablando, una imagen por etapa, titular y panel que cambian en la palabra justa del discurso, subtítulos palabra por palabra y el cierre "COMENTA &lt;PALABRA&gt;".
 
-📖 Guía: **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+📖 Guía: **https://linnoff88-dev.github.io/arckhe-reel7etapas/guia/es/**
 
 ![Las 7 etapas en el ejemplo JARVIS](edicoes/2026-10-11-jarvis/mapa.jpg)
 

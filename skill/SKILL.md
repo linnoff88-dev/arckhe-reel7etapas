@@ -13,7 +13,7 @@ description: >-
 
 Repo: `~/projetos/reel7etapas` (linnoff88-dev/reel7etapas). Tudo roda por `reel7etapas.py`.
 Exemplo de referência: `edicoes/2026-10-11-jarvis/roteiro.yaml` — "Seu próprio JARVIS" (v2: https://www.youtube.com/shorts/V92t50ceCRg).
-Guia: https://linnoff88-dev.github.io/arckhe-/guia/
+Guia: https://linnoff88-dev.github.io/arckhe-reel7etapas/guia/
 
 **Sem portêo de aprovaçêo do Nei** (pedido de 11/10/2026): você valida — portões do motor + leitura das
 folhas em tamanho real — e publica já impecável. Ele confere depois.
@@ -24,7 +24,7 @@ folhas em tamanho real — e publica já impecável. Ele confere depois.
 monta no motor do eventosextremospub (modelo: `~/projetos/eventosextremospub/edicoes/2026-10-18-r7e-hacker`):
 1. avatar do r7e (`reel7etapas.py avatar`) → pasta `eventosextremospub/edicoes/<data>-r7e-<slug>/` com `falas.json` (a fala
    dividida nas 7 etapas; `legenda` com algarismos), `avatar/avatar.mp4`, `avatar/retempo.py`, `capa/preto.png`;
-2. imagens: `codex exec` em `capa/` com `pedido.txt` (preto #0c0c10 + luz amarela, vermelho só no perigo; o título do gancho
+2. imagens: `codex exec` em `capa/` com `pedido.txt` (preto #0a0a14 + luz amarela, vermelho só no perigo; o título do gancho
    DESENHADO dentro de `abertura.png`, metade de cima) → `ev_util.py vertical` + `ev_util.py abertura`; prints reais com
    `ev_util.py print <raw> prints/x-c.png --escuro`; conferir a grafia do título;
 3. `ficha.json` (marca, selo, telas por fala, painéis com itens/contador, CTA em pergunta, club, fonte, cores) →

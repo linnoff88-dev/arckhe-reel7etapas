@@ -1,6 +1,6 @@
 # reel7etapas
 
-[![reel7etapas](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![reel7etapas](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-reel7etapas/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ reel7etapas is a template for writing short videos (Reels, Shorts, TikTok) and a
 
 **An idea becomes a 9:16 reel in 7 trigger steps** — hook → desire → fear → ease → discovery → benefit → comment — with Nei's avatar speaking, one image per step, a headline and panel that switch on the right word of the speech, word-by-word captions and the closing "COMENTA &lt;PALAVRA&gt;" (COMMENT &lt;WORD&gt;).
 
-📖 Guide: **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+📖 Guide: **https://linnoff88-dev.github.io/arckhe-reel7etapas/guia/en/**
 
 ![The 7 steps in the JARVIS example](edicoes/2026-10-11-jarvis/mapa.jpg)
 

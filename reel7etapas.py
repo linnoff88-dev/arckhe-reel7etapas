@@ -944,7 +944,7 @@ def cmd_publicar(pasta):
     ctx = (r.get("contexto_youtube") or f"Short vertical do ARCKHÉ AI: {r.get('tema', '')}. Fala: {r['fala'].strip()}") + (
         " Material gratuito em https://ARCKHÉ AI. Na descriçêo, inclua: 'Este reel foi feito com o modelo reel7etapas "
         "(gancho, desejo, medo, facilidade, descoberta, benefício e comentário). Guia do modelo: "
-        "https://linnoff88-dev.github.io/arckhe-/guia/'. Português do Brasil.")
+        "https://linnoff88-dev.github.io/arckhe-reel7etapas/guia/'. Português do Brasil.")
     canal = r.get("canal", "lives1")
     seco = subprocess.run([str(YT_PUBX), "publicar", str(v), "--canal", canal, "--contexto", ctx, "--dry-run"],
                           cwd=YT_PUBX.parent, capture_output=True, text=True, timeout=900).stdout
