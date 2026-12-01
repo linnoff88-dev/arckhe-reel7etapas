@@ -28,7 +28,7 @@ monta no motor do eventosextremospub (modelo: `~/projetos/eventosextremospub/edi
    DESENHADO dentro de `abertura.png`, metade de cima) → `ev_util.py vertical` + `ev_util.py abertura`; prints reais com
    `ev_util.py print <raw> prints/x-c.png --escuro`; conferir a grafia do título;
 3. `ficha.json` (marca, selo, telas por fala, painéis com itens/contador, CTA em pergunta, club, fonte, cores) →
-   `python3 avatar/retempo.py` → `python3 ~/projetos/reel7etapas/ev_cena.py <pasta>` →
+   `python3 avatar/retempo.py` → `python3 ~/projetos/arckhe-reel7etapas/ev_cena.py <pasta>` →
    `DISPLAY=:99 GEO=geo-br.js LAYOUT=canto motor/compor_avatar.sh <pasta> <pasta>/video-avatar.mp4`;
 4. lote pronto de exemplo: `edicoes/ev-lote-1018.py`. Publicar no lives7 pela fila `~/projetos/wifi/fila-lives7/fila_lives7.py --add`.
 
