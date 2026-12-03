@@ -190,7 +190,7 @@ for slug, c in R.items():
     for _, *rest in c["telas"]:
         pass
     usados = {t[0].split("/")[-1] for t in c["telas"] if t[0].startswith("prints/")}
-    ev_util.print_card(RAW / "ARCKHÉclub.png", E / "prints/club-c.png", escuro=True)
+    ev_util.print_card(RAW / "ARCKHÉ AI.png", E / "prints/club-c.png", escuro=True)
     for p in usados - {"club-c.png"}:
         ev_util.print_card(RAW / PRINTS[p], E / "prints" / p, escuro=True)
     telas = []

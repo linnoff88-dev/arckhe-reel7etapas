@@ -105,7 +105,7 @@ club = {"ini": em(*F["club"]["em"]), "fim": DUR, "a": F["club"]["a"], "b": F["cl
 fontes = [{"ini": .3, "fim": DUR, "html": F["fonte"]}]
 
 CORES = {n(k): v for k, v in F.get("cores", {}).items()}
-CORES.setdefault("ARCKHÉclub", "#FACC15"); CORES.setdefault("comentarios", "#FACC15"); CORES.setdefault("link", "#FACC15")
+CORES.setdefault("ARCKHÉ AI", "#FACC15"); CORES.setdefault("comentarios", "#FACC15"); CORES.setdefault("link", "#FACC15")
 NUM = re.compile(r"\d")
 legenda = []
 for t in T:
