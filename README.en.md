@@ -49,4 +49,4 @@ Full example: [`edicoes/2026-10-11-jarvis/roteiro.yaml`](edicoes/2026-10-11-jarv
 
 [reelcomenta](https://github.com/linnoff88-dev/reelcomenta) (transcription, face crop, HeyGen studio, delivery), cardshorts (MusicGen, Whisper), explicavideos (HeyGen studio), Codex CLI (`image_gen`; local flux2-klein only as a fallback), makeshorts (`qa_short.py`), ffmpeg, Pillow, OpenCV, PyYAML.
 
-Part of the **[ARCKHÉ AI](https://ARCKHÉ AI)** ecosystem. MIT license.
+Part of the **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)** ecosystem. MIT license.
