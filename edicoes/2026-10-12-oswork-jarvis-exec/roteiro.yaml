@@ -1,8 +1,8 @@
-tema: Antes do seu Jarvis, aprenda o OSWork (versêo executiva)
+tema: Antes do seu Jarvis, aprenda o OSWork (versão executiva)
 data: 12/10/2026
 palavra: OSWORK
-fala: 'Quer ter o seu próprio Jarvis? Entêo faz isso antes. Imagina um assistente que trabalha por você, dentro do seu computador. Só que muita gente tenta montar direto, trava logo no começo, perde horas
-  e desiste. E o melhor: nêo precisa ser programador! Primeiro, aprende o OSWork: você abre o terminal, cria a pasta do projeto, coloca o Claude Code ou o Codex para trabalhar nela, guarda tudo no GitHub
+fala: 'Quer ter o seu próprio Jarvis? Então faz isso antes. Imagina um assistente que trabalha por você, dentro do seu computador. Só que muita gente tenta montar direto, trava logo no começo, perde horas
+  e desiste. E o melhor: não precisa ser programador! Primeiro, aprende o OSWork: você abre o terminal, cria a pasta do projeto, coloca o Claude Code ou o Codex para trabalhar nela, guarda tudo no GitHub
   e sobe para um servidor. Depois disso, montar o seu Jarvis fica fácil, porque você já sabe onde cada coisa mora. E o curso é de graça. Tá tudo no ARCKHÉ ponto club. Ou comenta OSWORK que eu te mando o
   link.
 
@@ -38,7 +38,7 @@ etapas:
   foco:
   - 0.5
   - 0.5
-  cena: Diretora de blazer cinza em pé diante de um grande monitor na parede que mostra painéis e gráficos organizados (sem texto legível), analisando com atençêo; escritório executivo claro.
+  cena: Diretora de blazer cinza em pé diante de um grande monitor na parede que mostra painéis e gráficos organizados (sem texto legível), analisando com atenção; escritório executivo claro.
 - id: medo
   nome: MEDO
   gatilho: travar no começo e desistir
@@ -62,10 +62,10 @@ etapas:
   cena: Executivo sério de camisa social e gravata afrouxada olhando o relógio de pulso, preocupado, diante de um notebook com uma janela vermelha de erro; mesa com papéis e café frio; luz de janela.
 - id: facilidade
   nome: FACILIDADE
-  gatilho: nêo precisa ser programador
-  por_que: derruba a objeçêo que faz a pessoa desistir antes de tentar
+  gatilho: não precisa ser programador
+  por_que: derruba a objeção que faz a pessoa desistir antes de tentar
   ancora: melhor
-  linha1: NêO PRECISA SER
+  linha1: NÃO PRECISA SER
   linha2: PROGRAMADOR
   destaque:
     titulo: PASSO A PASSO
@@ -76,11 +76,11 @@ etapas:
   foco:
   - 0.5
   - 0.42
-  cena: Executiva de uns 50 anos, cabelo grisalho curto, blazer escuro, digitando com segurança num notebook com uma janela de terminal simples, numa sala de reuniêo envidraçada e clara.
+  cena: Executiva de uns 50 anos, cabelo grisalho curto, blazer escuro, digitando com segurança num notebook com uma janela de terminal simples, numa sala de reunião envidraçada e clara.
 - id: descoberta
   nome: DESCOBERTA
   gatilho: 'existe um caminho: o OSWork'
-  por_que: dá nome à soluçêo e mostra os passos em verbos simples
+  por_que: dá nome à solução e mostra os passos em verbos simples
   ancora: primeiro
   linha1: APRENDA
   linha2: O OSWORK
@@ -95,7 +95,7 @@ etapas:
   foco:
   - 0.5
   - 0.48
-  cena: 'Quadro de vidro numa sala de reuniêo com um fluxo desenhado à mêo em quatro ícones ligados por setas: uma janela de terminal, uma pasta, uma nuvem e um servidor; um executivo de terno aponta para
+  cena: 'Quadro de vidro numa sala de reunião com um fluxo desenhado à mão em quatro ícones ligados por setas: uma janela de terminal, uma pasta, uma nuvem e um servidor; um executivo de terno aponta para
     o fluxo. Sem letras.'
 - id: beneficio
   nome: BENEFÍCIO
@@ -117,7 +117,7 @@ etapas:
 - id: comentario
   nome: COMENTÁRIO
   gatilho: grátis no ARCKHÉ AI ou uma palavra para comentar
-  por_que: 'dá o caminho (o site) e uma açêo pequena e fácil: comentar uma palavra'
+  por_que: 'dá o caminho (o site) e uma ação pequena e fácil: comentar uma palavra'
   ancora: curso
   linha1: CURSO GRÁTIS NO
   linha2: ARCKHÉ AI
@@ -130,17 +130,17 @@ etapas:
   foco:
   - 0.5
   - 0.5
-  cena: Mêo de executivo com abotoadura segurando um smartphone na vertical sobre uma mesa de madeira escura; na tela, um vídeo vertical e a área de comentários com avatares redondos e corações, sem letras
+  cena: Mão de executivo com abotoadura segurando um smartphone na vertical sobre uma mesa de madeira escura; na tela, um vídeo vertical e a área de comentários com avatares redondos e corações, sem letras
     legíveis.
 cta:
   ancora: comenta
   linha1: ou comenta
   palavra: OSWORK
   linha2: que eu te mando o link
-legenda_envio: ANTES DO SEU JARVIS, APRENDA O OSWORK — versêo executiva (mesma fala, imagens corporativas). Curso grátis no ARCKHÉ AI.
+legenda_envio: ANTES DO SEU JARVIS, APRENDA O OSWORK — versão executiva (mesma fala, imagens corporativas). Curso grátis no ARCKHÉ AI.
 canal: lives1
 estilo: 'Fotografia corporativa realista e sóbria, como capa de revista de negócios, vertical 9:16. Escritório executivo moderno e CLARO de dia, luz natural de janela; tons neutros (cinza, azul-marinho,
-  grafite, madeira escura) com toques discretos de dourado. Pessoas de terno ou blazer, expressões sérias e confiantes, postura profissional. COMPOSIÇêO OBRIGATÓRIA: o assunto principal (rostos, mêos, tela,
-  objeto-chave) fica inteiro na faixa central, entre 30% e 60% da altura; os 20% de cima sêo fundo calmo (parede, teto, vidro) porque ali entra o título, e os 40% de baixo sêo mesa ou fundo sem nada importante.
-  Sem texto, sem letras legíveis, sem números, sem logotipos, sem marcas, sem robôs, sem visual de ficçêo científica, nada caricato.'
+  grafite, madeira escura) com toques discretos de dourado. Pessoas de terno ou blazer, expressões sérias e confiantes, postura profissional. COMPOSIÇÃO OBRIGATÓRIA: o assunto principal (rostos, mãos, tela,
+  objeto-chave) fica inteiro na faixa central, entre 30% e 60% da altura; os 20% de cima são fundo calmo (parede, teto, vidro) porque ali entra o título, e os 40% de baixo são mesa ou fundo sem nada importante.
+  Sem texto, sem letras legíveis, sem números, sem logotipos, sem marcas, sem robôs, sem visual de ficção científica, nada caricato.'
 youtube_20261012: https://www.youtube.com/shorts/2Ugt9U6cyvE

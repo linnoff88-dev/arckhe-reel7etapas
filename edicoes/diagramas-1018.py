@@ -15,7 +15,7 @@ dg.fluxo([("VOCÊ PEDE", "em português, do seu jeito"), ("CLAUDE · CODEX", "ac
           ("PRONTO", "de graça, feito pra você")], ed, "d2", cores=[A, A, VD])
 dg.antes_depois(("CAÇA APP", ["testou 10 apps", "aprendeu 10 menus", "entregou: nada"], V),
                 ("SABE PEDIR", ["1 pedido claro", "o agente trabalha", "entregue hoje"], VD), ed, "d3")
-dg.cartoes([("O QUE VOCÊ QUER", "o resultado, nêo a ferramenta"), ("O CONTEXTO", "pra quem, com o quê, até quando"),
+dg.cartoes([("O QUE VOCÊ QUER", "o resultado, não a ferramenta"), ("O CONTEXTO", "pra quem, com o quê, até quando"),
             ("COMO CONFERIR", "o que é ficar pronto")], ed, "d5")
 
 # ---- faturar 2027

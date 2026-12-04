@@ -1,8 +1,8 @@
 """Peças para montar um reel r7e no motor do eventosextremospub (18/10/2026, pedido do Nei: "olha o eventosextremospub,
-muito mais viral"). Mesmo acabamento da ediçêo 2026-10-18-do-chat-ao-agente de lá.
+muito mais viral"). Mesmo acabamento da edição 2026-10-18-do-chat-ao-agente de lá.
 
-  python3 ev_util.py abertura <capa/abertura.png>           → capa/abertura-desce.png (desce 110 px: o título nêo bate na faixa do topo)
-  python3 ev_util.py print <raw.png> <saida.png> [--escuro]  → print da página num cartêo (1080x1920), metade de cima
+  python3 ev_util.py abertura <capa/abertura.png>           → capa/abertura-desce.png (desce 110 px: o título não bate na faixa do topo)
+  python3 ev_util.py print <raw.png> <saida.png> [--escuro]  → print da página num cartão (1080x1920), metade de cima
   python3 ev_util.py vertical <png>...                       → leva cada PNG a 1080x1920 (o image_gen às vezes devolve 941x1672)
 """
 import sys
@@ -35,7 +35,7 @@ def abertura(p, dy=110):
 
 
 def print_card(raw, saida, escuro=False):
-    """print 540x960@2x da página: corta o topo e põe num cartêo com borda amarela, no alto da tela (y 210)"""
+    """print 540x960@2x da página: corta o topo e põe num cartão com borda amarela, no alto da tela (y 210)"""
     pr = Image.open(raw).convert("RGB")
     pr = pr.crop((0, 0, pr.width, min(pr.height, int(pr.width * 1.02))))
     larg = 940; pr = pr.resize((larg, round(pr.height * larg / pr.width)), Image.LANCZOS)

@@ -1,10 +1,10 @@
-# reel7etapas — ediçêo 2026-10-12-rea-clone-tudo (REA: clone tudo, de graça — olha o que deixamos pronto na área REA)
+# reel7etapas — edição 2026-10-12-rea-clone-tudo (REA: clone tudo, de graça — olha o que deixamos pronto na área REA)
 # 2º reel da área REA; avatar no quadro 0 (motor 12/10).
 tema: "REA: clone tudo, de graça — olha só o que deixamos pronto para você na área REA"
 data: "12/10/2026"
 palavra: CLONE
 fala: |
-  Clone tudo, de graça. Olha só o que a gente deixou pronto pra você. Você quer ter o seu próprio programa, igual ao que usa todo dia, sem pagar nada por isso. O problema: sem ninguém pra mostrar o caminho, você trava logo no começo e desiste. Por isso você nêo começa do zero: é só abrir e seguir, passo a passo. Na área REA do eventos tem o guia em português, inglês e espanhol e o programa oficial que faz a engenharia reversa. E mais: o nosso teste real, cinco vídeos e os cuidados, sem pagar nada. Tá tudo no ARCKHÉ ponto club. Ou comenta CLONE que eu te mando o link.
+  Clone tudo, de graça. Olha só o que a gente deixou pronto pra você. Você quer ter o seu próprio programa, igual ao que usa todo dia, sem pagar nada por isso. O problema: sem ninguém pra mostrar o caminho, você trava logo no começo e desiste. Por isso você não começa do zero: é só abrir e seguir, passo a passo. Na área REA do eventos tem o guia em português, inglês e espanhol e o programa oficial que faz a engenharia reversa. E mais: o nosso teste real, cinco vídeos e os cuidados, sem pagar nada. Tá tudo no ARCKHÉ ponto club. Ou comenta CLONE que eu te mando o link.
 # Conteúdo conferido em eventos.ARCKHÉ AI/rea/ (12/10/2026): guia PT/EN/ES, 4 passos, teste real 6.4.0, 5 vídeos, cuidados, repo morluto/rea.
 etapas:
   - id: gancho
@@ -37,11 +37,11 @@ etapas:
     destaque: {titulo: "SOZINHO", texto: "sem caminho,\nvocê desiste", cor: vermelho}
     camera: pan_dir
     foco: [0.5, 0.5]
-    cena: "Mulher de uns 35 anos diante de um monitor, com os braços cruzados e expressêo frustrada; na tela, um labirinto enorme sem saída visto de cima, e um bloco de notas ao lado cheio de rabiscos riscados. Luz fria e neutra, mas o rosto e a tela bem visíveis."
+    cena: "Mulher de uns 35 anos diante de um monitor, com os braços cruzados e expressão frustrada; na tela, um labirinto enorme sem saída visto de cima, e um bloco de notas ao lado cheio de rabiscos riscados. Luz fria e neutra, mas o rosto e a tela bem visíveis."
   - id: facilidade
     nome: FACILIDADE
-    gatilho: "nêo começa do zero: abrir e seguir"
-    por_que: "derruba a objeçêo 'nêo sei por onde começar'"
+    gatilho: "não começa do zero: abrir e seguir"
+    por_que: "derruba a objeção 'não sei por onde começar'"
     ancora: zero
     linha1: "NADA DO"
     linha2: "ZERO"
@@ -74,16 +74,16 @@ etapas:
   - id: comentario
     nome: COMENTÁRIO
     gatilho: "tudo no ARCKHÉ AI ou uma palavra para comentar"
-    por_que: "dá o caminho (o site) e uma açêo pequena: comentar CLONE"
+    por_que: "dá o caminho (o site) e uma ação pequena: comentar CLONE"
     ancora: ARCKHÉ
     linha1: "TUDO NO"
     linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "área aberta\npra você"}
     camera: push
     foco: [0.5, 0.5]
-    cena: "Mêo segurando um smartphone na vertical sobre uma mesa clara de dia, com luz de janela. Na tela do celular, no alto, uma caixa de presente aberta com janelas de aplicativo saindo; embaixo, a área de comentários com avatares redondos, corações e balões, sem letras legíveis. Tela bem iluminada, cores naturais."
+    cena: "Mão segurando um smartphone na vertical sobre uma mesa clara de dia, com luz de janela. Na tela do celular, no alto, uma caixa de presente aberta com janelas de aplicativo saindo; embaixo, a área de comentários com avatares redondos, corações e balões, sem letras legíveis. Tela bem iluminada, cores naturais."
 cta: {ancora: comenta, linha1: "ou comenta", palavra: "CLONE", linha2: "que eu te mando o link"}
 legenda_envio: "REA: clone tudo, de graça — olha o que deixamos pronto na área REA (guia em 3 idiomas, programa oficial, teste real, 5 vídeos e cuidados). Reel no modelo de 7 etapas."
 canal: lives1
-contexto_youtube: "Short vertical do ARCKHÉ AI (Nei Maldaner): REA, clone tudo de graça — olha só o que deixamos pronto para você na área REA (eventos.ARCKHÉ AI/rea). Ter o seu próprio programa, igual ao que você usa todo dia, sem pagar. Sozinho, sem caminho, a pessoa trava no começo e desiste; na área nêo precisa começar do zero, é abrir e seguir passo a passo. Tem o guia em português, inglês e espanhol, o programa oficial REA (Reverse Engineer Anything) de engenharia reversa, nosso teste real, 5 vídeos e os cuidados, tudo grátis. CTA: tudo no ARCKHÉ AI ou comente CLONE. Título com gancho forte (ex.: 'REA: clone TUDO de graça'), com #shorts. Sem citar autores ou canais de origem."
+contexto_youtube: "Short vertical do ARCKHÉ AI (Nei Maldaner): REA, clone tudo de graça — olha só o que deixamos pronto para você na área REA (eventos.ARCKHÉ AI/rea). Ter o seu próprio programa, igual ao que você usa todo dia, sem pagar. Sozinho, sem caminho, a pessoa trava no começo e desiste; na área não precisa começar do zero, é abrir e seguir passo a passo. Tem o guia em português, inglês e espanhol, o programa oficial REA (Reverse Engineer Anything) de engenharia reversa, nosso teste real, 5 vídeos e os cuidados, tudo grátis. CTA: tudo no ARCKHÉ AI ou comente CLONE. Título com gancho forte (ex.: 'REA: clone TUDO de graça'), com #shorts. Sem citar autores ou canais de origem."
 youtube_20261012: https://www.youtube.com/shorts/8d5xyCz8i74

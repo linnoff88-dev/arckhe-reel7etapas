@@ -5,13 +5,13 @@ Cada etapa entra numa palavra da fala do avatar do Nei e troca imagem (com câme
 
   reel7etapas.py novo <slug>             cria edicoes/<data>-<slug>/roteiro.yaml a partir do exemplo
   reel7etapas.py fazer <pasta>           tudo, com portões: imagens → avatar → montar → validar → mapa
-  reel7etapas.py imagens <pasta>         7 imagens no Codex image_gen (flux2-klein local só como reserva) + cor neutra + portêo
+  reel7etapas.py imagens <pasta>         7 imagens no Codex image_gen (flux2-klein local só como reserva) + cor neutra + portão
   reel7etapas.py cor <pasta>             tira o amarelado das imagens prontas (sem gerar de novo)
   reel7etapas.py avatar <pasta>          fala no estúdio do HeyGen (exige avatar/APROVADO_HEYGEN) — usa o reelcomenta
   reel7etapas.py montar <pasta>          monta <pasta>/video.mp4 (zona segura, legenda e loudness conferidos no render)
-  reel7etapas.py validar <pasta>         portões finais + qa_short.py do makeshorts + folha de revisêo em tamanho real
+  reel7etapas.py validar <pasta>         portões finais + qa_short.py do makeshorts + folha de revisão em tamanho real
   reel7etapas.py mapa <pasta>            mapa.jpg (as 7 etapas com quadro, gatilho e porquê) + capa.jpg
-  reel7etapas.py publicar <pasta>        bot do Telegram + YouTube (yt-pubx, canal do roteiro; padrêo lives1)
+  reel7etapas.py publicar <pasta>        bot do Telegram + YouTube (yt-pubx, canal do roteiro; padrão lives1)
   reel7etapas.py enviar <pasta> [texto]  só o bot
 
 Contrato visual (perfil 'divulgacao' do makeshorts): 1080x1920, 30 fps, −14 LUFS, legenda ≤ 3 palavras / 22 caracteres
@@ -27,7 +27,7 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageStat
 HOME = Path.home()
 RAIZ = Path(__file__).resolve().parent
 sys.path.insert(0, str(Path(os.environ.get("R7_REELCOMENTA", HOME / "projetos/reelcomenta"))))
-import reelcomenta as rc  # noqa: E402  (transcriçêo, recorte do rosto, estúdio HeyGen, envio ao bot)
+import reelcomenta as rc  # noqa: E402  (transcrição, recorte do rosto, estúdio HeyGen, envio ao bot)
 from reelcomenta import W, H, FPS, ANTON, MBLK, MXB, AMB, VERM, BRANCO, ESC, DEJAVU, fnt, ease, run, dur  # noqa: E402
 
 TARJA = False  # 'letra: tarja' (18/10, D10): forte + a 2ª linha da manchete numa caixa sólida
@@ -45,7 +45,7 @@ EXEMPLO = RAIZ / "edicoes/2026-10-11-jarvis/roteiro.yaml"
 
 # ---- geometria: tudo que é texto ou caixa precisa caber em SAFE (x0, y0, x1, y1)
 SAFE = (65, 24, 950, 1790)
-HEAD_Y = 66                                  # topo da manchete (colada no alto: nêo cobre a cena)
+HEAD_Y = 66                                  # topo da manchete (colada no alto: não cobre a cena)
 LEG_Y = 1220                                  # centro vertical da legenda
 AVX, AVY, AVW, AVH = 700, 1300, 360, 408      # avatar (embaixo à direita; 12/10: subiu 62 px a pedido do Nei)
 CARD = (65, 1300, 680, 1708)                  # destaque / CTA à esquerda do avatar (acompanha o avatar)
@@ -53,20 +53,20 @@ LEG_MIN, HEAD_MIN = 64, 80                    # fonte mínima (px)
 MAX_PAL, MAX_CAR = 3, 22                      # legenda
 MUDA_MAX = 3.3                                # imagem muda (corte de enquadramento) a cada ≤ 3,3 s
 XF = 0.3                                      # crossfade entre etapas
-FIM_EXTRA = 2.6                               # cartêo final depois da última palavra
+FIM_EXTRA = 2.6                               # cartão final depois da última palavra
 FRACAS = {"de", "do", "da", "dos", "das", "o", "a", "os", "as", "e", "que", "seu", "sua", "um", "uma", "no", "na", "em",
           "por", "para", "pra", "com", "te", "eu", "você", "ao", "se", "já", "é", "só", "mais"}
 
 ESTILO = ("Fotografia realista natural, vertical 9:16, com cara de foto real (pele com textura, ambiente comum), sem brilho "
           "de propaganda. LUZ NEUTRA E LIMPA: branco que parece branco, cores naturais, UMA cor forte de destaque no assunto; "
-          "sem tom amarelado, sem sépia, sem luz dourada, sem pôr do sol. UM assunto só, grande e nítido (rosto com emoçêo "
+          "sem tom amarelado, sem sépia, sem luz dourada, sem pôr do sol. UM assunto só, grande e nítido (rosto com emoção "
           "forte ou objeto-símbolo ocupando 40 a 60% da largura), fácil de entender num celular em meio segundo. "
-          "COMPOSIÇêO OBRIGATÓRIA: o assunto "
-          "principal (rostos, mêos, tela, objeto-chave) fica inteiro na faixa central da imagem, entre 30% e 60% da altura; "
-          "os 20% de cima sêo fundo calmo (parede, teto, janela) porque ali entra o título, e os 40% de baixo sêo "
-          "superfície ou fundo sem nada importante, porque ali entram o apresentador e um cartêo. Sem texto, sem letras legíveis, sem números, sem logotipos, sem marcas, "
-          "sem robôs, sem visual de ficçêo científica.")
-# a luz conta a história: o problema é frio, a soluçêo é dia claro (o âmbar da marca fica só no texto desenhado por cima)
+          "COMPOSIÇÃO OBRIGATÓRIA: o assunto "
+          "principal (rostos, mãos, tela, objeto-chave) fica inteiro na faixa central da imagem, entre 30% e 60% da altura; "
+          "os 20% de cima são fundo calmo (parede, teto, janela) porque ali entra o título, e os 40% de baixo são "
+          "superfície ou fundo sem nada importante, porque ali entram o apresentador e um cartão. Sem texto, sem letras legíveis, sem números, sem logotipos, sem marcas, "
+          "sem robôs, sem visual de ficção científica.")
+# a luz conta a história: o problema é frio, a solução é dia claro (o âmbar da marca fica só no texto desenhado por cima)
 LUZ = ["luz neutra e contrastada", "luz clara e neutra de dia", "luz fria levemente azulada, clima tenso (mas o assunto bem visível)",
        "luz clara e neutra de dia", "luz neutra com o objeto-chave em destaque", "luz clara de dia, cores vivas e limpas",
        "luz clara e neutra de dia"]
@@ -78,14 +78,14 @@ def log(*a):
 
 
 def falha(portao, msg):
-    sys.exit(f"[reel7etapas] PORTêO '{portao}' REPROVOU: {msg}")
+    sys.exit(f"[reel7etapas] PORTÃO '{portao}' REPROVOU: {msg}")
 
 
-# ---- layouts (roteiro 'layout:'): onde ficam a imagem da etapa, o avatar, a manchete, o cartêo e a legenda.
-# Padrêo desde 14/10 (escolha do Nei): 'abre' = avatar aberto (largura toda, sem moldura) só na capa, desfocada; da etapa 2
-# em diante, imagem em tela cheia, cartêo à esquerda e o avatar pequeno na caixa (o modelo 'caixa').
-# Opçêo 'quadro' (14/10): avatar aberto do quadro 0 ao fim; em cima, fundo escuro liso, manchete e a imagem num quadro
-# arredondado SEM texto por cima (sem cartêo de destaque); legenda entre o quadro e o avatar.
+# ---- layouts (roteiro 'layout:'): onde ficam a imagem da etapa, o avatar, a manchete, o cartão e a legenda.
+# Padrão desde 14/10 (escolha do Nei): 'abre' = avatar aberto (largura toda, sem moldura) só na capa, desfocada; da etapa 2
+# em diante, imagem em tela cheia, cartão à esquerda e o avatar pequeno na caixa (o modelo 'caixa').
+# Opção 'quadro' (14/10): avatar aberto do quadro 0 ao fim; em cima, fundo escuro liso, manchete e a imagem num quadro
+# arredondado SEM texto por cima (sem cartão de destaque); legenda entre o quadro e o avatar.
 # 'caixa' é o antigo (caixa com moldura também na capa). Nos layouts sem 'capa', a etapa 1 fica em tela cheia.
 LAYOUTS = {
     "quadro":    dict(img=(0, 0, 1080, 1010), av=(0, 930, 1080, 870), forma="aberto", funde=60, funde_base=90, capa=True,
@@ -96,9 +96,9 @@ LAYOUTS = {
     "circulo":   dict(img=None, av=(290, 1270, 500, 500), forma="circulo", head_y=66, card=(65, 640, 640, 1048), leg_y=1180),
 }
 LAY = None          # layout ativo (None = caixa)
-CAPA_ABERTA = False  # layout 'abre' (padrêo): avatar aberto (como no 'quadro') só na capa; da etapa 2 em diante, o modelo caixa
+CAPA_ABERTA = False  # layout 'abre' (padrão): avatar aberto (como no 'quadro') só na capa; da etapa 2 em diante, o modelo caixa
 AV_CAPA = True      # avatar já no quadro 0 (pedido do Nei 12/10: o rosto dele é autoridade); capa.avatar: false desliga
-AVC = (190, 740, 700, 794)   # avatar GRANDE na capa (x, y, w, h; mesma proporçêo da caixa pequena); encolhe para AVX/AVY na etapa 2
+AVC = (190, 740, 700, 794)   # avatar GRANDE na capa (x, y, w, h; mesma proporção da caixa pequena); encolhe para AVX/AVY na etapa 2
 
 
 def topo_avatar_capa():
@@ -161,8 +161,8 @@ def neutralizar(a):
 def _codex(r, i, e):
     dst = _arq_img(r, i, e); rel = dst.relative_to(r["_dir"])
     dst.unlink(missing_ok=True)
-    pedido = (f"Use sua ferramenta de geraçêo de imagem (image_gen) para criar UMA imagem no maior formato VERTICAL (retrato) "
-              f"disponível e salve o PNG em {rel} dentro deste diretório. Nêo edite nenhum outro arquivo.\n\n{_prompt(e, i)}")
+    pedido = (f"Use sua ferramenta de geração de imagem (image_gen) para criar UMA imagem no maior formato VERTICAL (retrato) "
+              f"disponível e salve o PNG em {rel} dentro deste diretório. Não edite nenhum outro arquivo.\n\n{_prompt(e, i)}")
     lg = r["_b"] / f"codex-{i + 1}.log"
     with open(lg, "w") as f:
         try:
@@ -191,10 +191,10 @@ def portao_imagens(r):
     for i, e in enumerate(r["etapas"]):
         a = _arq_img(r, i, e)
         if not a.exists():
-            ruins[i] = "nêo existe"; hs.append(None); continue
+            ruins[i] = "não existe"; hs.append(None); continue
         im = Image.open(a).convert("RGB")
         if im.height / im.width < 1.3:
-            ruins[i] = f"nêo é vertical ({im.width}x{im.height})"
+            ruins[i] = f"não é vertical ({im.width}x{im.height})"
         w, h = im.size
         lum = ImageStat.Stat(im.crop((int(w * .2), int(h * .2), int(w * .8), int(h * .8))).convert("L")).mean[0]
         if lum < e.get("luz_min", 55):
@@ -215,7 +215,7 @@ def cmd_imagens(pasta, refazer=()):
     reg = json.loads(reg_f.read_text()) if reg_f.exists() else {}
     falta = []
     for i, e in enumerate(r["etapas"]):
-        if e.get("imagem"):                  # imagem pronta (print real, mockup): copia e nêo gera
+        if e.get("imagem"):                  # imagem pronta (print real, mockup): copia e não gera
             src = Path(e["imagem"]); src = src if src.is_absolute() else r["_dir"] / src
             shutil.copy(src, _arq_img(r, i, e)); reg[str(i + 1)] = {"hash": "pronta", "gerador": f"pronta: {src.name}"}
             continue
@@ -232,7 +232,7 @@ def cmd_imagens(pasta, refazer=()):
         cmd_cor(pasta, r)
         ruins = portao_imagens(r)
         if not ruins:
-            log("portêo das imagens: OK (vertical, clara, cor neutra, sem repetiçêo)"); return
+            log("portão das imagens: OK (vertical, clara, cor neutra, sem repetição)"); return
         for i, m in ruins.items():
             log(f"  etapa {i + 1}: {m}")
         if any(r["etapas"][i].get("imagem") for i in ruins):
@@ -250,7 +250,7 @@ class Linha:
             for p in pal:
                 if p["t"] >= depois and (alvo in rc.slug(p["w"]).replace("-", " ") or alvo in " ".join(rc.cs.norm(p["w"]))):
                     return p["t"]
-            falha("ancoras", f"âncora '{palavra}' nêo achada na fala depois de {depois:.1f} s")
+            falha("ancoras", f"âncora '{palavra}' não achada na fala depois de {depois:.1f} s")
         self.ini, t = [0.0], 0.0
         for e in r["etapas"][1:]:
             t = em(e["ancora"], t + 0.01); self.ini.append(t)
@@ -393,7 +393,7 @@ class Fundo:
         return im.transform((w, h), Image.AFFINE, (1 / k, 0, x0, 0, 1 / k, y0), resample=Image.BICUBIC)
 
     def _tela(self, i, t):
-        """quadro da etapa i: tela cheia (padrêo e capa) ou a imagem dentro da caixa do layout, com degradê próprio"""
+        """quadro da etapa i: tela cheia (padrão e capa) ou a imagem dentro da caixa do layout, com degradê próprio"""
         if LAY is None or LAY["img"] is None or (i == 0 and not LAY.get("capa")):
             im = self._render(*self._janela(i, t)).convert("RGBA"); im.alpha_composite(self.grad); return im
         if LAY.get("moldura") and i > 0:      # 'quadro': fundo liso e a imagem num quadro arredondado, sem texto por cima
@@ -420,7 +420,7 @@ class Fundo:
             m = Image.new("L", (w, h), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, w - 1, h - 1), 28, fill=255)
             self.fundo_moldura, self.mask_moldura = f, m
         im, z, cx, cy = self._janela(i, t)
-        quadro = self._render(im, z, cx, max(.3, cy - .08), tam=(w, h))   # quadro deitado: sobe um pouco para nêo cortar cabeça
+        quadro = self._render(im, z, cx, max(.3, cy - .08), tam=(w, h))   # quadro deitado: sobe um pouco para não cortar cabeça
         tela = self.fundo_moldura.copy(); tela.paste(quadro, (x0, y0), self.mask_moldura); return tela
 
     def quadro(self, t):
@@ -447,11 +447,11 @@ class Desenho:
     def __init__(self, r, L, blocos):
         self.r, self.L, self.blocos = r, L, blocos
         self.cache = {}
-        self.caixas = []        # (t, nome, bbox, fonte) — para o portêo da zona segura
+        self.caixas = []        # (t, nome, bbox, fonte) — para o portão da zona segura
         self._t = None
 
     def _reg(self, _t, nome, bb, tam=None):
-        """guarda a caixa do que foi desenhado (só nos quadros de validaçêo: self._t != None)"""
+        """guarda a caixa do que foi desenhado (só nos quadros de validação: self._t != None)"""
         if self._t is not None:
             self.caixas.append((round(self._t, 2), nome, tuple(int(v) for v in bb), tam))
 
@@ -566,7 +566,7 @@ class Desenho:
                     tam -= 4
                 alt, tc = altura(tam)
                 y = topo + 24 + max(0, (vao - alt) / 2)
-                if c.get("titulo_pos") == "baixo":   # título colado no avatar: o vêo de cima fica para a cena (carro voando, 17/10)
+                if c.get("titulo_pos") == "baixo":   # título colado no avatar: o vão de cima fica para a cena (carro voando, 17/10)
                     y = topo + 24 + max(0, vao - alt)
             h1 = self.linha(base, t, t0, cx, y, c["linha1"], ANTON, tam, BRANCO, SAFE[2] - SAFE[0] - 30, "capa1", anim=False, centro=True)
             y += h1 + 16 + (22 if TARJA else 0)
@@ -608,7 +608,7 @@ class Desenho:
                 return
 
     def _texto_card(self, d, x, y, s, fonte, tmax, tmin, larg, rgb, a, nome, dx=0):
-        """escreve dentro do cartêo: reduz até tmin; se ainda nêo couber, quebra em duas linhas; registra cada linha"""
+        """escreve dentro do cartão: reduz até tmin; se ainda não couber, quebra em duas linhas; registra cada linha"""
         tam = tmax
         while tam > tmin and fnt(fonte, tam).getlength(s) > larg:
             tam -= 2
@@ -624,7 +624,7 @@ class Desenho:
         f = fnt(fonte, tam)
         for ln in linhas:
             bb = d.textbbox((x, y), ln, font=f)
-            self._reg(None, "card:" + nome, (bb[0] - dx, bb[1], bb[2] - dx, bb[3]), tam)   # posiçêo final (sem o deslize)
+            self._reg(None, "card:" + nome, (bb[0] - dx, bb[1], bb[2] - dx, bb[3]), tam)   # posição final (sem o deslize)
             d.text((x, y), ln, font=f, fill=rgb + (a,)); y += int(tam * 1.18)
         return y
 
@@ -653,7 +653,7 @@ class Desenho:
         y = self._texto_card(d, x, y0 + 30, c.get("linha1", "ou comenta"), MBLK, 54, 40, larg - 150, ESC, a, "cta")
         y = self._texto_card(d, x, y, c["palavra"], ANTON, 140, 70, larg, ESC, a, "cta")
         y = self._texto_card(d, x, y + 4, c.get("linha2", "que eu te mando o link"), MXB, 42, 36, larg, ESC, a, "cta")
-        # balêo de comentário + seta pulsando para a coluna de botões, no canto de cima (ao lado do "ou comenta")
+        # balão de comentário + seta pulsando para a coluna de botões, no canto de cima (ao lado do "ou comenta")
         bx, by = x1 - 150, y0 + 30; vai = 9 * math.sin(t * 7)
         d.rounded_rectangle((bx, by, bx + 62, by + 46), 13, outline=ESC + (a,), width=6)
         d.polygon([(bx + 13, by + 44), (bx + 30, by + 44), (bx + 9, by + 61)], fill=ESC + (a,))
@@ -732,7 +732,7 @@ def portao_desenho(D):
         if x0 < SAFE[0] - 1 or y0 < SAFE[1] - 1 or x1 > SAFE[2] + 1 or y1 > SAFE[3] + 1:
             erros.append(f"{t:.1f}s {nome} fora da zona segura {(x0, y0, x1, y1)}")
         if nome.startswith("card:") and (x0 < CARD[0] or x1 > CARD[2] - 25 or y0 < CARD[1] or y1 > CARD[3] - 10):
-            erros.append(f"{t:.1f}s texto de {nome[5:]} fora do cartêo {(x0, y0, x1, y1)}")
+            erros.append(f"{t:.1f}s texto de {nome[5:]} fora do cartão {(x0, y0, x1, y1)}")
         if tam is not None and nome == "legenda" and tam < LEG_MIN:
             erros.append(f"{t:.1f}s legenda com fonte {tam}px < {LEG_MIN}")
         if tam is not None and nome.startswith("manchete") and tam < HEAD_MIN:
@@ -759,7 +759,7 @@ def loudnorm(entrada, saida, alvo=-14.0):
 
 
 def _recorte(r, crop, aw, ah):
-    """recorte do avatar na proporçêo aw:ah, altura inteira, centrado no rosto que recorte_rosto achou"""
+    """recorte do avatar na proporção aw:ah, altura inteira, centrado no rosto que recorte_rosto achou"""
     cw0, ch0, x00 = (int(v) for v in crop.split(":")[:3]); centro = x00 + cw0 / 2
     vw, vh = (int(v) for v in subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
                                         "-of", "csv=p=0", str(r["_av"])], text=True).strip().split(","))
@@ -800,7 +800,7 @@ def cmd_montar(pasta):
     (B / "portao_desenho.txt").write_text("\n".join(erros) or "OK")
     if erros:
         falha("zona-segura/fonte", f"{len(erros)} problema(s), primeiro: {erros[0]} (lista em build/portao_desenho.txt)")
-    log("portêo zona segura + fonte mínima: OK")
+    log("portão zona segura + fonte mínima: OK")
     # áudio: voz + trilha com ducking → −14 LUFS
     mix = B / "mix.wav"; vol = r.get("volume_musica", 0.18)
     run(["ffmpeg", "-v", "error", "-y", "-i", r["_av"], "-stream_loop", "-1", "-i", trilha(r), "-filter_complex",
@@ -812,7 +812,7 @@ def cmd_montar(pasta):
     # avatar: já no quadro 0 (AV_CAPA, parado) ou entra subindo na etapa 2; fica até o fim (último quadro congelado)
     crop = rc.recorte_rosto(r); crop_capa = crop; i0 = L.ini[1]
     ax, ay, aw, ah = (AVX, AVY, AVW, AVH) if LAY is None else LAY["av"]
-    if LAY is not None:                     # recorte na proporçêo da caixa do layout, centrado no rosto achado
+    if LAY is not None:                     # recorte na proporção da caixa do layout, centrado no rosto achado
         crop = _recorte(r, crop, aw, ah)
     tag = B / "tag.txt"; tag.write_text(r.get("tag", "NEI MALDANER  |  ARCKHÉ"))
     yexp = f"if(lt(t,{i0 + 0.35:.2f}),{ay}+(1-(t-{i0:.2f})/0.35)*140,{ay})" if (LAY is None or LAY["forma"] == "ret") else str(ay)
@@ -855,14 +855,14 @@ def cmd_montar(pasta):
     return saida
 
 
-# ======================================================================= validaçêo final
+# ======================================================================= validação final
 def cmd_validar(pasta):
     r = carregar(pasta); B = r["_b"]; v = r["_dir"] / "video.mp4"
     tp = json.loads((B / "tempos.json").read_text())
     # reel 9:16 nunca chega a 3 min; o plano é ≤ 2:40 e passar um pouco é tolerado (Nei, 16/10/2026)
     if tp["total"] >= 180:
         falha("duracao", f"vídeo com {tp['total']:.0f} s (máx < 3 min; plano ≤ 2:40)")
-    log(f"duraçêo: {tp['total']:.0f} s" + (" (passou do plano de 2:40, ainda < 3 min)" if tp["total"] > 160 else ""))
+    log(f"duração: {tp['total']:.0f} s" + (" (passou do plano de 2:40, ainda < 3 min)" if tp["total"] > 160 else ""))
     cortes = tp["cortes"] + [tp["total"]]
     maior = max(b - a for a, b in zip(cortes, cortes[1:]))
     if maior > 3.6:
@@ -874,7 +874,7 @@ def cmd_validar(pasta):
     print(qa.stdout[-2500:])
     if qa.returncode != 0:
         falha("qa_short", "qa_short.py reprovou (veja acima e build/qa.json)")
-    # folha de revisêo em tamanho real: quadro 0, o meio de cada etapa, o CTA e o fim
+    # folha de revisão em tamanho real: quadro 0, o meio de cada etapa, o CTA e o fim
     ts = [0.0] + [a + min(1.4, (b - a) * 0.6) for a, b in zip(tp["ini"][1:], tp["ini"][2:] + [tp["fim"]])]
     if tp.get("cta"):
         ts.append(tp["cta"] + 1.0)
@@ -938,11 +938,11 @@ def cmd_publicar(pasta):
     if not (r["_b"] / "qa.json").exists() or (r["_b"] / "qa.json").stat().st_mtime < v.stat().st_mtime:
         falha("publicar", "rode 'validar' depois do último 'montar'")
     m = r["_dir"] / "mapa.jpg"
-    if not m.exists() or m.stat().st_mtime < v.stat().st_mtime:   # 'fazer' parado num portêo nêo chega ao mapa
+    if not m.exists() or m.stat().st_mtime < v.stat().st_mtime:   # 'fazer' parado num portão não chega ao mapa
         cmd_mapa(pasta)
     rc.cmd_enviar(pasta, r.get("legenda_envio"))
     ctx = (r.get("contexto_youtube") or f"Short vertical do ARCKHÉ AI: {r.get('tema', '')}. Fala: {r['fala'].strip()}") + (
-        " Material gratuito em https://ARCKHÉ AI. Na descriçêo, inclua: 'Este reel foi feito com o modelo reel7etapas "
+        " Material gratuito em https://ARCKHÉ AI. Na descrição, inclua: 'Este reel foi feito com o modelo reel7etapas "
         "(gancho, desejo, medo, facilidade, descoberta, benefício e comentário). Guia do modelo: "
         "https://linnoff88-dev.github.io/arckhe-reel7etapas/guia/'. Português do Brasil.")
     canal = r.get("canal", "lives1")
@@ -950,7 +950,7 @@ def cmd_publicar(pasta):
                           cwd=YT_PUBX.parent, capture_output=True, text=True, timeout=900).stdout
     plano = re.search(r"PLANO: (\S+)", seco)
     if not plano:
-        falha("youtube", "o dry-run do yt-pubx nêo devolveu o plano:\n" + seco[-800:])
+        falha("youtube", "o dry-run do yt-pubx não devolveu o plano:\n" + seco[-800:])
     pub = subprocess.run([str(YT_PUBX), "publicar", str(v), "--canal", canal, "--plano", plano.group(1)],
                          cwd=YT_PUBX.parent, capture_output=True, text=True, timeout=900).stdout
     url = re.search(r"URL: (\S+)", pub)
@@ -973,7 +973,7 @@ def cmd_novo(ident):
 
 
 def cmd_cor(pasta, r=None):
-    """neutraliza o amarelado das imagens da ediçêo (idempotente: só mexe acima de AMARELO_CORRIGE)"""
+    """neutraliza o amarelado das imagens da edição (idempotente: só mexe acima de AMARELO_CORRIGE)"""
     r = r or carregar(pasta)
     for i, e in enumerate(r["etapas"]):
         a = _arq_img(r, i, e)

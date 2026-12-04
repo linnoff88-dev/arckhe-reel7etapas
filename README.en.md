@@ -35,7 +35,7 @@ python3 reel7etapas.py novo <slug>               # cria edicoes/<data>-<slug>/ro
 echo "aprovado" > edicoes/<pasta>/avatar/APROVADO_HEYGEN
 python3 reel7etapas.py fazer    edicoes/<pasta>  # imagens (Codex) → avatar → montar → validar → mapa, com portões
 python3 reel7etapas.py imagens  edicoes/<pasta> 3 7   # refaz só as imagens 3 e 7
-python3 reel7etapas.py validar  edicoes/<pasta>  # zona segura, legenda, ritmo, −14 LUFS, qa_short.py + folhas de revisêo
+python3 reel7etapas.py validar  edicoes/<pasta>  # zona segura, legenda, ritmo, −14 LUFS, qa_short.py + folhas de revisão
 python3 reel7etapas.py publicar edicoes/<pasta>  # bot do Telegram + YouTube (yt-pubx)
 ```
 

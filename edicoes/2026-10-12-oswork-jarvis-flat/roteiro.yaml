@@ -1,8 +1,8 @@
-tema: Antes do seu Jarvis, aprenda o OSWork (versêo ilustrada)
+tema: Antes do seu Jarvis, aprenda o OSWork (versão ilustrada)
 data: 12/10/2026
 palavra: OSWORK
-fala: 'Quer ter o seu próprio Jarvis? Entêo faz isso antes. Imagina um assistente que trabalha por você, dentro do seu computador. Só que muita gente tenta montar direto, trava logo no começo, perde horas
-  e desiste. E o melhor: nêo precisa ser programador! Primeiro, aprende o OSWork: você abre o terminal, cria a pasta do projeto, coloca o Claude Code ou o Codex para trabalhar nela, guarda tudo no GitHub
+fala: 'Quer ter o seu próprio Jarvis? Então faz isso antes. Imagina um assistente que trabalha por você, dentro do seu computador. Só que muita gente tenta montar direto, trava logo no começo, perde horas
+  e desiste. E o melhor: não precisa ser programador! Primeiro, aprende o OSWork: você abre o terminal, cria a pasta do projeto, coloca o Claude Code ou o Codex para trabalhar nela, guarda tudo no GitHub
   e sobe para um servidor. Depois disso, montar o seu Jarvis fica fácil, porque você já sabe onde cada coisa mora. E o curso é de graça. Tá tudo no ARCKHÉ ponto club. Ou comenta OSWORK que eu te mando o
   link.
 
@@ -20,7 +20,7 @@ etapas:
   foco:
   - 0.5
   - 0.6
-  cena: Pessoa ilustrada em traço plano sentada com um notebook, e acima dela um balêo de pensamento com uma esfera dourada de assistente.
+  cena: Pessoa ilustrada em traço plano sentada com um notebook, e acima dela um balão de pensamento com uma esfera dourada de assistente.
 - id: desejo
   nome: DESEJO
   gatilho: um assistente que trabalha por você
@@ -58,13 +58,13 @@ etapas:
   foco:
   - 0.5
   - 0.5
-  cena: Pessoa ilustrada sentada no chêo cercada de cabos embolados e um notebook com ponto de exclamaçêo vermelho grande, expressêo cansada.
+  cena: Pessoa ilustrada sentada no chão cercada de cabos embolados e um notebook com ponto de exclamação vermelho grande, expressão cansada.
 - id: facilidade
   nome: FACILIDADE
-  gatilho: nêo precisa ser programador
-  por_que: derruba a objeçêo que faz a pessoa desistir antes de tentar
+  gatilho: não precisa ser programador
+  por_que: derruba a objeção que faz a pessoa desistir antes de tentar
   ancora: melhor
-  linha1: NêO PRECISA SER
+  linha1: NÃO PRECISA SER
   linha2: PROGRAMADOR
   destaque:
     titulo: PASSO A PASSO
@@ -79,7 +79,7 @@ etapas:
 - id: descoberta
   nome: DESCOBERTA
   gatilho: 'existe um caminho: o OSWork'
-  por_que: dá nome à soluçêo e mostra os passos em verbos simples
+  por_que: dá nome à solução e mostra os passos em verbos simples
   ancora: primeiro
   linha1: APRENDA
   linha2: O OSWORK
@@ -115,7 +115,7 @@ etapas:
 - id: comentario
   nome: COMENTÁRIO
   gatilho: grátis no ARCKHÉ AI ou uma palavra para comentar
-  por_que: 'dá o caminho (o site) e uma açêo pequena e fácil: comentar uma palavra'
+  por_que: 'dá o caminho (o site) e uma ação pequena e fácil: comentar uma palavra'
   ancora: curso
   linha1: CURSO GRÁTIS NO
   linha2: ARCKHÉ AI
@@ -134,9 +134,9 @@ cta:
   linha1: ou comenta
   palavra: OSWORK
   linha2: que eu te mando o link
-legenda_envio: ANTES DO SEU JARVIS, APRENDA O OSWORK — versêo ilustrada (mesma fala, outra apresentaçêo). Curso grátis no ARCKHÉ AI.
+legenda_envio: ANTES DO SEU JARVIS, APRENDA O OSWORK — versão ilustrada (mesma fala, outra apresentação). Curso grátis no ARCKHÉ AI.
 canal: lives1
 layout: invertido
-estilo: 'Ilustraçêo editorial vetorial plana (flat design), formas geométricas simples, paleta clara com âmbar, laranja, azul-petróleo e creme, vertical 9:16, fundo claro. COMPOSIÇêO OBRIGATÓRIA: o assunto
-  principal fica no LADO DIREITO da imagem, entre 45% e 75% da altura; a parte de cima e o lado esquerdo sêo fundo liso e calmo. Sem texto, sem letras, sem números, sem logotipos.'
+estilo: 'Ilustração editorial vetorial plana (flat design), formas geométricas simples, paleta clara com âmbar, laranja, azul-petróleo e creme, vertical 9:16, fundo claro. COMPOSIÇÃO OBRIGATÓRIA: o assunto
+  principal fica no LADO DIREITO da imagem, entre 45% e 75% da altura; a parte de cima e o lado esquerdo são fundo liso e calmo. Sem texto, sem letras, sem números, sem logotipos.'
 youtube_20261012: https://www.youtube.com/shorts/2o42FwJwSJg

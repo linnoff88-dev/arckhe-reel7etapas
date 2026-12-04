@@ -1,9 +1,9 @@
-# reel7etapas — ediçêo 2026-10-12-r7e-como-funciona (o próprio r7e: ideia vira vídeo viral, em escala)
+# reel7etapas — edição 2026-10-12-r7e-como-funciona (o próprio r7e: ideia vira vídeo viral, em escala)
 tema: "Faça vídeos virais direto, em escala"
 data: "12/10/2026"
 palavra: VIRAL
 fala: |
-  Você manda uma ideia e recebe um vídeo viral pronto, e dá pra fazer isso em escala. Imagina publicar vídeo todo dia no seu canal, sem travar na ediçêo. Tem gente gastando horas, ou pagando editor caro, por cada vídeo curto. E o melhor: o projeto é aberto e de graça, qualquer um pode usar. Ele se chama reel sete etapas: um modelo com sete gatilhos, do gancho ao comentário. O agente escreve o roteiro, gera as imagens, coloca o avatar e confere tudo antes de publicar. Em dois dias, saíram dez vídeos com ele. Tá tudo no ARCKHÉ ponto club. Ou comenta VIRAL que eu te mando o link.
+  Você manda uma ideia e recebe um vídeo viral pronto, e dá pra fazer isso em escala. Imagina publicar vídeo todo dia no seu canal, sem travar na edição. Tem gente gastando horas, ou pagando editor caro, por cada vídeo curto. E o melhor: o projeto é aberto e de graça, qualquer um pode usar. Ele se chama reel sete etapas: um modelo com sete gatilhos, do gancho ao comentário. O agente escreve o roteiro, gera as imagens, coloca o avatar e confere tudo antes de publicar. Em dois dias, saíram dez vídeos com ele. Tá tudo no ARCKHÉ ponto club. Ou comenta VIRAL que eu te mando o link.
 # Prova da etapa BENEFÍCIO: 10 edições com youtube_ no roteiro.yaml, publicadas em 11 e 12/10/2026 (grep -l youtube_2026 edicoes/*/roteiro.yaml).
 etapas:
   - id: gancho
@@ -17,37 +17,37 @@ etapas:
   - id: desejo
     nome: DESEJO
     gatilho: "publicar vídeo todo dia"
-    por_que: "a pessoa se imagina com o canal ativo, sem o gargalo da ediçêo"
+    por_que: "a pessoa se imagina com o canal ativo, sem o gargalo da edição"
     ancora: imagina
     linha1: "VÍDEO TODO DIA"
     linha2: "NO SEU CANAL"
-    destaque: {titulo: "TODO DIA", texto: "sem travar\nna ediçêo"}
+    destaque: {titulo: "TODO DIA", texto: "sem travar\nna edição"}
     camera: pull
     foco: [0.5, 0.5]
     cena: "Mulher de uns 35 anos sorrindo numa sala clara de dia, segurando um smartphone na vertical; na parede atrás dela, um calendário grande com todos os dias da semana marcados com um visto verde e uma pequena miniatura de vídeo em cada dia. Luz natural da janela, cores quentes, rosto bem iluminado."
   - id: medo
     nome: MEDO
-    gatilho: "horas de ediçêo ou editor caro"
+    gatilho: "horas de edição ou editor caro"
     por_que: "a dor do tempo e do dinheiro gastos em cada vídeo curto"
     ancora: gente
-    linha1: "HORAS DE EDIÇêO"
+    linha1: "HORAS DE EDIÇÃO"
     linha2: "POR VÍDEO"
     cor: vermelho
     destaque: {titulo: "CARO", texto: "horas ou\neditor pago\npor vídeo", cor: vermelho}
     camera: pan_dir
     foco: [0.5, 0.5]
-    cena: "Homem de uns 40 anos cansado diante de um computador com uma linha do tempo de ediçêo de vídeo cheia de trilhas coloridas, numa escrivaninha clara de dia; ao lado, um relógio de mesa marcando muitas horas, xícaras de café vazias e uma pilha de notas de dinheiro. Luz natural da janela, toques vermelhos, ambiente iluminado."
+    cena: "Homem de uns 40 anos cansado diante de um computador com uma linha do tempo de edição de vídeo cheia de trilhas coloridas, numa escrivaninha clara de dia; ao lado, um relógio de mesa marcando muitas horas, xícaras de café vazias e uma pilha de notas de dinheiro. Luz natural da janela, toques vermelhos, ambiente iluminado."
   - id: facilidade
     nome: FACILIDADE
     gatilho: "aberto, de graça, qualquer um usa"
-    por_que: "derruba a objeçêo do preço e do 'isso nêo é pra mim'"
+    por_que: "derruba a objeção do preço e do 'isso não é pra mim'"
     ancora: melhor
     linha1: "ABERTO"
     linha2: "E DE GRAÇA"
     destaque: {titulo: "GRÁTIS", texto: "qualquer um\npode usar"}
     camera: push
     foco: [0.5, 0.45]
-    cena: "Um baú de madeira aberto sobre uma mesa clara de dia, com luz da janela; de dentro sai uma luz dourada e peças de vídeo flutuando: claquete, rolo de filme, um pequeno microfone e um smartphone vertical. Várias mêos de pessoas diferentes se aproximam para pegar as peças. Cores quentes, bem iluminado."
+    cena: "Um baú de madeira aberto sobre uma mesa clara de dia, com luz da janela; de dentro sai uma luz dourada e peças de vídeo flutuando: claquete, rolo de filme, um pequeno microfone e um smartphone vertical. Várias mãos de pessoas diferentes se aproximam para pegar as peças. Cores quentes, bem iluminado."
   - id: descoberta
     nome: DESCOBERTA
     gatilho: "o reel7etapas: 7 gatilhos, do gancho ao comentário"
@@ -58,7 +58,7 @@ etapas:
     destaque: {titulo: "O AGENTE", texto: "escreve, gera,\ncoloca o avatar\ne confere"}
     camera: sobe
     foco: [0.5, 0.48]
-    cena: "Uma escada de sete degraus dourados e iluminados subindo na diagonal numa sala clara de dia, com luz da janela; em cada degrau um pequeno ícone diferente brilhando (um anzol, um coraçêo, um escudo, uma pena, uma lâmpada, uma estrela e um balêo de comentário). No topo, um smartphone vertical brilhando. Visual limpo, cores quentes, sem letras."
+    cena: "Uma escada de sete degraus dourados e iluminados subindo na diagonal numa sala clara de dia, com luz da janela; em cada degrau um pequeno ícone diferente brilhando (um anzol, um coração, um escudo, uma pena, uma lâmpada, uma estrela e um balão de comentário). No topo, um smartphone vertical brilhando. Visual limpo, cores quentes, sem letras."
   - id: beneficio
     nome: BENEFÍCIO
     gatilho: "dez vídeos em dois dias"
@@ -73,14 +73,14 @@ etapas:
   - id: comentario
     nome: COMENTÁRIO
     gatilho: "tudo no ARCKHÉ AI ou uma palavra para comentar"
-    por_que: "dá o caminho (o site) e uma açêo pequena: comentar VIRAL"
+    por_que: "dá o caminho (o site) e uma ação pequena: comentar VIRAL"
     ancora: ARCKHÉ
     linha1: "TUDO NO"
     linha2: "ARCKHÉ AI"
     destaque: {titulo: "GRÁTIS", texto: "cursos e\nprojetos\nabertos"}
     camera: push
     foco: [0.5, 0.5]
-    cena: "Mêo segurando um smartphone na vertical numa sala clara de dia, com luz da janela. Na tela do celular, no alto, um vídeo vertical com uma escada de sete degraus dourados; embaixo, a área de comentários com avatares redondos, corações e balões de comentário, sem letras legíveis. Tela bem iluminada, cores quentes."
+    cena: "Mão segurando um smartphone na vertical numa sala clara de dia, com luz da janela. Na tela do celular, no alto, um vídeo vertical com uma escada de sete degraus dourados; embaixo, a área de comentários com avatares redondos, corações e balões de comentário, sem letras legíveis. Tela bem iluminada, cores quentes."
 cta: {ancora: comenta, linha1: "ou comenta", palavra: "VIRAL", linha2: "que eu te mando o link"}
 legenda_envio: "FAÇA VÍDEOS VIRAIS DIRETO, EM ESCALA — reel sobre o próprio reel7etapas (r7e): uma ideia vira vídeo viral em 7 etapas, aberto e de graça; 10 vídeos em 2 dias."
 canal: lives1

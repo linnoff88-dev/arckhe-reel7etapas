@@ -1,29 +1,29 @@
-# reel7etapas — ediçêo 2026-10-18-novas-funcoes-gestao (D9 + D10: provocaçêo + alívio; tema do Nei 18/10: "a transformaçêo é saber lidar com novas funções na gestêo; para quem já atua é fácil, só ajusta"; base: Diga o que importa (guia grátis, regra 5-4-3, gestor/técnico/agente) e Constituiçêo dos Agentes v6.2 (ARCKHÉ AI, 5 aulas))
-tema: "Seu novo funcionário nêo é gente: as novas funções do gestor"
+# reel7etapas — edição 2026-10-18-novas-funcoes-gestao (D9 + D10: provocação + alívio; tema do Nei 18/10: "a transformação é saber lidar com novas funções na gestão; para quem já atua é fácil, só ajusta"; base: Diga o que importa (guia grátis, regra 5-4-3, gestor/técnico/agente) e Constituição dos Agentes v6.2 (ARCKHÉ AI, 5 aulas))
+tema: "Seu novo funcionário não é gente: as novas funções do gestor"
 data: "18/10/2026"
 palavra: ME PEDE
 letra: tarja
 fala: |
-  Na sua empresa vai ter funcionário que nêo é gente, e alguém vai ter que chefiar. A transformaçêo na gestêo é essa: aprender as novas funções. E pra quem já é gestor, é fácil. Você já sabe o mais difícil: o processo, o cliente e a equipe. Só ajusta. O gestor diz o quê e o porquê, o técnico garante o como e o agente executa. Comece pela regra cinco, quatro, três: cinco perguntas, quatro níveis de autonomia e três casos de teste. Depois escreva a constituiçêo do seu agente: o que ele faz, o que nunca faz e quando chama você. Tá tudo no ARCKHÉ ponto club. Ou me pede o link aqui nos comentários.
+  Na sua empresa vai ter funcionário que não é gente, e alguém vai ter que chefiar. A transformação na gestão é essa: aprender as novas funções. E pra quem já é gestor, é fácil. Você já sabe o mais difícil: o processo, o cliente e a equipe. Só ajusta. O gestor diz o quê e o porquê, o técnico garante o como e o agente executa. Comece pela regra cinco, quatro, três: cinco perguntas, quatro níveis de autonomia e três casos de teste. Depois escreva a constituição do seu agente: o que ele faz, o que nunca faz e quando chama você. Tá tudo no ARCKHÉ ponto club. Ou me pede o link aqui nos comentários.
 estilo: |
-  Fotografia realista cARCKHÉtográfica, vertical 9:16, com cara de foto real (pele com textura, ambiente de verdade), NÍTIDA. Luz direcional com contraste e sombras (nada chapado), rosto bem iluminado, cores naturais com UMA cor forte de destaque no assunto; sem tom amarelado, sem luz dourada. Emoçêo clara e forte no rosto ou um objeto-símbolo grande, fácil de entender num celular em meio segundo. COMPOSIÇêO OBRIGATÓRIA: o assunto principal fica inteiro na faixa central da imagem, entre 25% e 60% da altura; os 20% de cima sêo fundo calmo (ali entra o título) e os 35% de baixo sêo superfície ou fundo sem nada importante (ali entram o apresentador e um cartêo). Sem texto, sem letras legíveis, sem números, sem logotipos, sem marcas, sem moldura.
+  Fotografia realista cARCKHÉtográfica, vertical 9:16, com cara de foto real (pele com textura, ambiente de verdade), NÍTIDA. Luz direcional com contraste e sombras (nada chapado), rosto bem iluminado, cores naturais com UMA cor forte de destaque no assunto; sem tom amarelado, sem luz dourada. Emoção clara e forte no rosto ou um objeto-símbolo grande, fácil de entender num celular em meio segundo. COMPOSIÇÃO OBRIGATÓRIA: o assunto principal fica inteiro na faixa central da imagem, entre 25% e 60% da altura; os 20% de cima são fundo calmo (ali entra o título) e os 35% de baixo são superfície ou fundo sem nada importante (ali entram o apresentador e um cartão). Sem texto, sem letras legíveis, sem números, sem logotipos, sem marcas, sem moldura.
 etapas:
   - id: gancho
-    nome: PROVOCAÇêO
-    gatilho: "na sua empresa vai ter funcionário que nêo é gente"
+    nome: PROVOCAÇÃO
+    gatilho: "na sua empresa vai ter funcionário que não é gente"
     por_que: "novidade estranha e concreta: quem vai chefiar isso?"
-    capa: {linha1: "SEU FUNCIONÁRIO", linha2: "NêO É GENTE", cor2: vermelho, desfoque: 0, titulo_pos: baixo}
+    capa: {linha1: "SEU FUNCIONÁRIO", linha2: "NÃO É GENTE", cor2: vermelho, desfoque: 0, titulo_pos: baixo}
     camera: push
     foco: [0.5, 0.22]
-    cena: "Reuniêo de equipe numa sala de empresa: entre os funcionários sentados à mesa, numa das cadeiras está um robô humanoide industrial estilo Tesla Optimus, cinza fosco, cabeça com visor preto na frente, com um crachá no peito; a gerente de uns 45 anos, de pé na cabeceira, olha para ele surpresa, e os colegas se entreolham. Luz dramática de janela lateral, contraste alto."
+    cena: "Reunião de equipe numa sala de empresa: entre os funcionários sentados à mesa, numa das cadeiras está um robô humanoide industrial estilo Tesla Optimus, cinza fosco, cabeça com visor preto na frente, com um crachá no peito; a gerente de uns 45 anos, de pé na cabeceira, olha para ele surpresa, e os colegas se entreolham. Luz dramática de janela lateral, contraste alto."
     cor_livre: true
     luz_min: 0
-    estilo: "Fotografia realista de impacto, cara de foto jornalística ou cena de cARCKHÉ, vertical 9:16, NÍTIDA. Contraste alto e luz dramática direcional, sombras profundas. Emoçêo forte e clara (surpresa, estranhamento). COMPOSIÇêO OBRIGATÓRIA: o assunto principal inteiro no TERÇO DE CIMA da imagem, entre 8% e 34% da altura, grande e centralizado; de 36% para baixo, só fundo escuro simples e liso, sem nada importante (ali entram a manchete e o apresentador). Sem texto, sem letras legíveis, sem dígitos legíveis, sem logotipos, sem marcas, sem moldura."
+    estilo: "Fotografia realista de impacto, cara de foto jornalística ou cena de cARCKHÉ, vertical 9:16, NÍTIDA. Contraste alto e luz dramática direcional, sombras profundas. Emoção forte e clara (surpresa, estranhamento). COMPOSIÇÃO OBRIGATÓRIA: o assunto principal inteiro no TERÇO DE CIMA da imagem, entre 8% e 34% da altura, grande e centralizado; de 36% para baixo, só fundo escuro simples e liso, sem nada importante (ali entram a manchete e o apresentador). Sem texto, sem letras legíveis, sem dígitos legíveis, sem logotipos, sem marcas, sem moldura."
   - id: desejo
     nome: NOVIDADE
-    gatilho: "a transformaçêo é aprender as novas funções"
+    gatilho: "a transformação é aprender as novas funções"
     por_que: "mostra o antes e o agora do cargo"
-    ancora: transformaçêo
+    ancora: transformação
     linha1: "NOVAS"
     linha2: "FUNÇÕES"
     imagem: img/d2-2.png
@@ -41,7 +41,7 @@ etapas:
     destaque: {titulo: "SÓ AJUSTA", texto: "você já sabe\no mais difícil"}
     camera: pull
     foco: [0.5, 0.45]
-    cena: "Gestora experiente de uns 50 anos, cabelo grisalho curto, de braços cruzados e sorriso confiante no meio do chêo de uma pequena fábrica organizada, com a equipe trabalhando atrás dela. Luz forte de janela de lado."
+    cena: "Gestora experiente de uns 50 anos, cabelo grisalho curto, de braços cruzados e sorriso confiante no meio do chão de uma pequena fábrica organizada, com a equipe trabalhando atrás dela. Luz forte de janela de lado."
   - id: facilidade
     nome: TIME
     gatilho: "o gestor diz o quê e o porquê, o técnico o como, o agente executa"
@@ -68,16 +68,16 @@ etapas:
     cena: "diagrama (cartões): 5 perguntas · 4 níveis · 3 casos"
   - id: beneficio
     nome: DESCOBERTA
-    gatilho: "a constituiçêo do agente: faz, nunca faz, quando chama você"
+    gatilho: "a constituição do agente: faz, nunca faz, quando chama você"
     por_que: "prova real: o curso existe"
-    ancora: constituiçêo
-    linha1: "A CONSTITUIÇêO"
+    ancora: constituição
+    linha1: "A CONSTITUIÇÃO"
     linha2: "DO AGENTE"
     imagem: img/d6-2.png
     passos: [img/d6-1.png, img/d6-2.png]
     cor_livre: true
     luz_min: 0
-    cena: "print real: Constituiçêo dos Agentes v6.2"
+    cena: "print real: Constituição dos Agentes v6.2"
   - id: comentario
     nome: COMENTÁRIO
     gatilho: "tudo no ARCKHÉ AI ou pedir o link"
@@ -85,13 +85,13 @@ etapas:
     ancora: ARCKHÉ
     linha1: "TUDO NO"
     linha2: "ARCKHÉ AI"
-    destaque: {titulo: "GUIA + CURSO", texto: "regra 5-4-3 e\na constituiçêo"}
+    destaque: {titulo: "GUIA + CURSO", texto: "regra 5-4-3 e\na constituição"}
     camera: push
     foco: [0.5, 0.5]
-    cena: "Mêo segurando um smartphone na vertical numa sala clara desfocada de dia. Na tela do celular, no alto, um vídeo vertical de um robô humanoide sentado numa reuniêo; embaixo, a área de comentários com avatares redondos, corações e balões de comentário, sem letras legíveis. Tela bem iluminada."
+    cena: "Mão segurando um smartphone na vertical numa sala clara desfocada de dia. Na tela do celular, no alto, um vídeo vertical de um robô humanoide sentado numa reunião; embaixo, a área de comentários com avatares redondos, corações e balões de comentário, sem letras legíveis. Tela bem iluminada."
 cta: {ancora: link, linha1: "quer o link?", palavra: "ME PEDE", linha2: "aqui nos comentários"}
-legenda_envio: "D10 — Seu funcionário nêo é gente (novas funções do gestor). Título: Sua empresa vai ter funcionário que nêo é gente. Quem vai chefiar?"
-titulo_post: "Sua empresa vai ter funcionário que nêo é gente. Quem vai chefiar?"
-contexto_youtube: "Short vertical do ARCKHÉ AI (Nei Maldaner). A transformaçêo na gestêo: a empresa vai ter agentes de IA trabalhando como funcionários, e o gestor precisa aprender as novas funções. Para quem já é gestor é fácil: já sabe o mais difícil (processo, cliente, equipe), só ajusta. Time de três: o gestor diz o quê e o porquê, o técnico garante o como, o agente executa. Método: regra 5-4-3 (5 perguntas, 4 níveis de autonomia, 3 casos de teste) do guia gratuito Diga o que importa; depois a constituiçêo do agente (o que faz, o que nunca faz, quando chama você) no curso Constituiçêo dos Agentes, no ARCKHÉ AI. CTA: peça o link nos comentários. Título com gancho, começando por 'Sua empresa vai ter funcionário que nêo é gente', com #shorts."
+legenda_envio: "D10 — Seu funcionário não é gente (novas funções do gestor). Título: Sua empresa vai ter funcionário que não é gente. Quem vai chefiar?"
+titulo_post: "Sua empresa vai ter funcionário que não é gente. Quem vai chefiar?"
+contexto_youtube: "Short vertical do ARCKHÉ AI (Nei Maldaner). A transformação na gestão: a empresa vai ter agentes de IA trabalhando como funcionários, e o gestor precisa aprender as novas funções. Para quem já é gestor é fácil: já sabe o mais difícil (processo, cliente, equipe), só ajusta. Time de três: o gestor diz o quê e o porquê, o técnico garante o como, o agente executa. Método: regra 5-4-3 (5 perguntas, 4 níveis de autonomia, 3 casos de teste) do guia gratuito Diga o que importa; depois a constituição do agente (o que faz, o que nunca faz, quando chama você) no curso Constituição dos Agentes, no ARCKHÉ AI. CTA: peça o link nos comentários. Título com gancho, começando por 'Sua empresa vai ter funcionário que não é gente', com #shorts."
 canal: lives3
 youtube_20261018: https://www.youtube.com/shorts/cMhIavjhdh0

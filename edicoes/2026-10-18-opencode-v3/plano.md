@@ -4,19 +4,19 @@
 Levar gente ao ARCKHÉ AI (passo a passo das 3 proteções). CTA: "Tá tudo no ARCKHÉ ponto club. Ou me pede o link aqui nos comentários."
 
 ## Pessoa
-Qualquer um que paga uma IA (ChatGPT, Claude, Gemini) com cartêo, nêo só programador. Nêo sabe o que é "chave de API", mas sabe o que é "senha" e "conta no cartêo".
+Qualquer um que paga uma IA (ChatGPT, Claude, Gemini) com cartão, não só programador. Não sabe o que é "chave de API", mas sabe o que é "senha" e "conta no cartão".
 
 ## O que ela quer
-Nêo acordar com uma conta absurda no cartêo por causa de um ataque que ela nem entendeu (dor) → dormir tranquila (desejo).
+Não acordar com uma conta absurda no cartão por causa de um ataque que ela nem entendeu (dor) → dormir tranquila (desejo).
 
 ## Gancho (D9)
 Medo com número e fonte: hackers roubaram as chaves de milhares de pessoas no OpenCode; relatos de US$ 1.700 de conta numa noite (relatos de usuários afetados, out/2026).
 
 ## Nota de potencial: 8/10
-Medo concreto (dinheiro no cartêo), notícia recente, soluçêo simples. Risco: "chave" soa técnico → na tela e na fala, "chave = a senha que a IA usa pra cobrar de você".
+Medo concreto (dinheiro no cartão), notícia recente, solução simples. Risco: "chave" soa técnico → na tela e na fala, "chave = a senha que a IA usa pra cobrar de você".
 
 ## Fala (≈ 600 caracteres, para o avatar novo)
-Hackers invadiram o OpenCode e roubaram as chaves de acesso de milhares de pessoas. Teve gente que acordou com mil e setecentos dólares de conta numa noite só. A chave é a senha que a IA usa pra cobrar de você, e a sua pode ser a próxima. Imagina dormir sabendo que, mesmo se roubarem, o prejuízo tem teto. Você nêo precisa ser especialista. Sêo três ajustes: limite de gasto em cada chave, uma chave pra cada uso e um alarme que avisa quando o gasto foge do normal. Roubaram uma? Você cancela só aquela, e o resto segue funcionando. O susto vira um aviso no celular, nêo uma conta de mil dólares. Tá tudo no ARCKHÉ ponto club. Ou me pede o link aqui nos comentários.
+Hackers invadiram o OpenCode e roubaram as chaves de acesso de milhares de pessoas. Teve gente que acordou com mil e setecentos dólares de conta numa noite só. A chave é a senha que a IA usa pra cobrar de você, e a sua pode ser a próxima. Imagina dormir sabendo que, mesmo se roubarem, o prejuízo tem teto. Você não precisa ser especialista. São três ajustes: limite de gasto em cada chave, uma chave pra cada uso e um alarme que avisa quando o gasto foge do normal. Roubaram uma? Você cancela só aquela, e o resto segue funcionando. O susto vira um aviso no celular, não uma conta de mil dólares. Tá tudo no ARCKHÉ ponto club. Ou me pede o link aqui nos comentários.
 
 ## Etapas e visuais (rosto do quadro 0 em meia tela embaixo → PiP na etapa 2)
 | # | Gatilho | Tela (manchete) | Visual | Tipo |
@@ -29,15 +29,15 @@ Hackers invadiram o OpenCode e roubaram as chaves de acesso de milhares de pesso
 | 6 | BENEFÍCIO | "SUSTO VIRA AVISO" | DIAGRAMA 3 — antes/depois em barras: sem limite US$ 1.700 × com limite US$ 20 | diagrama |
 | 7 | CTA | "TUDO NO ARCKHÉ AI" · "ou me pede o link" | celular com comentários | foto |
 
-## Letra (o amarelo ainda nêo impacta)
-- Manchete branca grande com contorno preto grosso; a palavra-chave numa TARJA sólida (amarelo com letra preta), nêo amarelo solto.
+## Letra (o amarelo ainda não impacta)
+- Manchete branca grande com contorno preto grosso; a palavra-chave numa TARJA sólida (amarelo com letra preta), não amarelo solto.
 - Número e medo em vermelho com contorno.
 - Amarelo só como preenchimento (tarja, faixa, moldura), nunca como letra fina sobre a foto.
 
 ## Motor (o que falta)
 - Capa com avatar meia tela + imagem nítida em cima: `layout: abre` + `capa.desfoque: 0` (já existe).
 - Tarja na palavra-chave da manchete: novo (`letra: tarja`).
-- Diagramas: PNG desenhado (HTML → imagem) entra por `imagem:` na etapa (já existe); animaçêo (contador subindo, cartões entrando) precisa de clipe por etapa — novo.
+- Diagramas: PNG desenhado (HTML → imagem) entra por `imagem:` na etapa (já existe); animação (contador subindo, cartões entrando) precisa de clipe por etapa — novo.
 
 ## Depende do Nei
-- OK para gerar o avatar desta fala no estúdio do HeyGen (`APROVADO_HEYGEN` desta produçêo).
+- OK para gerar o avatar desta fala no estúdio do HeyGen (`APROVADO_HEYGEN` desta produção).

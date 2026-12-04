@@ -1,8 +1,8 @@
-tema: Antes do seu Jarvis, aprenda o OSWork (versêo quadrinhos)
+tema: Antes do seu Jarvis, aprenda o OSWork (versão quadrinhos)
 data: 12/10/2026
 palavra: OSWORK
-fala: 'Quer ter o seu próprio Jarvis? Entêo faz isso antes. Imagina um assistente que trabalha por você, dentro do seu computador. Só que muita gente tenta montar direto, trava logo no começo, perde horas
-  e desiste. E o melhor: nêo precisa ser programador! Primeiro, aprende o OSWork: você abre o terminal, cria a pasta do projeto, coloca o Claude Code ou o Codex para trabalhar nela, guarda tudo no GitHub
+fala: 'Quer ter o seu próprio Jarvis? Então faz isso antes. Imagina um assistente que trabalha por você, dentro do seu computador. Só que muita gente tenta montar direto, trava logo no começo, perde horas
+  e desiste. E o melhor: não precisa ser programador! Primeiro, aprende o OSWork: você abre o terminal, cria a pasta do projeto, coloca o Claude Code ou o Codex para trabalhar nela, guarda tudo no GitHub
   e sobe para um servidor. Depois disso, montar o seu Jarvis fica fácil, porque você já sabe onde cada coisa mora. E o curso é de graça. Tá tudo no ARCKHÉ ponto club. Ou comenta OSWORK que eu te mando o
   link.
 
@@ -58,13 +58,13 @@ etapas:
   foco:
   - 0.5
   - 0.5
-  cena: Homem de quadrinhos desesperado com as mêos no rosto diante de um notebook soltando faíscas e um alerta vermelho.
+  cena: Homem de quadrinhos desesperado com as mãos no rosto diante de um notebook soltando faíscas e um alerta vermelho.
 - id: facilidade
   nome: FACILIDADE
-  gatilho: nêo precisa ser programador
-  por_que: derruba a objeçêo que faz a pessoa desistir antes de tentar
+  gatilho: não precisa ser programador
+  por_que: derruba a objeção que faz a pessoa desistir antes de tentar
   ancora: melhor
-  linha1: NêO PRECISA SER
+  linha1: NÃO PRECISA SER
   linha2: PROGRAMADOR
   destaque:
     titulo: PASSO A PASSO
@@ -79,7 +79,7 @@ etapas:
 - id: descoberta
   nome: DESCOBERTA
   gatilho: 'existe um caminho: o OSWork'
-  por_que: dá nome à soluçêo e mostra os passos em verbos simples
+  por_que: dá nome à solução e mostra os passos em verbos simples
   ancora: primeiro
   linha1: APRENDA
   linha2: O OSWORK
@@ -111,11 +111,11 @@ etapas:
   foco:
   - 0.45
   - 0.45
-  cena: Pessoa de quadrinhos sorridente com o celular na mêo, estrelinhas de alegria ao redor, notebook com checks verdes atrás.
+  cena: Pessoa de quadrinhos sorridente com o celular na mão, estrelinhas de alegria ao redor, notebook com checks verdes atrás.
 - id: comentario
   nome: COMENTÁRIO
   gatilho: grátis no ARCKHÉ AI ou uma palavra para comentar
-  por_que: 'dá o caminho (o site) e uma açêo pequena e fácil: comentar uma palavra'
+  por_que: 'dá o caminho (o site) e uma ação pequena e fácil: comentar uma palavra'
   ancora: curso
   linha1: CURSO GRÁTIS NO
   linha2: ARCKHÉ AI
@@ -128,16 +128,16 @@ etapas:
   foco:
   - 0.5
   - 0.5
-  cena: Mêo de quadrinhos segurando um celular enorme com corações e balões vazios saindo da tela.
+  cena: Mão de quadrinhos segurando um celular enorme com corações e balões vazios saindo da tela.
 cta:
   ancora: comenta
   linha1: ou comenta
   palavra: OSWORK
   linha2: que eu te mando o link
-legenda_envio: ANTES DO SEU JARVIS, APRENDA O OSWORK — versêo quadrinhos (mesma fala, outra apresentaçêo). Curso grátis no ARCKHÉ AI.
+legenda_envio: ANTES DO SEU JARVIS, APRENDA O OSWORK — versão quadrinhos (mesma fala, outra apresentação). Curso grátis no ARCKHÉ AI.
 canal: lives1
 layout: circulo
-estilo: 'Ilustraçêo estilo história em quadrinhos (HQ) pop art, traço preto forte, retícula de pontos, cores vivas e chapadas (amarelo, azul, vermelho), vertical 9:16, cenário claro. COMPOSIÇêO OBRIGATÓRIA:
-  o assunto principal fica no LADO DIREITO da imagem, entre 30% e 60% da altura; o lado esquerdo e os 35% de baixo sêo fundo simples de retícula, sem nada importante. Sem balões de fala, sem texto, sem
+estilo: 'Ilustração estilo história em quadrinhos (HQ) pop art, traço preto forte, retícula de pontos, cores vivas e chapadas (amarelo, azul, vermelho), vertical 9:16, cenário claro. COMPOSIÇÃO OBRIGATÓRIA:
+  o assunto principal fica no LADO DIREITO da imagem, entre 30% e 60% da altura; o lado esquerdo e os 35% de baixo são fundo simples de retícula, sem nada importante. Sem balões de fala, sem texto, sem
   letras, sem onomatopeias, sem logotipos.'
 youtube_20261012: https://www.youtube.com/shorts/ySJv1QFP2wM

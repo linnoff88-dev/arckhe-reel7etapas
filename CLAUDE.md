@@ -5,5 +5,5 @@ Fluxo completo em `skill/SKILL.md` (ligado em `~/.claude/skills/reel7etapas`). C
 
 - Autor dos commits: `linnoff88-dev <linnoff88-dev@gmail.com>`. Repo `linnoff88-dev/reel7etapas`; Pages da raiz, guia em `guia/`.
 - Mídia (avatar, build, img, video.mp4) fica fora do git; entram `roteiro.yaml`, `previa.jpg`, `mapa.jpg`, `capa.jpg` e o código.
-- Avatar só pelo estúdio do HeyGen (assinatura), com `avatar/APROVADO_HEYGEN`. Imagens no Codex image_gen (flux2-klein local só reserva). Sem portêo de aprovaçêo do Nei: os portões do motor + revisêo das folhas em tamanho real. Trilha no MusicGen local (`cardshorts.py musica`).
+- Avatar só pelo estúdio do HeyGen (assinatura), com `avatar/APROVADO_HEYGEN`. Imagens no Codex image_gen (flux2-klein local só reserva). Sem portão de aprovação do Nei: os portões do motor + revisão das folhas em tamanho real. Trilha no MusicGen local (`cardshorts.py musica`).
 - Exemplo de referência: `edicoes/2026-10-11-jarvis/` (o reel "Seu próprio JARVIS").

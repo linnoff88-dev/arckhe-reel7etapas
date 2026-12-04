@@ -1,15 +1,15 @@
-# reel7etapas — ediçêo 2026-10-18-era-ferramentas (D9 + D10: provocaçêo; tema do Nei 18/10: "a era das ferramentas acabou, se nêo souber pedir perdeu")
-tema: "A era das ferramentas acabou: quem nêo souber pedir perdeu"
+# reel7etapas — edição 2026-10-18-era-ferramentas (D9 + D10: provocação; tema do Nei 18/10: "a era das ferramentas acabou, se não souber pedir perdeu")
+tema: "A era das ferramentas acabou: quem não souber pedir perdeu"
 data: "18/10/2026"
 palavra: ME PEDE
 letra: tarja
 fala: |
-  A era das ferramentas acabou. Quem ainda corre atrás do aplicativo novo está sendo superficial. O código de quase tudo já está no GitHub, de graça, e o Claude e o Codex fazem o que você pedir. Mas se nêo souber pedir, perdeu: enquanto você testa o aplicativo da semana, outro já mandou o agente fazer o trabalho inteiro. E pedir bem se aprende rápido, nêo precisa ser programador. Sêo três coisas: o que você quer, o contexto e como conferir. Quem sabe pedir usa qualquer ferramenta, até a que nem saiu ainda. Tá tudo no ARCKHÉ ponto club. Ou me pede o link aqui nos comentários.
+  A era das ferramentas acabou. Quem ainda corre atrás do aplicativo novo está sendo superficial. O código de quase tudo já está no GitHub, de graça, e o Claude e o Codex fazem o que você pedir. Mas se não souber pedir, perdeu: enquanto você testa o aplicativo da semana, outro já mandou o agente fazer o trabalho inteiro. E pedir bem se aprende rápido, não precisa ser programador. São três coisas: o que você quer, o contexto e como conferir. Quem sabe pedir usa qualquer ferramenta, até a que nem saiu ainda. Tá tudo no ARCKHÉ ponto club. Ou me pede o link aqui nos comentários.
 estilo: |
-  Fotografia realista cARCKHÉtográfica, vertical 9:16, com cara de foto real (pele com textura, ambiente de verdade), NÍTIDA. Luz direcional com contraste e sombras (nada chapado), rosto bem iluminado, cores naturais com UMA cor forte de destaque no assunto; sem tom amarelado, sem luz dourada. Emoçêo clara e forte no rosto ou um objeto-símbolo grande, fácil de entender num celular em meio segundo. COMPOSIÇêO OBRIGATÓRIA: o assunto principal fica inteiro na faixa central da imagem, entre 25% e 60% da altura; os 20% de cima sêo fundo calmo (ali entra o título) e os 35% de baixo sêo superfície ou fundo sem nada importante (ali entram o apresentador e um cartêo). Sem texto, sem letras legíveis, sem números, sem logotipos, sem marcas, sem moldura.
+  Fotografia realista cARCKHÉtográfica, vertical 9:16, com cara de foto real (pele com textura, ambiente de verdade), NÍTIDA. Luz direcional com contraste e sombras (nada chapado), rosto bem iluminado, cores naturais com UMA cor forte de destaque no assunto; sem tom amarelado, sem luz dourada. Emoção clara e forte no rosto ou um objeto-símbolo grande, fácil de entender num celular em meio segundo. COMPOSIÇÃO OBRIGATÓRIA: o assunto principal fica inteiro na faixa central da imagem, entre 25% e 60% da altura; os 20% de cima são fundo calmo (ali entra o título) e os 35% de baixo são superfície ou fundo sem nada importante (ali entram o apresentador e um cartão). Sem texto, sem letras legíveis, sem números, sem logotipos, sem marcas, sem moldura.
 etapas:
   - id: gancho
-    nome: PROVOCAÇêO
+    nome: PROVOCAÇÃO
     gatilho: "a era das ferramentas acabou; caçar app é superficial"
     por_que: "provoca quem vive testando ferramenta nova: ele se reconhece e quer se defender"
     capa: {linha1: "QUEM CAÇA APP", linha2: "É SUPERFICIAL", cor2: vermelho, desfoque: 0, titulo_pos: baixo}
@@ -18,7 +18,7 @@ etapas:
     cena: "Homem de uns 35 anos num quarto escuro, afundado até o peito numa avalanche de dezenas de caixas de software e cartões coloridos de aplicativos genéricos, sem logotipos, que caem do teto em volta dele; rosto cansado e perdido, iluminado pela luz fria de três monitores."
     cor_livre: true
     luz_min: 0
-    estilo: "Fotografia realista de impacto, cara de foto jornalística ou cena de cARCKHÉ, vertical 9:16, NÍTIDA. Contraste alto e luz dramática direcional, sombras profundas. Emoçêo forte e clara (choque, medo, caos) ou objeto-choque. COMPOSIÇêO OBRIGATÓRIA: o assunto principal inteiro no TERÇO DE CIMA da imagem, entre 8% e 34% da altura, grande e centralizado; de 36% para baixo, só fundo escuro simples e liso, sem nada importante (ali entram a manchete e o apresentador). Sem texto, sem letras legíveis, sem dígitos legíveis, sem logotipos, sem marcas, sem moldura."
+    estilo: "Fotografia realista de impacto, cara de foto jornalística ou cena de cARCKHÉ, vertical 9:16, NÍTIDA. Contraste alto e luz dramática direcional, sombras profundas. Emoção forte e clara (choque, medo, caos) ou objeto-choque. COMPOSIÇÃO OBRIGATÓRIA: o assunto principal inteiro no TERÇO DE CIMA da imagem, entre 8% e 34% da altura, grande e centralizado; de 36% para baixo, só fundo escuro simples e liso, sem nada importante (ali entram a manchete e o apresentador). Sem texto, sem letras legíveis, sem dígitos legíveis, sem logotipos, sem marcas, sem moldura."
   - id: desejo
     nome: NOVIDADE
     gatilho: "o código está no GitHub e a IA faz o que você pede"
@@ -33,10 +33,10 @@ etapas:
     cena: "diagrama (fluxo): você pede → Claude/Codex → pronto"
   - id: medo
     nome: MEDO
-    gatilho: "se nêo souber pedir, perdeu"
+    gatilho: "se não souber pedir, perdeu"
     por_que: "compara com o outro que já entregou"
     ancora: perdeu
-    linha1: "NêO SABE PEDIR?"
+    linha1: "NÃO SABE PEDIR?"
     linha2: "PERDEU"
     cor: vermelho
     imagem: img/d3-2.png
@@ -54,7 +54,7 @@ etapas:
     destaque: {titulo: "SEM CÓDIGO", texto: "é saber\nexplicar"}
     camera: push
     foco: [0.5, 0.45]
-    cena: "Mulher brasileira de uns 40 anos numa mesa de cozinha à noite, iluminada por uma luminária de lado, sorrindo surpresa para o notebook, com um caderno de anotações ao lado; expressêo clara de 'entendi!'."
+    cena: "Mulher brasileira de uns 40 anos numa mesa de cozinha à noite, iluminada por uma luminária de lado, sorrindo surpresa para o notebook, com um caderno de anotações ao lado; expressão clara de 'entendi!'."
   - id: descoberta
     nome: DESCOBERTA
     gatilho: "pedir bem = 3 coisas"
@@ -88,8 +88,8 @@ etapas:
     destaque: {titulo: "GRÁTIS", texto: "aprenda\na pedir"}
     camera: push
     foco: [0.5, 0.5]
-    cena: "Mêo segurando um smartphone na vertical numa sala clara desfocada de dia. Na tela do celular, no alto, um vídeo vertical de um robô humanoide trabalhando num computador; embaixo, a área de comentários com avatares redondos, corações e balões de comentário, sem letras legíveis. Tela bem iluminada."
+    cena: "Mão segurando um smartphone na vertical numa sala clara desfocada de dia. Na tela do celular, no alto, um vídeo vertical de um robô humanoide trabalhando num computador; embaixo, a área de comentários com avatares redondos, corações e balões de comentário, sem letras legíveis. Tela bem iluminada."
 cta: {ancora: link, linha1: "quer o link?", palavra: "ME PEDE", linha2: "aqui nos comentários"}
-legenda_envio: "D10 — A era das ferramentas acabou (provocaçêo). Título: Pare de caçar ferramenta nova. Quem nêo souber pedir, perdeu"
-titulo_post: "Pare de caçar ferramenta nova. Quem nêo souber pedir, perdeu"
+legenda_envio: "D10 — A era das ferramentas acabou (provocação). Título: Pare de caçar ferramenta nova. Quem não souber pedir, perdeu"
+titulo_post: "Pare de caçar ferramenta nova. Quem não souber pedir, perdeu"
 canal: lives4

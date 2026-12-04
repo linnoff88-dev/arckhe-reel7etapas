@@ -1,24 +1,24 @@
-# reel7etapas — ediçêo 2026-10-18-opencode-v3 (piloto D9 + D10; plano em plano.md; fatos: ataque ao OpenCode, relatos de US$ 1.700 numa noite — relatos de usuários afetados, out/2026)
+# reel7etapas — edição 2026-10-18-opencode-v3 (piloto D9 + D10; plano em plano.md; fatos: ataque ao OpenCode, relatos de US$ 1.700 numa noite — relatos de usuários afetados, out/2026)
 tema: "Hackers roubaram chaves de IA: US$ 1.700 numa noite e as 3 proteções"
 data: "18/10/2026"
 palavra: ME PEDE
 letra: tarja
 fala: |
-  Hackers invadiram o OpenCode e roubaram as chaves de acesso de milhares de pessoas. Teve gente que acordou com mil e setecentos dólares de conta numa noite só. A chave é a senha que a IA usa pra cobrar de você, e a sua pode ser a próxima. Imagina dormir sabendo que, mesmo se roubarem, o prejuízo tem teto. Você nêo precisa ser especialista, nem programador. Sêo três ajustes: limite de gasto em cada chave, uma chave pra cada uso e um alarme que avisa quando o gasto foge do normal. Roubaram uma? Você cancela só aquela, e o resto segue funcionando. O susto vira um aviso no celular, nêo uma conta de mil dólares. Tá tudo no ARCKHÉ ponto club. Ou me pede o link aqui nos comentários.
+  Hackers invadiram o OpenCode e roubaram as chaves de acesso de milhares de pessoas. Teve gente que acordou com mil e setecentos dólares de conta numa noite só. A chave é a senha que a IA usa pra cobrar de você, e a sua pode ser a próxima. Imagina dormir sabendo que, mesmo se roubarem, o prejuízo tem teto. Você não precisa ser especialista, nem programador. São três ajustes: limite de gasto em cada chave, uma chave pra cada uso e um alarme que avisa quando o gasto foge do normal. Roubaram uma? Você cancela só aquela, e o resto segue funcionando. O susto vira um aviso no celular, não uma conta de mil dólares. Tá tudo no ARCKHÉ ponto club. Ou me pede o link aqui nos comentários.
 estilo: |
-  Fotografia realista cARCKHÉtográfica, vertical 9:16, com cara de foto real (pele com textura, ambiente de verdade), NÍTIDA. Luz direcional com contraste e sombras (nada chapado), rosto bem iluminado, cores naturais com UMA cor forte de destaque no assunto; sem tom amarelado, sem luz dourada. Emoçêo clara e forte no rosto ou um objeto-símbolo grande, fácil de entender num celular em meio segundo. COMPOSIÇêO OBRIGATÓRIA: o assunto principal fica inteiro na faixa central da imagem, entre 25% e 60% da altura; os 20% de cima sêo fundo calmo (ali entra o título) e os 35% de baixo sêo superfície ou fundo sem nada importante (ali entram o apresentador e um cartêo). Sem texto, sem letras legíveis, sem números, sem logotipos, sem marcas, sem moldura.
+  Fotografia realista cARCKHÉtográfica, vertical 9:16, com cara de foto real (pele com textura, ambiente de verdade), NÍTIDA. Luz direcional com contraste e sombras (nada chapado), rosto bem iluminado, cores naturais com UMA cor forte de destaque no assunto; sem tom amarelado, sem luz dourada. Emoção clara e forte no rosto ou um objeto-símbolo grande, fácil de entender num celular em meio segundo. COMPOSIÇÃO OBRIGATÓRIA: o assunto principal fica inteiro na faixa central da imagem, entre 25% e 60% da altura; os 20% de cima são fundo calmo (ali entra o título) e os 35% de baixo são superfície ou fundo sem nada importante (ali entram o apresentador e um cartão). Sem texto, sem letras legíveis, sem números, sem logotipos, sem marcas, sem moldura.
 etapas:
   - id: gancho
     nome: MEDO
     gatilho: "hackers roubaram as chaves; US$ 1.700 numa noite"
-    por_que: "dinheiro no cartêo, notícia recente, número concreto"
+    por_que: "dinheiro no cartão, notícia recente, número concreto"
     capa: {linha1: "HACKERS ROUBARAM", linha2: "US$ 1.700 NUMA NOITE", cor2: vermelho, desfoque: 0, titulo_pos: baixo}
     camera: push
     foco: [0.5, 0.22]
-    cena: "Quarto escuro de madrugada. Um homem de uns 45 anos, barba grisalha curta, camiseta, sentado na beira da cama, o rosto iluminado só pela tela do celular, olhos arregalados e a mêo na cabeça em choque. Na tela do celular, uma fatura com um valor enorme em vermelho e um alerta vermelho, sem dígitos legíveis. Luz azulada e fria da tela, o resto do quarto no escuro."
+    cena: "Quarto escuro de madrugada. Um homem de uns 45 anos, barba grisalha curta, camiseta, sentado na beira da cama, o rosto iluminado só pela tela do celular, olhos arregalados e a mão na cabeça em choque. Na tela do celular, uma fatura com um valor enorme em vermelho e um alerta vermelho, sem dígitos legíveis. Luz azulada e fria da tela, o resto do quarto no escuro."
     cor_livre: true
     luz_min: 0
-    estilo: "Fotografia realista de impacto, cara de foto jornalística ou cena de cARCKHÉ, vertical 9:16, NÍTIDA. Contraste alto e luz dramática direcional, sombras profundas. Emoçêo forte e clara (choque, medo). COMPOSIÇêO OBRIGATÓRIA: o assunto principal inteiro no TERÇO DE CIMA da imagem, entre 8% e 34% da altura, grande e centralizado; de 36% para baixo, só fundo escuro simples e liso, sem nada importante (ali entram a manchete e o apresentador). Sem texto, sem letras legíveis, sem dígitos legíveis, sem logotipos, sem marcas, sem moldura."
+    estilo: "Fotografia realista de impacto, cara de foto jornalística ou cena de cARCKHÉ, vertical 9:16, NÍTIDA. Contraste alto e luz dramática direcional, sombras profundas. Emoção forte e clara (choque, medo). COMPOSIÇÃO OBRIGATÓRIA: o assunto principal inteiro no TERÇO DE CIMA da imagem, entre 8% e 34% da altura, grande e centralizado; de 36% para baixo, só fundo escuro simples e liso, sem nada importante (ali entram a manchete e o apresentador). Sem texto, sem letras legíveis, sem dígitos legíveis, sem logotipos, sem marcas, sem moldura."
   - id: desejo
     nome: MEDO
     gatilho: "a chave é a senha que a IA usa pra cobrar; a sua pode ser a próxima"
@@ -45,7 +45,7 @@ etapas:
     cena: "O mesmo homem de uns 45 anos, barba grisalha curta, dormindo tranquilo e sorrindo de leve numa cama com lençol branco, de manhê cedo com luz de janela entrando de lado; na mesa de cabeceira, o celular com um aviso verde na tela."
   - id: facilidade
     nome: FACILIDADE
-    gatilho: "nêo precisa ser especialista: um campo no painel"
+    gatilho: "não precisa ser especialista: um campo no painel"
     por_que: "prova: é só preencher um limite"
     ancora: precisa
     linha1: "SEM SER"
@@ -69,7 +69,7 @@ etapas:
     cena: "diagrama (cartões): limite · uma chave por uso · alarme"
   - id: beneficio
     nome: BENEFÍCIO
-    gatilho: "o susto vira aviso, nêo conta de mil dólares"
+    gatilho: "o susto vira aviso, não conta de mil dólares"
     por_que: "antes e depois em número"
     ancora: susto
     linha1: "SUSTO VIRA"
@@ -89,7 +89,7 @@ etapas:
     destaque: {titulo: "GRÁTIS", texto: "passo a passo\ndas 3 proteções"}
     camera: push
     foco: [0.5, 0.5]
-    cena: "Mêo segurando um smartphone na vertical numa sala clara desfocada de dia. Na tela do celular, no alto, um vídeo vertical de um cadeado fechado; embaixo, a área de comentários com avatares redondos, corações e balões de comentário, sem letras legíveis. Tela bem iluminada."
+    cena: "Mão segurando um smartphone na vertical numa sala clara desfocada de dia. Na tela do celular, no alto, um vídeo vertical de um cadeado fechado; embaixo, a área de comentários com avatares redondos, corações e balões de comentário, sem letras legíveis. Tela bem iluminada."
 cta: {ancora: link, linha1: "quer o link?", palavra: "ME PEDE", linha2: "aqui nos comentários"}
 legenda_envio: "D10 — Hackers e as chaves de IA, v3 (medo → 3 proteções). Título: Hackers roubaram chaves de IA. Teve gente que acordou com US$ 1.700 de conta"
 titulo_post: "Hackers roubaram chaves de IA. Teve gente que acordou com US$ 1.700 de conta"

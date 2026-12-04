@@ -1,7 +1,7 @@
-"""Diagramas do r7e (D10, 18/10/2026): cada funçêo devolve uma lista de PNGs 1080x1920 que se montam passo a passo
-(vêo em 'passos:' na etapa). O conteúdo fica na faixa y 440–1180: em cima entra a manchete, embaixo a legenda e o avatar.
+"""Diagramas do r7e (D10, 18/10/2026): cada função devolve uma lista de PNGs 1080x1920 que se montam passo a passo
+(vão em 'passos:' na etapa). O conteúdo fica na faixa y 440–1180: em cima entra a manchete, embaixo a legenda e o avatar.
 
-Uso no roteiro: o script de cada ediçêo (ex.: edicoes/<pasta>/diagramas.py) importa daqui e grava em img/.
+Uso no roteiro: o script de cada edição (ex.: edicoes/<pasta>/diagramas.py) importa daqui e grava em img/.
 """
 from pathlib import Path
 
@@ -196,7 +196,7 @@ def terminal(linhas, pasta, nome, titulo="terminal"):
 
 
 def painel(titulo, campos, pasta, nome):
-    """mockup de tela de configuraçêo: campos [(rotulo, valor, destaque?)]; passo 1 sem destaque, passo 2 com o círculo"""
+    """mockup de tela de configuração: campos [(rotulo, valor, destaque?)]; passo 1 sem destaque, passo 2 com o círculo"""
     ims = []
     for passo in (1, 2):
         im = fundo(); d = ImageDraw.Draw(im)
@@ -230,7 +230,7 @@ def frase(linhas, pasta, nome):
 
 
 def site(print_png, pasta, nome, selo="GRÁTIS", corte=(0, 0, 1080, 1180)):
-    """print real de uma página (prova): cartêo com cantos e sombra; passo 2 com o selo carimbado"""
+    """print real de uma página (prova): cartão com cantos e sombra; passo 2 com o selo carimbado"""
     pr = Image.open(print_png).convert("RGB").crop(corte)
     larg = X1 - X0; alt = BASE - TOPO
     k = min(larg / pr.width, alt / pr.height); pr = pr.resize((int(pr.width * k), int(pr.height * k)), Image.LANCZOS)

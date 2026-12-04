@@ -1,34 +1,34 @@
-# Handoff — 2026-10-18 — Evento "Do chat ao agente" no motor do eventosextremospub (versêo voz entregue; versêo avatar em andamento)
+# Handoff — 2026-10-18 — Evento "Do chat ao agente" no motor do eventosextremospub (versão voz entregue; versão avatar em andamento)
 
 ## Projeto e escopo
-~/projetos/eventosextremospub, pasta edicoes/2026-10-18-do-chat-ao-agente. Pedido do Nei: "quero https://eventos.ARCKHÉ AI/do-chat-ao-agente/ use o motor no eventosextremospub e me mande no v3". Só mandar no v3; nêo publicar.
+~/projetos/eventosextremospub, pasta edicoes/2026-10-18-do-chat-ao-agente. Pedido do Nei: "quero https://eventos.ARCKHÉ AI/do-chat-ao-agente/ use o motor no eventosextremospub e me mande no v3". Só mandar no v3; não publicar.
 
 ## Estado aceito
-- [confirmed] Versêo com voz do Nei (Chatterbox local, sem avatar) entregue no bot v3, message_id 1614: video.mp4, 56 s, 9:16, −15,1 LUFS.
+- [confirmed] Versão com voz do Nei (Chatterbox local, sem avatar) entregue no bot v3, message_id 1614: video.mp4, 56 s, 9:16, −15,1 LUFS.
 - [confirmed] 8 imagens do Codex (capa "AINDA PRESO NO CHAT? 4 PASSOS ATÉ O SEU AGENTE" + 7) em capa/; prints reais da página em prints/ (menu fixo escondido, rodapé escurecido; versões -c para o layout canto).
-- [confirmed] Commits no eventosextremospub: 0c9a176 (ediçêo) e 984c252 (fundo preto capa/preto.png nas telas + prints -c no canto); push feito. Linha no FALHAS.md do projeto.
+- [confirmed] Commits no eventosextremospub: 0c9a176 (edição) e 984c252 (fundo preto capa/preto.png nas telas + prints -c no canto); push feito. Linha no FALHAS.md do projeto.
 - [confirmed] Codex CLI atualizado para 0.163.0 (npm global); sob systemd-run o PATH pegava /usr/bin/codex 0.116 → passar -E PATH=$HOME/.npm-global/bin:... Linha no ~/projetos/wifi/FALHAS.md.
 - [confirmed] Avatar reenviado ao estúdio HeyGen com título "Do chat ao agente ev-b" (o 1º título travou por rascunho homônimo): video_id 73da724699c9490f8d081c199ec2fcfa. Units: dochat-avatar (baixa + retempo) e dochat-manda (avatar-e-manda.sh: gerar_cena --canto, compor_avatar.sh LAYOUT=canto, mede LUFS, envia ao v3).
 
-## Proposto / tentado, nêo confirmado
-- [?] Se dochat-avatar/dochat-manda terminaram e se o video-avatar.mp4 chegou ao v3: ver AVATAR-STATUS.txt e avatar.log na pasta da ediçêo (nêo consegui ler no fim desta sessêo por permissêo).
-- [?] Volume da versêo avatar: avatar-e-manda.sh só mede (compor_avatar.sh normaliza a voz); conferir se ficou em −14 ±1.
+## Proposto / tentado, não confirmado
+- [?] Se dochat-avatar/dochat-manda terminaram e se o video-avatar.mp4 chegou ao v3: ver AVATAR-STATUS.txt e avatar.log na pasta da edição (não consegui ler no fim desta sessão por permissão).
+- [?] Volume da versão avatar: avatar-e-manda.sh só mede (compor_avatar.sh normaliza a voz); conferir se ficou em −14 ±1.
 
 ## Decisões
 - Falas usam pronúncia fonética no TTS/HeyGen ("ARCKHÉ ponto club", "ARCKHÉ cê cê bot"); a legenda mantém a grafia (campo legenda).
-- Pergunta de comentário: "Em qual sequência você está?" (nêo a do clima); fecho no ARCKHÉ AI.
+- Pergunta de comentário: "Em qual sequência você está?" (não a do clima); fecho no ARCKHÉ AI.
 
-## Nêo fazer
-- Nêo publicar no YouTube nem em outro canal sem o Nei pedir.
-- Nêo embrulhar compor_avatar.sh/montar.sh em outro flock .render.lock.
-- Nêo aceitar oferta de troca de plano do HeyGen.
+## Não fazer
+- Não publicar no YouTube nem em outro canal sem o Nei pedir.
+- Não embrulhar compor_avatar.sh/montar.sh em outro flock .render.lock.
+- Não aceitar oferta de troca de plano do HeyGen.
 
-## Próxima açêo
+## Próxima ação
 Ler edicoes/2026-10-18-do-chat-ao-agente/AVATAR-STATUS.txt. Se "bot v3 msg N": avisar o Nei. Se FALHOU: corrigir a etapa (avatar: `auto/avatar.sh` com DISPLAY=:99; montagem: rodar avatar-e-manda.sh de novo via systemd-run com -E PATH e -E DISPLAY=:99).
 
 
 <!-- handoff-estado:inicio -->
-## Estado gravado pelo script (nêo editar)
+## Estado gravado pelo script (não editar)
 
 Gravado por handoff-grava.py no momento do handoff. `--conferir` compara com o projeto agora.
 
