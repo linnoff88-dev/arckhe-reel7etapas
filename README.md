@@ -4,7 +4,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-> **Novo padrão (18/10/2026): [r7ex](https://github.com/linnoff88-dev/r7ex).** O roteiro de 7 etapas daqui continua; o vídeo
+> **Novo padrão (18/10/2026): [r7ex](https://github.com/linnoff88-dev/arckhe-r7ex).** O roteiro de 7 etapas daqui continua; o vídeo
 > agora é montado no acabamento de telejornal do eventosextremospub, num repo próprio e independente. Para reel novo,
 > use o r7ex. Este repo segue como o motor antigo (Pillow) e o histórico. Resumo abaixo; a explicação completa está no
 > README do r7ex.
@@ -73,6 +73,6 @@ Exemplo completo: [`edicoes/2026-10-11-jarvis/roteiro.yaml`](edicoes/2026-10-11-
 
 ## Dependências
 
-[reelcomenta](https://github.com/linnoff88-dev/reelcomenta) (transcrição, recorte do rosto, estúdio HeyGen, envio), cardshorts (MusicGen, Whisper), explicavideos (estúdio HeyGen), Codex CLI (`image_gen`; flux2-klein local só como reserva), makeshorts (`qa_short.py`), ffmpeg, Pillow, OpenCV, PyYAML.
+[reelcomenta](https://github.com/linnoff88-dev/arckhe-reelcomenta) (transcrição, recorte do rosto, estúdio HeyGen, envio), cardshorts (MusicGen, Whisper), explicavideos (estúdio HeyGen), Codex CLI (`image_gen`; flux2-klein local só como reserva), makeshorts (`qa_short.py`), ffmpeg, Pillow, OpenCV, PyYAML.
 
 Parte do ecossistema **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-reel7etapas)**. Licença MIT.

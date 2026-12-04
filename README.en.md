@@ -1,6 +1,6 @@
 # reel7etapas
 
-[![reel7etapas](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-reel7etapas/guia/en/)
+[![reel7etapas](https://linnoff88-dev.github.io/arckhe-reel7etapas/guia/)](https://linnoff88-dev.github.io/arckhe-reel7etapas/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -47,6 +47,6 @@ Full example: [`edicoes/2026-10-11-jarvis/roteiro.yaml`](edicoes/2026-10-11-jarv
 
 ## Dependencies
 
-[reelcomenta](https://github.com/linnoff88-dev/reelcomenta) (transcription, face crop, HeyGen studio, delivery), cardshorts (MusicGen, Whisper), explicavideos (HeyGen studio), Codex CLI (`image_gen`; local flux2-klein only as a fallback), makeshorts (`qa_short.py`), ffmpeg, Pillow, OpenCV, PyYAML.
+[reelcomenta](https://github.com/linnoff88-dev/arckhe-reelcomenta) (transcription, face crop, HeyGen studio, delivery), cardshorts (MusicGen, Whisper), explicavideos (HeyGen studio), Codex CLI (`image_gen`; local flux2-klein only as a fallback), makeshorts (`qa_short.py`), ffmpeg, Pillow, OpenCV, PyYAML.
 
 Part of the **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)** ecosystem. MIT license.
