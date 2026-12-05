@@ -82,7 +82,7 @@ etapas:
     destaque: {titulo: "GRÁTIS", texto: "sistemas,\nguias e cursos\nde vídeo"}
     camera: push
     foco: [0.5, 0.5]
-    cena: "Mão segurando um smartphone na vertical, numa sala clara e iluminada de dia com bokeh dourado e luminoso ao fundo. Na tela do celular, no alto, um vídeo vertical mostrando uma claquete de cARCKHÉ dourada brilhando; embaixo, a área de comentários com avatares redondos, corações e balões de comentário, sem letras legíveis. Imagem clara e luminosa."
+    cena: "Mão segurando um smartphone na vertical, numa sala clara e iluminada de dia com bokeh dourado e luminoso ao fundo. Na tela do celular, no alto, um vídeo vertical mostrando uma claquete de cinema dourada brilhando; embaixo, a área de comentários com avatares redondos, corações e balões de comentário, sem letras legíveis. Imagem clara e luminosa."
 cta: {ancora: comenta, linha1: "ou comenta", palavra: "VÍDEO", linha2: "que eu te mando o link"}
 legenda_envio: "CRIE VÍDEO AUTOMÁTICO COM UMA FRASE — reel 7 etapas sobre a área Vídeos com IA (https://eventos.ARCKHÉ.pro/videos/)."
 contexto_youtube: "Short vertical do ARCKHÉ AI: Crie vídeo automático com uma frase. Apresenta a área Vídeos com IA do ARCKHÉ (https://eventos.ARCKHÉ.pro/videos/), que reúne num lugar só todos os sistemas de vídeo abertos e gratuitos: explicativo com avatar, documentário, reel, filme a partir de fotos, anúncio e clipe de música, cada um com guia. Inclua o link https://eventos.ARCKHÉ.pro/videos/ no topo da descrição."

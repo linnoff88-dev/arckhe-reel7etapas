@@ -18,7 +18,7 @@ RAW = Path(sys.argv[1])
 sys.path.insert(0, str(R7.parent))
 import ev_util  # noqa: E402
 
-ESTILO = ("Estilo foto cARCKHÉtográfica realista, moderna, tons escuros (preto #0a0a14) com acentos de luz amarela (#FACC15), "
+ESTILO = ("Estilo foto cinematográfica realista, moderna, tons escuros (preto #0a0a14) com acentos de luz amarela (#FACC15), "
           "vermelha de alerta (#ff2a1f) só onde houver perigo, e branca; luz limpa e nítida, contraste alto, sem desfoque forte. "
           "Sem logotipo de empresa, sem marca d'água, sem pessoas reconhecíveis (rostos de lado, na sombra ou de costas). "
           "Robô, quando houver: humanoide industrial estilo Tesla Optimus, com visor preto na frente, nunca fofo ou cartoon. "

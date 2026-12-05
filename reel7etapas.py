@@ -173,7 +173,7 @@ def _codex(r, i, e):
     if dst.exists() and dst.stat().st_size > 50_000:
         return "codex"
     req = urllib.request.Request(FLUX_API, headers={"content-type": "application/json"}, data=json.dumps(
-        {"model": "flux2-klein", "prompt": "cARCKHÉtic photograph, no text, " + e["cena"], "width": 768, "height": 1344,
+        {"model": "flux2-klein", "prompt": "cinematic photograph, no text, " + e["cena"], "width": 768, "height": 1344,
          "steps": 4, "seed": 7 + i}).encode())
     with urllib.request.urlopen(req, timeout=1800) as resp:
         dst.write_bytes(base64.b64decode(json.loads(resp.read())["image"]))
