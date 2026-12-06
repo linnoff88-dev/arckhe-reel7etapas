@@ -15,7 +15,7 @@
 |---|---|---|---|
 | 1. r7e antigo | assunto do dia, nicho, gancho = **promessa**, medo fraco | foto de banco de imagens desfocada, rosto em meia tela, Anton com âmbar | sem visualização no TikTok/Instagram |
 | 2. "-gatilho" (mesmo avatar) | fala igual | só o gancho: gatilho + número, imagem nítida, #FACC15 com contorno | melhor, "ainda padrão" |
-| 3. D10 | **plano antes da fala**, teses fortes, gatilho primeiro, CTA https://linnoff88-dev.github.io/arckhe-reel7etapas, prints reais | este motor, com tarja e diagramas Pillow | "ficou padrão" |
+| 3. D10 | **plano antes da fala**, teses fortes, gatilho primeiro, CTA https://linnoff88-dev.github.io/arckhe-reel7etapas,/ prints reais | este motor, com tarja e diagramas Pillow | "ficou padrão" |
 | 4. **r7ex** | o mesmo do lote 3 (mesmo avatar) | motor do eventosextremospub: título na arte, preto e dourado, painéis, contador, karaokê | padrão novo |
 
 - Exemplos: evento extremo de referência https://www.youtube.com/shorts/DfdtX9HbkWg;
@@ -75,4 +75,4 @@ Exemplo completo: [`edicoes/2026-10-11-jarvis/roteiro.yaml`](edicoes/2026-10-11-
 
 [reelcomenta](https://github.com/linnoff88-dev/arckhe-reelcomenta) (transcrição, recorte do rosto, estúdio HeyGen, envio), cardshorts (MusicGen, Whisper), explicavideos (estúdio HeyGen), Codex CLI (`image_gen`; flux2-klein local só como reserva), makeshorts (`qa_short.py`), ffmpeg, Pillow, OpenCV, PyYAML.
 
-Parte do ecossistema **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-reel7etapas)**. Licença MIT.
+Parte do ecossistema **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-reel7etapas/)**. Licença MIT.
